@@ -1,0 +1,57 @@
+{
+ "schema": "cain42.prc.tamper.v1",
+ "count": 10,
+ "rejected": 10,
+ "results": [
+  {
+   "mutation": "verdict",
+   "rejected": true,
+   "detail": "\"failed\":["
+  },
+  {
+   "mutation": "h1",
+   "rejected": true,
+   "detail": "\"failed\":["
+  },
+  {
+   "mutation": "contract_false",
+   "rejected": true,
+   "detail": "\"failed\":["
+  },
+  {
+   "mutation": "none_false",
+   "rejected": true,
+   "detail": "\"failed\":["
+  },
+  {
+   "mutation": "salt",
+   "rejected": true,
+   "detail": "\"failed\":["
+  },
+  {
+   "mutation": "row",
+   "rejected": true,
+   "detail": "\"failed\":["
+  },
+  {
+   "mutation": "row_theta",
+   "rejected": true,
+   "detail": "\"failed\":["
+  },
+  {
+   "mutation": "draws",
+   "rejected": true,
+   "detail": "\"failed\":["
+  },
+  {
+   "mutation": "memory_contract",
+   "rejected": true,
+   "detail": "\"failed\":["
+  },
+  {
+   "mutation": "missing_file",
+   "rejected": true,
+   "detail": "\"failed\":["
+  }
+ ]
+}

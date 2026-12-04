@@ -1,0 +1,58 @@
+{
+  "schema": "cain42.ksr8.tamper.v1",
+  "total": 10,
+  "rejected": 10,
+  "all_rejected": true,
+  "rows": [
+    {
+      "mutation": "1_flip_H1_confirmed_resigned",
+      "rejected": true,
+      "reason": "confirmed_holm mismatch on H1_FIRST_ORDER_DISCOVERY"
+    },
+    {
+      "mutation": "2_relabel_Gate_I_SUPPORTED_resigned",
+      "rejected": true,
+      "reason": "Gate I must remain BLOCKED until external attestation exists"
+    },
+    {
+      "mutation": "3_forge_external_reproductions_resigned",
+      "rejected": true,
+      "reason": "external_reproductions must be 0 without external attestations"
+    },
+    {
+      "mutation": "4_corrupt_status_line_resigned",
+      "rejected": true,
+      "reason": "mandatory status line corrupted"
+    },
+    {
+      "mutation": "5_swap_revealed_salt_resigned",
+      "rejected": true,
+      "reason": "salt commitments do not match revealed salts"
+    },
+    {
+      "mutation": "6_flip_sealed_live_row_unsigned",
+      "rejected": true,
+      "reason": "sha256 mismatch: KSR8_SEALED_RESULTS.json"
+    },
+    {
+      "mutation": "7_edit_contrast_mean_unsigned",
+      "rejected": true,
+      "reason": "sha256 mismatch: KSR8_STATISTICAL_AUDIT.json"
+    },
+    {
+      "mutation": "8_forge_governance_permit_count_resigned",
+      "rejected": true,
+      "reason": "governance permit count mismatch vs sealed rows"
+    },
+    {
+      "mutation": "9_delete_statistical_audit",
+      "rejected": true,
+      "reason": "missing required deliverable: KSR8_STATISTICAL_AUDIT.json"
+    },
+    {
+      "mutation": "10_corrupt_ed25519_signature",
+      "rejected": true,
+      "reason": "Ed25519 signature invalid: "
+    }
+  ]
+}

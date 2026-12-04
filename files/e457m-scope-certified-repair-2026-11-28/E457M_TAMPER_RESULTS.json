@@ -1,0 +1,82 @@
+{
+ "schema": "cain42.e457m.tamper.v1",
+ "count": 15,
+ "rejected": 15,
+ "cases": [
+  {
+   "name": "verdict_flip",
+   "rejected": true,
+   "detail": " - verdict: 'NOT_SUPPORTED' != 'SCOPE_CERTIFIED_REPAIR_SUPPORTED'"
+  },
+  {
+   "name": "h3_flip",
+   "rejected": true,
+   "detail": " - H3_scope_certificate verdict: 'NOT_SUPPORTED' != 'SUPPORTED'"
+  },
+  {
+   "name": "solved_count",
+   "rejected": true,
+   "detail": " - arm totals salt1: {'lost': {'2': 0, '3': 0, '4': 0, '5': 0, '6': 0}, 'synth': {'2': 7, '3': 7, '4': 7, '5': 6, '6': 0}, 'unscoped': {'2': 3, '3': 2, '4': 1, "
+  },
+  {
+   "name": "one_scope",
+   "rejected": true,
+   "detail": " - one-scope agreement salt1: 5 != 6"
+  },
+  {
+   "name": "parity_proof",
+   "rejected": true,
+   "detail": " - recorded parity proof salt1: 1 != 0"
+  },
+  {
+   "name": "overclaims",
+   "rejected": true,
+   "detail": " - H3 scope certificate:"
+  },
+  {
+   "name": "task_subset",
+   "rejected": true,
+   "detail": " - task subsets salt1: [[1, 6], [0, 5], [2, 6], [2, 5], [3, 6], [3, 4], [0, 4], [3, 4, 6], [0, 5, 6], [0, 1, 4], [2, 5, 6], [3, 5, 6], [0, 3, 4], [0, 1, 3], [0,"
+  },
+  {
+   "name": "task_word",
+   "rejected": true,
+   "detail": " - synth word salt1 k6-t06: None != ['prim:p1']"
+  },
+  {
+   "name": "exact_found",
+   "rejected": true,
+   "detail": " - H4 exact impossible:"
+  },
+  {
+   "name": "chain_entries",
+   "rejected": true,
+   "detail": " - entry count salt1: 50 != 1"
+  },
+  {
+   "name": "tenant_leak",
+   "rejected": true,
+   "detail": " - tenant isolation: 1 != 0"
+  },
+  {
+   "name": "drill_pids",
+   "rejected": true,
+   "detail": " - drill distinct PIDs: 1 != 4"
+  },
+  {
+   "name": "salt_swapped",
+   "rejected": true,
+   "detail": " - synth agreement salt1 k3-t04: 5 != 3"
+  },
+  {
+   "name": "manifest_merkle",
+   "rejected": true,
+   "detail": " - manifest signature:"
+  },
+  {
+   "name": "manifest_signature",
+   "rejected": true,
+   "detail": " - manifest signature:"
+  }
+ ]
+}

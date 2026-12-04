@@ -1,0 +1,105 @@
+{
+ "count": 14,
+ "rejected": 14,
+ "all_rejected": true,
+ "cases": [
+  {
+   "case": "L1 failed",
+   "rejected": true,
+   "tail": [
+    "23/25 checks passed"
+   ]
+  },
+  {
+   "case": "receipt digest tampered",
+   "rejected": true,
+   "tail": [
+    "23/25 checks passed"
+   ]
+  },
+  {
+   "case": "second accepted",
+   "rejected": true,
+   "tail": [
+    "23/25 checks passed"
+   ]
+  },
+  {
+   "case": "quota accepted",
+   "rejected": true,
+   "tail": [
+    "23/25 checks passed"
+   ]
+  },
+  {
+   "case": "no admin accepted",
+   "rejected": true,
+   "tail": [
+    "23/25 checks passed"
+   ]
+  },
+  {
+   "case": "down accepted",
+   "rejected": true,
+   "tail": [
+    "23/25 checks passed"
+   ]
+  },
+  {
+   "case": "down row added",
+   "rejected": true,
+   "tail": [
+    "22/25 checks passed"
+   ]
+  },
+  {
+   "case": "ledger row removed",
+   "rejected": true,
+   "tail": [
+    "23/25 checks passed"
+   ]
+  },
+  {
+   "case": "verdict flipped",
+   "rejected": true,
+   "tail": [
+    "23/25 checks passed"
+   ]
+  },
+  {
+   "case": "prereg edited",
+   "rejected": true,
+   "tail": [
+    "24/25 checks passed"
+   ]
+  },
+  {
+   "case": "headline edited",
+   "rejected": true,
+   "tail": [
+    "24/25 checks passed"
+   ]
+  },
+  {
+   "case": "external obtained",
+   "rejected": true,
+   "tail": [
+    "24/25 checks passed"
+   ]
+  },
+  {
+   "case": "status removed",
+   "rejected": true,
+   "tail": [
+    "24/25 checks passed"
+   ]
+  },
+  {
+   "case": "file changed",
+   "rejected": true,
+   "tail": [
+    "23/25 checks passed"
+   ]
+  }
+ ]
+}

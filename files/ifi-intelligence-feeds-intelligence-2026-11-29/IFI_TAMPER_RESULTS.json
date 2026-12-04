@@ -1,0 +1,14 @@
+{
+ "cases": {
+  "campaign_unsigned": "REJECTED",
+  "verdict_resigned": "REJECTED",
+  "H3_resigned": "REJECTED",
+  "campaign_resigned": "REJECTED",
+  "ablation_resigned": "REJECTED",
+  "memory_resigned": "REJECTED",
+  "salt_resigned": "REJECTED",
+  "transfer_resigned": "REJECTED"
+ },
+ "rejected": 8,
+ "total": 8
+}

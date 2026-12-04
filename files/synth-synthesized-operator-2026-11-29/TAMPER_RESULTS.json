@@ -1,0 +1,57 @@
+{
+ "schema": "cain42.synth.tamper.v1",
+ "count": 10,
+ "rejected": 10,
+ "cases": [
+  {
+   "case": "row_sealed_flipped",
+   "rejected": true,
+   "exit": 1
+  },
+  {
+   "case": "program_changed",
+   "rejected": true,
+   "exit": 1
+  },
+  {
+   "case": "family_mean_changed",
+   "rejected": true,
+   "exit": 1
+  },
+  {
+   "case": "hypothesis_flipped",
+   "rejected": true,
+   "exit": 1
+  },
+  {
+   "case": "verdict_changed",
+   "rejected": true,
+   "exit": 1
+  },
+  {
+   "case": "salt_changed",
+   "rejected": true,
+   "exit": 1
+  },
+  {
+   "case": "row_dropped",
+   "rejected": true,
+   "exit": 1
+  },
+  {
+   "case": "merkle_root_changed",
+   "rejected": true,
+   "exit": 1
+  },
+  {
+   "case": "preregistration_changed",
+   "rejected": true,
+   "exit": 1
+  },
+  {
+   "case": "unsigned_file_edit",
+   "rejected": true,
+   "exit": 1
+  }
+ ]
+}

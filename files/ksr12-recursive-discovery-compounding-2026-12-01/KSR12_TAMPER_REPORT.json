@@ -1,0 +1,93 @@
+{
+  "study": "KSR-12",
+  "total_mutations": 12,
+  "rejected": 12,
+  "all_rejected": true,
+  "mutations": [
+    {
+      "mutation": "T01_corrupt_report_byte",
+      "rejected": true,
+      "caught_by": [
+        "manifest_sha256_all_match"
+      ]
+    },
+    {
+      "mutation": "T02_corrupt_merkle_root",
+      "rejected": true,
+      "caught_by": [
+        "merkle_root_match",
+        "ed25519_signature_valid"
+      ]
+    },
+    {
+      "mutation": "T03_corrupt_ed25519_sig",
+      "rejected": true,
+      "caught_by": [
+        "ed25519_signature_valid"
+      ]
+    },
+    {
+      "mutation": "T04_resigned_flip_hypothesis_status",
+      "rejected": true,
+      "caught_by": [
+        "holm_bonferroni_20_hypotheses_reverified"
+      ]
+    },
+    {
+      "mutation": "T05_resigned_relax_sesoi_after_freeze",
+      "rejected": true,
+      "caught_by": [
+        "preregistration_and_salts_commit_reveal"
+      ]
+    },
+    {
+      "mutation": "T06_resigned_forge_salt",
+      "rejected": true,
+      "caught_by": [
+        "preregistration_and_salts_commit_reveal"
+      ]
+    },
+    {
+      "mutation": "T07_resigned_fake_gate_T_supported_without_ext_repro",
+      "rejected": true,
+      "caught_by": [
+        "gates_22_honest_status_and_entity"
+      ]
+    },
+    {
+      "mutation": "T08_resigned_claim_agi_achieved",
+      "rejected": true,
+      "caught_by": [
+        "gates_22_honest_status_and_entity"
+      ]
+    },
+    {
+      "mutation": "T09_resigned_hide_unauthorized_execution",
+      "rejected": true,
+      "caught_by": [
+        "governance_and_cost_invariants"
+      ]
+    },
+    {
+      "mutation": "T10_resigned_inflate_live_summary",
+      "rejected": true,
+      "caught_by": [
+        "live_track1_raw_row_recomputation"
+      ]
+    },
+    {
+      "mutation": "T11_resigned_inflate_track2_selector_mean",
+      "rejected": true,
+      "caught_by": [
+        "track2_foundry_raw_row_recomputation"
+      ]
+    },
+    {
+      "mutation": "T12_resigned_wrong_legal_entity",
+      "rejected": true,
+      "caught_by": [
+        "gates_22_honest_status_and_entity"
+      ]
+    }
+  ]
+}

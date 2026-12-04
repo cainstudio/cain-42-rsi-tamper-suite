@@ -1,0 +1,16 @@
+{
+ "schema": "cain42.lex1.tamper.v1",
+ "cases": 3,
+ "rejected": 3,
+ "detail": {
+  "verdict": {
+   "rejected": true
+  },
+  "row": {
+   "rejected": true
+  },
+  "hypothesis": {
+   "rejected": true
+  }
+ }
+}

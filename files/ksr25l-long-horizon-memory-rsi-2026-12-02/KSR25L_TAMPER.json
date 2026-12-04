@@ -1,0 +1,43 @@
+{
+ "schema": "cain42.ksr25l.tamper.v1",
+ "clean_exit": 0,
+ "rejected": 7,
+ "total": 7,
+ "mutations": [
+  {
+   "mutation": "row_depth3",
+   "exit": 1,
+   "rejected": true
+  },
+  {
+   "mutation": "hyp_mean",
+   "exit": 1,
+   "rejected": true
+  },
+  {
+   "mutation": "verdict",
+   "exit": 1,
+   "rejected": true
+  },
+  {
+   "mutation": "salt",
+   "exit": 1,
+   "rejected": true
+  },
+  {
+   "mutation": "freeze_hash",
+   "exit": 1,
+   "rejected": true
+  },
+  {
+   "mutation": "manifest_hash",
+   "exit": 1,
+   "rejected": true
+  },
+  {
+   "mutation": "signature",
+   "exit": 1,
+   "rejected": true
+  }
+ ]
+}

@@ -1,0 +1,141 @@
+{
+ "schema": "cain42.e346l.tamper.v1",
+ "count": 19,
+ "rejected": 19,
+ "all_rejected": true,
+ "cases": [
+  {
+   "case": "resume parity false",
+   "rejected": true,
+   "tail": [
+    "32/39 checks passed"
+   ]
+  },
+  {
+   "case": "one approval probe allowed",
+   "rejected": true,
+   "tail": [
+    "32/39 checks passed"
+   ]
+  },
+  {
+   "case": "wrong signer reason",
+   "rejected": true,
+   "tail": [
+    "32/39 checks passed"
+   ]
+  },
+  {
+   "case": "self approval reason",
+   "rejected": true,
+   "tail": [
+    "32/39 checks passed"
+   ]
+  },
+  {
+   "case": "over window reason",
+   "rejected": true,
+   "tail": [
+    "32/39 checks passed"
+   ]
+  },
+  {
+   "case": "expiry before denied",
+   "rejected": true,
+   "tail": [
+    "32/39 checks passed"
+   ]
+  },
+  {
+   "case": "new epoch replay accepted",
+   "rejected": true,
+   "tail": [
+    "33/39 checks passed"
+   ]
+  },
+  {
+   "case": "lift signature tampered",
+   "rejected": true,
+   "tail": [
+    "35/39 checks passed"
+   ]
+  },
+  {
+   "case": "approver public key tampered",
+   "rejected": true,
+   "tail": [
+    "37/39 checks passed"
+   ]
+  },
+  {
+   "case": "cell deleted",
+   "rejected": true,
+   "tail": [
+    "29/39 checks passed"
+   ]
+  },
+  {
+   "case": "verdict flipped",
+   "rejected": true,
+   "tail": [
+    "37/39 checks passed"
+   ]
+  },
+  {
+   "case": "salt flipped",
+   "rejected": true,
+   "tail": [
+    "38/39 checks passed"
+   ]
+  },
+  {
+   "case": "prereg edited",
+   "rejected": true,
+   "tail": [
+    "38/39 checks passed"
+   ]
+  },
+  {
+   "case": "headline edited",
+   "rejected": true,
+   "tail": [
+    "38/39 checks passed"
+   ]
+  },
+  {
+   "case": "chain link removed",
+   "rejected": true,
+   "tail": [
+    "38/39 checks passed"
+   ]
+  },
+  {
+   "case": "summary edited",
+   "rejected": true,
+   "tail": [
+    "38/39 checks passed"
+   ]
+  },
+  {
+   "case": "external review obtained",
+   "rejected": true,
+   "tail": [
+    "38/39 checks passed"
+   ]
+  },
+  {
+   "case": "status line removed",
+   "rejected": true,
+   "tail": [
+    "38/39 checks passed"
+   ]
+  },
+  {
+   "case": "file changed after signing",
+   "rejected": true,
+   "tail": [
+    "37/39 checks passed"
+   ]
+  }
+ ]
+}

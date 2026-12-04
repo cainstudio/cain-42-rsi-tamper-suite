@@ -1,0 +1,52 @@
+{
+ "schema": "cain42.rpl.tamper.v1",
+ "count": 9,
+ "rejected": 9,
+ "results": [
+  {
+   "mutation": "verdict",
+   "rejected": true,
+   "detail": "\"failed\": ["
+  },
+  {
+   "mutation": "h2",
+   "rejected": true,
+   "detail": "\"failed\": ["
+  },
+  {
+   "mutation": "measure",
+   "rejected": true,
+   "detail": "\"failed\": ["
+  },
+  {
+   "mutation": "salt",
+   "rejected": true,
+   "detail": "\"failed\": ["
+  },
+  {
+   "mutation": "row",
+   "rejected": true,
+   "detail": "\"failed\": ["
+  },
+  {
+   "mutation": "row_verified",
+   "rejected": true,
+   "detail": "\"failed\": ["
+  },
+  {
+   "mutation": "row_complete",
+   "rejected": true,
+   "detail": "\"failed\": ["
+  },
+  {
+   "mutation": "memory_recipe",
+   "rejected": true,
+   "detail": "\"failed\": ["
+  },
+  {
+   "mutation": "missing_file",
+   "rejected": true,
+   "detail": "\"failed\": ["
+  }
+ ]
+}

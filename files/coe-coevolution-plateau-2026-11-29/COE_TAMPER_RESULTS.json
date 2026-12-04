@@ -1,0 +1,18 @@
+{
+ "cases": {
+  "verdict_flip": "REJECTED",
+  "hypothesis_flip": "REJECTED",
+  "row_sealed": "REJECTED",
+  "family_mean": "REJECTED",
+  "memory_payload": "REJECTED",
+  "salt_swap": "REJECTED",
+  "prereg_edit": "REJECTED",
+  "coevo_curve_inflate_proc": "REJECTED",
+  "unlisted_file": "REJECTED",
+  "missing_file": "REJECTED",
+  "bad_signature": "REJECTED"
+ },
+ "rejected": 11,
+ "total": 11,
+ "ok": true
+}

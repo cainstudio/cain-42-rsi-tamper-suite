@@ -1,0 +1,41 @@
+{
+ "schema": "cain42.ler3.tamper.v1",
+ "study": "LER-3",
+ "cases": [
+  {
+   "case": "verdict",
+   "rejected": true
+  },
+  {
+   "case": "headroom",
+   "rejected": true
+  },
+  {
+   "case": "pilot",
+   "rejected": true
+  },
+  {
+   "case": "row",
+   "rejected": true
+  },
+  {
+   "case": "status",
+   "rejected": true
+  },
+  {
+   "case": "model",
+   "rejected": true
+  },
+  {
+   "case": "signature",
+   "rejected": true
+  },
+  {
+   "case": "delete",
+   "rejected": true
+  }
+ ],
+ "passed": 8,
+ "total": 8,
+ "all_rejected": true
+}

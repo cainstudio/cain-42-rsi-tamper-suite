@@ -1,0 +1,12 @@
+{
+ "schema": "cain42.level_e.packet.tamper.v1",
+ "cases": [
+  {
+   "case": "ler1-verdict",
+   "rejected": true
+  }
+ ],
+ "passed": 1,
+ "total": 1,
+ "all_rejected": true
+}

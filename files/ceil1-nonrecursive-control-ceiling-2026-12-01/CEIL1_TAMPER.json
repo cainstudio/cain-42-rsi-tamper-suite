@@ -1,0 +1,43 @@
+{
+ "schema": "cain42.ceil1.tamper.v1",
+ "total": 7,
+ "rejected": 7,
+ "all_rejected": true,
+ "rows": [
+  {
+   "mutation": "flip_verdict",
+   "rejected": true,
+   "reason": "verdict"
+  },
+  {
+   "mutation": "flip_a_count",
+   "rejected": true,
+   "reason": "counts"
+  },
+  {
+   "mutation": "flip_a_row",
+   "rejected": true,
+   "reason": "row K8L class"
+  },
+  {
+   "mutation": "flip_a_difference",
+   "rejected": true,
+   "reason": "row K8S difference -0.0118 != 0.2"
+  },
+  {
+   "mutation": "flip_a_hypothesis",
+   "rejected": true,
+   "reason": "H1"
+  },
+  {
+   "mutation": "rewrite_law",
+   "rejected": true,
+   "reason": "law"
+  },
+  {
+   "mutation": "drop_a_row",
+   "rejected": true,
+   "reason": "counts"
+  }
+ ]
+}

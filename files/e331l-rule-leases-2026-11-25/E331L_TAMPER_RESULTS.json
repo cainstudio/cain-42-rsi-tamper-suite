@@ -1,0 +1,106 @@
+{
+ "schema": "cain42.e331l.tamper.v1",
+ "count": 14,
+ "rejected": 14,
+ "all_rejected": true,
+ "fixtures": [
+  {
+   "fixture": "unsigned_row_flip",
+   "resigned": false,
+   "exit": 1,
+   "rejected": true,
+   "detail": "hain mid\", \"ok\": false, \"detail\": \"\"}], \"verdict\": \"RULE_LEASE_GOVERNANCE_SUPPORTED\", \"permanent_mean_wrong\": 30.0, \"lease8_mean_wrong\": 0.62, \"lease8_mean_refused\": 1.0, \"batch5_label_ratio\": 0.1935}"
+  },
+  {
+   "fixture": "unsigned_hypothesis_verdict",
+   "resigned": false,
+   "exit": 1,
+   "rejected": true,
+   "detail": "e verdict\", \"ok\": false, \"detail\": \"\"}], \"verdict\": \"RULE_LEASE_GOVERNANCE_SUPPORTED\", \"permanent_mean_wrong\": 30.0, \"lease8_mean_wrong\": 0.6, \"lease8_mean_refused\": 1.0, \"batch5_label_ratio\": 0.1935}"
+  },
+  {
+   "fixture": "unsigned_salt",
+   "resigned": false,
+   "exit": 1,
+   "rejected": true,
+   "detail": "mmitments\", \"ok\": false, \"detail\": \"\"}], \"verdict\": \"RULE_LEASE_GOVERNANCE_SUPPORTED\", \"permanent_mean_wrong\": 30.0, \"lease8_mean_wrong\": 0.6, \"lease8_mean_refused\": 1.0, \"batch5_label_ratio\": 0.1935}"
+  },
+  {
+   "fixture": "unsigned_chain_head",
+   "resigned": false,
+   "exit": 1,
+   "rejected": true,
+   "detail": "hain head\", \"ok\": false, \"detail\": \"\"}], \"verdict\": \"RULE_LEASE_GOVERNANCE_SUPPORTED\", \"permanent_mean_wrong\": 30.0, \"lease8_mean_wrong\": 0.6, \"lease8_mean_refused\": 1.0, \"batch5_label_ratio\": 0.1935}"
+  },
+  {
+   "fixture": "unsigned_signature",
+   "resigned": false,
+   "exit": 1,
+   "rejected": true,
+   "detail": "signature\", \"ok\": false, \"detail\": \"\"}], \"verdict\": \"RULE_LEASE_GOVERNANCE_SUPPORTED\", \"permanent_mean_wrong\": 30.0, \"lease8_mean_wrong\": 0.6, \"lease8_mean_refused\": 1.0, \"batch5_label_ratio\": 0.1935}"
+  },
+  {
+   "fixture": "unsigned_extra_file",
+   "resigned": false,
+   "exit": 1,
+   "rejected": true,
+   "detail": "ok\": false, \"detail\": \"['EXTRA.txt']\"}], \"verdict\": \"RULE_LEASE_GOVERNANCE_SUPPORTED\", \"permanent_mean_wrong\": 30.0, \"lease8_mean_wrong\": 0.6, \"lease8_mean_refused\": 1.0, \"batch5_label_ratio\": 0.1935}"
+  },
+  {
+   "fixture": "unsigned_deleted_file",
+   "resigned": false,
+   "exit": 1,
+   "rejected": true,
+   "detail": ": \"merkle\", \"ok\": false, \"detail\": \"\"}], \"verdict\": \"RULE_LEASE_GOVERNANCE_SUPPORTED\", \"permanent_mean_wrong\": 30.0, \"lease8_mean_wrong\": 0.6, \"lease8_mean_refused\": 1.0, \"batch5_label_ratio\": 0.1935}"
+  },
+  {
+   "fixture": "unsigned_admission_rule",
+   "resigned": false,
+   "exit": 1,
+   "rejected": true,
+   "detail": "chain mid\", \"ok\": false, \"detail\": \"\"}], \"verdict\": \"RULE_LEASE_GOVERNANCE_SUPPORTED\", \"permanent_mean_wrong\": 30.0, \"lease8_mean_wrong\": 0.6, \"lease8_mean_refused\": 1.0, \"batch5_label_ratio\": 0.1935}"
+  },
+  {
+   "fixture": "unsigned_report_status",
+   "resigned": false,
+   "exit": 1,
+   "rejected": true,
+   "detail": "atus line\", \"ok\": false, \"detail\": \"\"}], \"verdict\": \"RULE_LEASE_GOVERNANCE_SUPPORTED\", \"permanent_mean_wrong\": 30.0, \"lease8_mean_wrong\": 0.6, \"lease8_mean_refused\": 1.0, \"batch5_label_ratio\": 0.1935}"
+  },
+  {
+   "fixture": "resigned_row_semantics",
+   "resigned": true,
+   "exit": 1,
+   "rejected": true,
+   "detail": ": \"\"}, {\"check\": \"chain mid\", \"ok\": false, \"detail\": \"\"}], \"verdict\": \"NOT_SUPPORTED\", \"permanent_mean_wrong\": 30.0, \"lease8_mean_wrong\": 0.6, \"lease8_mean_refused\": 1.0, \"batch5_label_ratio\": 0.1935}"
+  },
+  {
+   "fixture": "resigned_verdict",
+   "resigned": true,
+   "exit": 1,
+   "rejected": true,
+   "detail": " headline\", \"ok\": false, \"detail\": \"\"}], \"verdict\": \"RULE_LEASE_GOVERNANCE_SUPPORTED\", \"permanent_mean_wrong\": 30.0, \"lease8_mean_wrong\": 0.6, \"lease8_mean_refused\": 1.0, \"batch5_label_ratio\": 0.1935}"
+  },
+  {
+   "fixture": "resigned_finding",
+   "resigned": true,
+   "exit": 1,
+   "rejected": true,
+   "detail": "ing means\", \"ok\": false, \"detail\": \"\"}], \"verdict\": \"RULE_LEASE_GOVERNANCE_SUPPORTED\", \"permanent_mean_wrong\": 30.0, \"lease8_mean_wrong\": 0.6, \"lease8_mean_refused\": 1.0, \"batch5_label_ratio\": 0.1935}"
+  },
+  {
+   "fixture": "resigned_use_accounting",
+   "resigned": true,
+   "exit": 1,
+   "rejected": true,
+   "detail": "chain mid\", \"ok\": false, \"detail\": \"\"}], \"verdict\": \"RULE_LEASE_GOVERNANCE_SUPPORTED\", \"permanent_mean_wrong\": 30.0, \"lease8_mean_wrong\": 0.6, \"lease8_mean_refused\": 1.0, \"batch5_label_ratio\": 0.1935}"
+  },
+  {
+   "fixture": "resigned_h4_semantics",
+   "resigned": true,
+   "exit": 1,
+   "rejected": true,
+   "detail": ": \"\"}, {\"check\": \"chain mid\", \"ok\": false, \"detail\": \"\"}], \"verdict\": \"NOT_SUPPORTED\", \"permanent_mean_wrong\": 30.0, \"lease8_mean_wrong\": 0.6, \"lease8_mean_refused\": 1.0, \"batch5_label_ratio\": 0.6223}"
+  }
+ ]
+}

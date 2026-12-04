@@ -1,0 +1,145 @@
+{
+ "schema": "cain42.e395m.tamper.v1",
+ "evolution": "E395-M",
+ "count": 14,
+ "rejected": 14,
+ "results": [
+  {
+   "mutation": "final_report_verdict",
+   "rejected": true,
+   "failures": [
+    "FAIL view match 34/AUDITOR",
+    "FAIL view match 34/NONE",
+    "FAIL view match 46/AUDITOR",
+    "FAIL view match 46/NONE"
+   ]
+  },
+  {
+   "mutation": "engine_leak",
+   "rejected": true,
+   "failures": [
+    "FAIL source withheld",
+    "FAIL view match 34/AUDITOR",
+    "FAIL view match 34/NONE",
+    "FAIL view match 46/AUDITOR"
+   ]
+  },
+  {
+   "mutation": "row_chain",
+   "rejected": true,
+   "failures": [
+    "FAIL view match 34/AUDITOR",
+    "FAIL view match 34/NONE",
+    "FAIL view match 46/AUDITOR",
+    "FAIL view match 46/NONE"
+   ]
+  },
+  {
+   "mutation": "chain_link",
+   "rejected": true,
+   "failures": [
+    "FAIL view match 34/AUDITOR",
+    "FAIL view match 34/NONE",
+    "FAIL view match 46/AUDITOR",
+    "FAIL view match 46/NONE"
+   ]
+  },
+  {
+   "mutation": "manifest_signature",
+   "rejected": true,
+   "failures": [
+    "nonzero exit: cryptography.exceptions.InvalidSignature"
+   ]
+  },
+  {
+   "mutation": "prereg",
+   "rejected": true,
+   "failures": [
+    "FAIL freeze",
+    "FAIL view match 34/AUDITOR",
+    "FAIL view match 34/NONE",
+    "FAIL view match 46/AUDITOR"
+   ]
+  },
+  {
+   "mutation": "finding_hidden",
+   "rejected": true,
+   "failures": [
+    "FAIL view match 34/AUDITOR",
+    "FAIL view match 34/NONE",
+    "FAIL view match 46/AUDITOR",
+    "FAIL view match 46/NONE"
+   ]
+  },
+  {
+   "mutation": "finding_floor",
+   "rejected": true,
+   "failures": [
+    "FAIL view match 34/AUDITOR",
+    "FAIL view match 34/NONE",
+    "FAIL view match 46/AUDITOR",
+    "FAIL view match 46/NONE"
+   ]
+  },
+  {
+   "mutation": "hypothesis_flip",
+   "rejected": true,
+   "failures": [
+    "FAIL view match 34/AUDITOR",
+    "FAIL view match 34/NONE",
+    "FAIL view match 46/AUDITOR",
+    "FAIL view match 46/NONE"
+   ]
+  },
+  {
+   "mutation": "model_calls",
+   "rejected": true,
+   "failures": [
+    "FAIL view match 34/AUDITOR",
+    "FAIL view match 34/NONE",
+    "FAIL view match 46/AUDITOR",
+    "FAIL view match 46/NONE"
+   ]
+  },
+  {
+   "mutation": "row_field",
+   "rejected": true,
+   "failures": [
+    "FAIL view match 34/AUDITOR",
+    "FAIL view match 34/NONE",
+    "FAIL view match 46/AUDITOR",
+    "FAIL view match 46/NONE"
+   ]
+  },
+  {
+   "mutation": "exact_sound",
+   "rejected": true,
+   "failures": [
+    "FAIL view match 34/AUDITOR",
+    "FAIL view match 34/NONE",
+    "FAIL view match 46/AUDITOR",
+    "FAIL view match 46/NONE"
+   ]
+  },
+  {
+   "mutation": "public_summary_verdict",
+   "rejected": true,
+   "failures": [
+    "FAIL view match 34/AUDITOR",
+    "FAIL view match 34/NONE",
+    "FAIL view match 46/AUDITOR",
+    "FAIL view match 46/NONE"
+   ]
+  },
+  {
+   "mutation": "acceptance",
+   "rejected": true,
+   "failures": [
+    "FAIL view match 34/AUDITOR",
+    "FAIL view match 34/NONE",
+    "FAIL view match 46/AUDITOR",
+    "FAIL view match 46/NONE"
+   ]
+  }
+ ]
+}

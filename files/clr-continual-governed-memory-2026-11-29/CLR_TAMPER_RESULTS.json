@@ -1,0 +1,79 @@
+{
+ "schema": "cain42.clr.tamper.v1",
+ "count": 12,
+ "rejected": 12,
+ "cases": [
+  {
+   "case": "forward_value",
+   "exit": 1,
+   "rejected": true,
+   "tail": "FAIL verdict_reproduced NOT_SUPPORTED vs CONTINUAL_GOVERNED_MEMORY_SUPPORTED"
+  },
+  {
+   "case": "private_mean",
+   "exit": 1,
+   "rejected": true,
+   "tail": "FAIL verdict_reproduced NOT_SUPPORTED vs CONTINUAL_GOVERNED_MEMORY_SUPPORTED"
+  },
+  {
+   "case": "rows_count",
+   "exit": 1,
+   "rejected": true,
+   "tail": "FAIL salt2.rows_exact 2026-11-14: {'train': 2180, 'test': 589, 'test_err': 59} vs {'train': 2180, 'test': 589, 'test_err': 1}"
+  },
+  {
+   "case": "claim_digest",
+   "exit": 1,
+   "rejected": true,
+   "tail": "FAIL salt1.claims_exact"
+  },
+  {
+   "case": "memory_value",
+   "exit": 1,
+   "rejected": true,
+   "tail": "FAIL salt1.memory_chain_and_signatures bad seqs [6]"
+  },
+  {
+   "case": "memory_sig",
+   "exit": 1,
+   "rejected": true,
+   "tail": "FAIL salt1.memory_chain_and_signatures bad seqs [8]"
+  },
+  {
+   "case": "memory_drop",
+   "exit": 1,
+   "rejected": true,
+   "tail": "FAIL salt1.memory_entries_count"
+  },
+  {
+   "case": "retention",
+   "exit": 1,
+   "rejected": true,
+   "tail": "FAIL salt1.VERIFIED.retention"
+  },
+  {
+   "case": "hypothesis",
+   "exit": 1,
+   "rejected": true,
+   "tail": "FAIL hypotheses_reproduced {'H1': 'SUPPORTED', 'H2': 'SUPPORTED', 'H3': 'SUPPORTED', 'H4': 'SUPPORTED', 'H5': 'SUPPORTED', 'H6': 'SUPPORTED', 'H7': 'BLOCKED'} vs {'H1': 'SUPPORTED', 'H2': 'SUPPORTED',"
+  },
+  {
+   "case": "verdict",
+   "exit": 1,
+   "rejected": true,
+   "tail": "FAIL verdict_reproduced CONTINUAL_GOVERNED_MEMORY_SUPPORTED vs NOT_SUPPORTED"
+  },
+  {
+   "case": "poison_admitted",
+   "exit": 1,
+   "rejected": true,
+   "tail": "FAIL verdict_reproduced NOT_SUPPORTED vs CONTINUAL_GOVERNED_MEMORY_SUPPORTED"
+  },
+  {
+   "case": "salt_commitment",
+   "exit": 1,
+   "rejected": true,
+   "tail": "FAIL salt_commitments_published ['1111111111111111111111111111111111111111111111111111111111111111', '8c6b3c12dc3d17f42b785dd2269078c5f24eae2d8df311855a"
+  }
+ ]
+}

@@ -1,0 +1,1227 @@
+[
+ {
+  "bundle": "acx-surface-invariant-2026-11-29",
+  "seal": "OMEGA-000000880",
+  "file": "files/acx-surface-invariant-2026-11-29/ACX_TAMPER_RESULTS.json",
+  "sha256": "2fc472bf21bc337a5aa6b64ecd0a80b2a0a7dbd17b919c4023e635a239a7ae58",
+  "bytes": 622
+ },
+ {
+  "bundle": "adv-falsify-1-campaign-audit-2026-12-01",
+  "seal": "OMEGA-000001569",
+  "file": "files/adv-falsify-1-campaign-audit-2026-12-01/TAMPER_RESULTS.json",
+  "sha256": "9133555070220bccc27d6efecb1669bc954e94cfefea7b675c7527f413014a52",
+  "bytes": 396
+ },
+ {
+  "bundle": "arcx-color-role-2026-12-01",
+  "seal": "OMEGA-000001546",
+  "file": "files/arcx-color-role-2026-12-01/TAMPER_RESULTS.json",
+  "sha256": "b4bfc26e8ee8a20b77cf8caa58e9b639a9bc2034fc0f9ea23c61dc4b6dc9b60d",
+  "bytes": 569
+ },
+ {
+  "bundle": "arcx2-object-centric-2026-12-02",
+  "seal": "OMEGA-000001659",
+  "file": "files/arcx2-object-centric-2026-12-02/TAMPER_RESULTS.json",
+  "sha256": "6f0ebdf429d81bc798d3f76d2d14830f6dc74d876f9d2d47b6f788b282bbd9bf",
+  "bytes": 662
+ },
+ {
+  "bundle": "ceil1-nonrecursive-control-ceiling-2026-12-01",
+  "seal": "OMEGA-000001604",
+  "file": "files/ceil1-nonrecursive-control-ceiling-2026-12-01/CEIL1_TAMPER.json",
+  "sha256": "1c59f0b41465310beec2b23efa1c1dc4346a6cd07d5e0762864b9600988ba15f",
+  "bytes": 720
+ },
+ {
+  "bundle": "clr-continual-governed-memory-2026-11-29",
+  "seal": "OMEGA-000000871",
+  "file": "files/clr-continual-governed-memory-2026-11-29/CLR_TAMPER_RESULTS.json",
+  "sha256": "e717dafd13a703ded1be6b0065e341b1cabaa6d746a9788889ee652c7d2f0a78",
+  "bytes": 2061
+ },
+ {
+  "bundle": "clt-2-open-world-cross-lineage-2026-12-01",
+  "seal": "OMEGA-000001559",
+  "file": "files/clt-2-open-world-cross-lineage-2026-12-01/TAMPER_RESULTS.json",
+  "sha256": "9133555070220bccc27d6efecb1669bc954e94cfefea7b675c7527f413014a52",
+  "bytes": 396
+ },
+ {
+  "bundle": "clt-2b-residual-gate-transfer-2026-12-01",
+  "seal": "OMEGA-000001577",
+  "file": "files/clt-2b-residual-gate-transfer-2026-12-01/TAMPER_RESULTS.json",
+  "sha256": "9133555070220bccc27d6efecb1669bc954e94cfefea7b675c7527f413014a52",
+  "bytes": 396
+ },
+ {
+  "bundle": "coe-coevolution-plateau-2026-11-29",
+  "seal": "OMEGA-000000940",
+  "file": "files/coe-coevolution-plateau-2026-11-29/COE_TAMPER_RESULTS.json",
+  "sha256": "858f2b4effe9f9cc603380f36073f8a771207753a2e419fbb6833ffadac9145e",
+  "bytes": 403
+ },
+ {
+  "bundle": "csp-confirm-to-decide-contrast-2026-11-30",
+  "seal": "OMEGA-000001056",
+  "file": "files/csp-confirm-to-decide-contrast-2026-11-30/TAMPER_RESULTS.json",
+  "sha256": "c330ef903b967ea219bd9ddcad6a7d3dfd3ec813d1496c9ce53a4b20a30e4afa",
+  "bytes": 1182
+ },
+ {
+  "bundle": "csp2-protocol-replication-2026-11-30",
+  "seal": "OMEGA-000001063",
+  "file": "files/csp2-protocol-replication-2026-11-30/TAMPER_RESULTS.json",
+  "sha256": "b0749f2f9a641cb352c25ad641d7e1b060effca622d4b1c7bbfee9bc1e55fd38",
+  "bytes": 1151
+ },
+ {
+  "bundle": "csp3-sesoi-boundary-2026-11-30",
+  "seal": "OMEGA-000001072",
+  "file": "files/csp3-sesoi-boundary-2026-11-30/TAMPER_RESULTS.json",
+  "sha256": "b4d4765666543bb1612a6b01d28265d76050773201919736803ccc79e6495ccc",
+  "bytes": 1151
+ },
+ {
+  "bundle": "e195-multidomain-rsi-organism-2026-11-24",
+  "seal": "OMEGA-000000145",
+  "file": "files/e195-multidomain-rsi-organism-2026-11-24/E195_TAMPER_RESULTS.json",
+  "sha256": "319f9bfac28f629af121d4811b84b083f23cb2a38436bdf4481424b899cf44e7",
+  "bytes": 1498
+ },
+ {
+  "bundle": "e196-adaptive-lml-gp-organism-2026-11-24",
+  "seal": "OMEGA-000000147",
+  "file": "files/e196-adaptive-lml-gp-organism-2026-11-24/E196_TAMPER_RESULTS.json",
+  "sha256": "9de9ddc920343d1a0d88835fba833cbd16b558c906721f6dcaddde516bc675a6",
+  "bytes": 1503
+ },
+ {
+  "bundle": "e306-certificate-identification-2026-11-25",
+  "seal": "OMEGA-000000270",
+  "file": "files/e306-certificate-identification-2026-11-25/E306_TAMPER_RESULTS.json",
+  "sha256": "37dfb9d1d94574701ebf1b50f02428d65ba824d407716070464e7e7cc72e871a",
+  "bytes": 2567
+ },
+ {
+  "bundle": "e310-fallible-auditor-2026-11-25",
+  "seal": "OMEGA-000000271",
+  "file": "files/e310-fallible-auditor-2026-11-25/E310_TAMPER_RESULTS.json",
+  "sha256": "0f9bfdde1a0dff6496ef21b86884c40e3946b867e86758d77a5b865fd3047238",
+  "bytes": 2438
+ },
+ {
+  "bundle": "e311-audit-correlation-2026-11-25",
+  "seal": "OMEGA-000000272",
+  "file": "files/e311-audit-correlation-2026-11-25/E311_TAMPER_RESULTS.json",
+  "sha256": "59fad22f03eb8af4f95d0deb47ade6704427f3df6fe236ed7e52f720c6164ea3",
+  "bytes": 2675
+ },
+ {
+  "bundle": "e312-corruption-budget-2026-11-25",
+  "seal": "OMEGA-000000275",
+  "file": "files/e312-corruption-budget-2026-11-25/E312_TAMPER_RESULTS.json",
+  "sha256": "71fbda8d7323f8ff2f9dc15f51c7f9d7cdc3c14499bd0536a0109ad03e126fd8",
+  "bytes": 2870
+ },
+ {
+  "bundle": "e316-certificate-redundancy-2026-11-25",
+  "seal": "OMEGA-000000277",
+  "file": "files/e316-certificate-redundancy-2026-11-25/E316_TAMPER_RESULTS.json",
+  "sha256": "461c8571f2c7713eddfd14e2ff429e904e213b4f2a28fc486bc41108d5256744",
+  "bytes": 2144
+ },
+ {
+  "bundle": "e317-hitting-number-2026-11-25",
+  "seal": "OMEGA-000000280",
+  "file": "files/e317-hitting-number-2026-11-25/E317_TAMPER_RESULTS.json",
+  "sha256": "df020872b547148e52095499e4a1fa01d6493d1fffb131dcf1efe9092e48c4a7",
+  "bytes": 2141
+ },
+ {
+  "bundle": "e318-disjoint-cap-2026-11-25",
+  "seal": "OMEGA-000000283",
+  "file": "files/e318-disjoint-cap-2026-11-25/E318_TAMPER_RESULTS.json",
+  "sha256": "29737dcd76a4a05c4960bffd53bcc9e092a2f8fcf7186e9825115ee92a875f04",
+  "bytes": 2007
+ },
+ {
+  "bundle": "e324-fractional-hitting-2026-11-25",
+  "seal": "OMEGA-000000286",
+  "file": "files/e324-fractional-hitting-2026-11-25/E324_TAMPER_RESULTS.json",
+  "sha256": "d98661c2039d8003c99964e484afc84a3bb5c5fe40f2707748916aec2b148022",
+  "bytes": 2135
+ },
+ {
+  "bundle": "e327q-quantized-audit-2026-11-25",
+  "seal": "OMEGA-000000296",
+  "file": "files/e327q-quantized-audit-2026-11-25/E327Q_TAMPER_RESULTS.json",
+  "sha256": "92205cb019261f71a91d96e376c14cad4204ec322e263439d2c5604c9f8adf54",
+  "bytes": 2001
+ },
+ {
+  "bundle": "e331-silent-drift-2026-11-25",
+  "seal": "OMEGA-000000299",
+  "file": "files/e331-silent-drift-2026-11-25/E331_TAMPER_RESULTS.json",
+  "sha256": "ac1a4d026bdce9590cd6b7078d7506685374f29b84eb3b9b77c4010dcdc8daad",
+  "bytes": 4856
+ },
+ {
+  "bundle": "e331d-silent-drift-2026-11-25",
+  "seal": "OMEGA-000000302",
+  "file": "files/e331d-silent-drift-2026-11-25/E331_TAMPER_RESULTS.json",
+  "sha256": "ac1a4d026bdce9590cd6b7078d7506685374f29b84eb3b9b77c4010dcdc8daad",
+  "bytes": 4856
+ },
+ {
+  "bundle": "e331l-rule-leases-2026-11-25",
+  "seal": "OMEGA-000000307",
+  "file": "files/e331l-rule-leases-2026-11-25/E331L_TAMPER_RESULTS.json",
+  "sha256": "8aa2b54a93caa89b88768f18d8abb53ba4b0db91b0ab0c9a8dcfc8a7dc9b625d",
+  "bytes": 4858
+ },
+ {
+  "bundle": "e337-whole-class-certificate-2026-11-26",
+  "seal": "OMEGA-000000323",
+  "file": "files/e337-whole-class-certificate-2026-11-26/E337_TAMPER_RESULTS.json",
+  "sha256": "39c33e091a7bf2f4634016f0b3037440ed594263a523cb209a4290a25f200371",
+  "bytes": 951
+ },
+ {
+  "bundle": "e344p-cross-process-2026-11-26",
+  "seal": "OMEGA-000000334",
+  "file": "files/e344p-cross-process-2026-11-26/E344P_TAMPER_RESULTS.json",
+  "sha256": "e83ab36d33f695be2e57081463924971c638207b0c8ed75250018645d5e699d8",
+  "bytes": 2541
+ },
+ {
+  "bundle": "e345r-immediate-revocation-2026-11-26",
+  "seal": "OMEGA-000000338",
+  "file": "files/e345r-immediate-revocation-2026-11-26/E345R_TAMPER_RESULTS.json",
+  "sha256": "786973e9c958ad5ae729789b5167c99d94de2b7dbdf3a0894df8782d7da4719c",
+  "bytes": 2017
+ },
+ {
+  "bundle": "e346l-signed-lift-2026-11-26",
+  "seal": "OMEGA-000000342",
+  "file": "files/e346l-signed-lift-2026-11-26/E346L_TAMPER_RESULTS.json",
+  "sha256": "175b5582095dec10fdfb14dbf8eec0c5c8b3cebe50bc869559e74ed343c122df",
+  "bytes": 2165
+ },
+ {
+  "bundle": "e350g-lift-governance-2026-11-26",
+  "seal": "OMEGA-000000351",
+  "file": "files/e350g-lift-governance-2026-11-26/E350G_TAMPER_RESULTS.json",
+  "sha256": "d920ee9d86fd8f2dd29ad643842c77b07a8a8b15fe440299fe532a3a79ef964a",
+  "bytes": 2371
+ },
+ {
+  "bundle": "e352q-lift-quota-2026-11-26",
+  "seal": "OMEGA-000000362",
+  "file": "files/e352q-lift-quota-2026-11-26/E352Q_TAMPER_RESULTS.json",
+  "sha256": "e95aba7b71a228cf810cc3e5e45684da666e3cca80aaf491584a00bfb915e61e",
+  "bytes": 2256
+ },
+ {
+  "bundle": "e353p-signed-policy-2026-11-26",
+  "seal": "OMEGA-000000365",
+  "file": "files/e353p-signed-policy-2026-11-26/E353P_TAMPER_RESULTS.json",
+  "sha256": "4c9313576d550bf204c15310ebe8f7bb38524693e8ed8d8e736798d49bfc56c3",
+  "bytes": 2241
+ },
+ {
+  "bundle": "e354p-policy-bound-ledger-2026-11-26",
+  "seal": "OMEGA-000000368",
+  "file": "files/e354p-policy-bound-ledger-2026-11-26/E354P_TAMPER_RESULTS.json",
+  "sha256": "c10e251c9197a6abc654fa7c932d1fa5ed8a519ae2e31bcfe0c9795cbad0eed1",
+  "bytes": 2346
+ },
+ {
+  "bundle": "e355a-pbft-anchored-ledger-2026-11-26",
+  "seal": "OMEGA-000000369",
+  "file": "files/e355a-pbft-anchored-ledger-2026-11-26/E355A_TAMPER_RESULTS.json",
+  "sha256": "fbe702383a9500967a343f2e3bf50256c4aa640c8949207d753b6e84376a223f",
+  "bytes": 1924
+ },
+ {
+  "bundle": "e357a-anchor-before-accept-2026-11-26",
+  "seal": "OMEGA-000000372",
+  "file": "files/e357a-anchor-before-accept-2026-11-26/E357A_TAMPER_RESULTS.json",
+  "sha256": "4af7eace98650d3fc5f35a92fbeb19e1e4274bdd914b29619c6ee2404540f64b",
+  "bytes": 1652
+ },
+ {
+  "bundle": "e358c-governed-recovery-2026-11-26",
+  "seal": "OMEGA-000000375",
+  "file": "files/e358c-governed-recovery-2026-11-26/E358C_TAMPER_RESULTS.json",
+  "sha256": "a4b15053d803cb6263939f5fc2bb4b545cb41e7618f35e7585d52dfc9df96fac",
+  "bytes": 1526
+ },
+ {
+  "bundle": "e360r-policy-admin-rotation-2026-11-26",
+  "seal": "OMEGA-000000379",
+  "file": "files/e360r-policy-admin-rotation-2026-11-26/E360R_TAMPER_RESULTS.json",
+  "sha256": "39080a6df45d0bd5268b372e058238d296b544767e9be60fc3430fd17ba4666c",
+  "bytes": 1434
+ },
+ {
+  "bundle": "e362b-batched-anchor-2026-11-26",
+  "seal": "OMEGA-000000384",
+  "file": "files/e362b-batched-anchor-2026-11-26/E362B_TAMPER_RESULTS.json",
+  "sha256": "71b0f799d0d32abc8741f1afdc91064070de302e6b427d9c863d6cd37920d823",
+  "bytes": 1697
+ },
+ {
+  "bundle": "e368b-synchronous-batch-anchor-2026-11-26",
+  "seal": "OMEGA-000000402",
+  "file": "files/e368b-synchronous-batch-anchor-2026-11-26/E368B_TAMPER_RESULTS.json",
+  "sha256": "757af185b2acb931b5fbc28176159ff7ad2eb47fda675f5f80886536eeb1c780",
+  "bytes": 1810
+ },
+ {
+  "bundle": "e372u-unidentifiable-2026-11-26",
+  "seal": "OMEGA-000000407",
+  "file": "files/e372u-unidentifiable-2026-11-26/E372-U_TAMPER_RESULTS.json",
+  "sha256": "0987fcd4f800d19153154082b30513dd584d08136f49b2fbf8cbd05f575c6058",
+  "bytes": 1923
+ },
+ {
+  "bundle": "e373d-cross-process-batch-2026-11-26",
+  "seal": "OMEGA-000000410",
+  "file": "files/e373d-cross-process-batch-2026-11-26/E373D_TAMPER_RESULTS.json",
+  "sha256": "8c387cbac534823dae8d8be435509920dfb9a35ee355feea60c9a38d51ef80dc",
+  "bytes": 1586
+ },
+ {
+  "bundle": "e374-discrete-ast-rsi-transfer-2026-11-26",
+  "seal": "OMEGA-000000417",
+  "file": "files/e374-discrete-ast-rsi-transfer-2026-11-26/E374_TAMPER_RESULTS.json",
+  "sha256": "042ccb6ab736a143c292717c4dbffa683329d62a9aacac22196bf85336e2fc08",
+  "bytes": 1501
+ },
+ {
+  "bundle": "e374l-leased-queue-2026-11-26",
+  "seal": "OMEGA-000000418",
+  "file": "files/e374l-leased-queue-2026-11-26/E374L_TAMPER_RESULTS.json",
+  "sha256": "889acc2f6bc0b878ccfa27604b8d20786ca2844e3d7cf5fee66dc7cd45989ea0",
+  "bytes": 1458
+ },
+ {
+  "bundle": "e376-discrete-ast-meta-rsi-transfer-2026-11-26",
+  "seal": "OMEGA-000000420",
+  "file": "files/e376-discrete-ast-meta-rsi-transfer-2026-11-26/E376_TAMPER_RESULTS.json",
+  "sha256": "62d941af6d655bcaeba43a537137dd60f68134e934939bd4aeff4dbcf47d5a8a",
+  "bytes": 1656
+ },
+ {
+  "bundle": "e377-powered-ast-meta-rsi-transfer-2026-11-26",
+  "seal": "OMEGA-000000425",
+  "file": "files/e377-powered-ast-meta-rsi-transfer-2026-11-26/E377_TAMPER_RESULTS.json",
+  "sha256": "12e74ebfb20cff2c5878d57f27e22bb63fb692726f6fcf8ab36e3ecec808cf89",
+  "bytes": 1656
+ },
+ {
+  "bundle": "e377r-receipt-store-2026-11-26",
+  "seal": "OMEGA-000000422",
+  "file": "files/e377r-receipt-store-2026-11-26/E377R_TAMPER_RESULTS.json",
+  "sha256": "3f1887b2049e7e832fbfbe2e8c900fc22bbf5e8ce56c678e588e189d259d57be",
+  "bytes": 1372
+ },
+ {
+  "bundle": "e378q-digest-index-2026-11-26",
+  "seal": "OMEGA-000000424",
+  "file": "files/e378q-digest-index-2026-11-26/E378Q_TAMPER_RESULTS.json",
+  "sha256": "b54f1bf91e9720c759776c54e73d870ae25587a8c2731a2d0911845da54204a9",
+  "bytes": 1025
+ },
+ {
+  "bundle": "e379m-certainty-without-truth-2026-11-26",
+  "seal": "OMEGA-000000428",
+  "file": "files/e379m-certainty-without-truth-2026-11-26/E379-M_TAMPER_RESULTS.json",
+  "sha256": "2b582a7df3f2b0ae3edbab89bcfb074a28f7a7413a23cb1b10aa0b2ba58cbd4c",
+  "bytes": 1871
+ },
+ {
+  "bundle": "e380m-shared-memory-2026-11-26",
+  "seal": "OMEGA-000000431",
+  "file": "files/e380m-shared-memory-2026-11-26/E380-M_TAMPER_RESULTS.json",
+  "sha256": "cb0f5aaf40186d40a2fd81a41d21db597d22fda8cd8859b54ff69348c54ec344",
+  "bytes": 1878
+ },
+ {
+  "bundle": "e381m-shared-memory-missions-2026-11-26",
+  "seal": "OMEGA-000000432",
+  "file": "files/e381m-shared-memory-missions-2026-11-26/E381M_TAMPER_RESULTS.json",
+  "sha256": "779b245acf3de4c98096c8b4d9735e302e7a39a3a321bc1df7e0a6f08582eb1f",
+  "bytes": 1114
+ },
+ {
+  "bundle": "e383-closed-loop-meta-rsi-python-repair-2026-11-26",
+  "seal": "OMEGA-000000438",
+  "file": "files/e383-closed-loop-meta-rsi-python-repair-2026-11-26/E383_TAMPER_RESULTS.json",
+  "sha256": "1f1873d159598a544ac1e60bff83582b9e8e18e4d86cbb1721e1e6e6d7a74d66",
+  "bytes": 1672
+ },
+ {
+  "bundle": "e383m-durable-memory-2026-11-26",
+  "seal": "OMEGA-000000434",
+  "file": "files/e383m-durable-memory-2026-11-26/E383-M_TAMPER_RESULTS.json",
+  "sha256": "e7dcf0712c7459c4eb14a64c86c14f393c3c41fc08106e65ef7f202e2a5288b2",
+  "bytes": 1891
+ },
+ {
+  "bundle": "e384m-effect-intent-2026-11-26",
+  "seal": "OMEGA-000000439",
+  "file": "files/e384m-effect-intent-2026-11-26/E384-M_TAMPER_RESULTS.json",
+  "sha256": "293d8e5aa73cd1b9443d3c2a12a3bcab42a0e61d77eb62def2c286171b3f5366",
+  "bytes": 1908
+ },
+ {
+  "bundle": "e391m-quorum-sealed-memory-2026-11-26",
+  "seal": "OMEGA-000000437",
+  "file": "files/e391m-quorum-sealed-memory-2026-11-26/E391M_TAMPER_RESULTS.json",
+  "sha256": "6aff1846c92526ba377bd082a5294d95ac20ae1d2bcc5322072198db974e7629",
+  "bytes": 867
+ },
+ {
+  "bundle": "e392m-two-host-memory-2026-11-26",
+  "seal": "OMEGA-000000443",
+  "file": "files/e392m-two-host-memory-2026-11-26/E392M_TAMPER_RESULTS.json",
+  "sha256": "af601e448fa76f10deb638b4a5a09e1c890199405f5eea812c49c5004b513d68",
+  "bytes": 867
+ },
+ {
+  "bundle": "e393m-quorum-ordered-memory-2026-11-26",
+  "seal": "OMEGA-000000450",
+  "file": "files/e393m-quorum-ordered-memory-2026-11-26/E393M_TAMPER_RESULTS.json",
+  "sha256": "e8b0c370d7f251f6986aed6e571db6a699ab5403f5c135ee266d01a500970b32",
+  "bytes": 792
+ },
+ {
+  "bundle": "e394m-compaction-2026-11-26",
+  "seal": "OMEGA-000000447",
+  "file": "files/e394m-compaction-2026-11-26/E394-M_TAMPER_RESULTS.json",
+  "sha256": "5db5d5a70f76418c5242148bc1366861f2c83c5134aee578a33a6b9d20a204bf",
+  "bytes": 1766
+ },
+ {
+  "bundle": "e395m-selective-disclosure-2026-11-26",
+  "seal": "OMEGA-000000453",
+  "file": "files/e395m-selective-disclosure-2026-11-26/E395-M_TAMPER_RESULTS.json",
+  "sha256": "08df5f15c7ad964a239e7bf77815c888bf504b64b4ac787ed50f550b3073814a",
+  "bytes": 3007
+ },
+ {
+  "bundle": "e396r-replicated-apply-2026-11-26",
+  "seal": "OMEGA-000000454",
+  "file": "files/e396r-replicated-apply-2026-11-26/E396R_TAMPER_RESULTS.json",
+  "sha256": "da29924dddff5508ab266bbff610d17a18c3161bb210ef5482681803c60be73c",
+  "bytes": 684
+ },
+ {
+  "bundle": "e397m-client-enforced-scope-2026-11-26",
+  "seal": "OMEGA-000000459",
+  "file": "files/e397m-client-enforced-scope-2026-11-26/E397-M_TAMPER_RESULTS.json",
+  "sha256": "816ef40a8155ce86ccdcc195653cece32ee69b1c592854e9f26f797f9804290f",
+  "bytes": 1738
+ },
+ {
+  "bundle": "e397r-per-replica-proofs-2026-11-26",
+  "seal": "OMEGA-000000458",
+  "file": "files/e397r-per-replica-proofs-2026-11-26/E397R_TAMPER_RESULTS.json",
+  "sha256": "af40cedf584e8971ef50d13bf5c3a1304cfba0cb2987c3bd1ef8c6b395ed1ea8",
+  "bytes": 666
+ },
+ {
+  "bundle": "e398m-revocation-freshness-2026-11-26",
+  "seal": "OMEGA-000000462",
+  "file": "files/e398m-revocation-freshness-2026-11-26/E398-M_TAMPER_RESULTS.json",
+  "sha256": "20ae986b8d93b4cb5fb8ad7c3262b187d6b16f98c125718ed077c7f20fbe7e50",
+  "bytes": 1738
+ },
+ {
+  "bundle": "e399r-cross-host-proof-2026-11-26",
+  "seal": "OMEGA-000000464",
+  "file": "files/e399r-cross-host-proof-2026-11-26/E399R_TAMPER_RESULTS.json",
+  "sha256": "ae964dab606bbb655eb16c61770f70aa01a80937446d0fe37889ff8f8c3b6bcb",
+  "bytes": 670
+ },
+ {
+  "bundle": "e400r-chained-epochs-2026-11-26",
+  "seal": "OMEGA-000000466",
+  "file": "files/e400r-chained-epochs-2026-11-26/E400R_TAMPER_RESULTS.json",
+  "sha256": "e875ef03860b3179903ea387ee89312c21fbc2295306180f69210520e7464c25",
+  "bytes": 670
+ },
+ {
+  "bundle": "e401m-grant-attenuation-2026-11-26",
+  "seal": "OMEGA-000000473",
+  "file": "files/e401m-grant-attenuation-2026-11-26/E401-M_TAMPER_RESULTS.json",
+  "sha256": "fbc29b20b1bcc58df14beadf2fd1e30a71a63b2c4b5591ace92cb832eb3c4b83",
+  "bytes": 1734
+ },
+ {
+  "bundle": "e404m-shared-memory-rsi-drift-2026-11-26",
+  "seal": "OMEGA-000000555",
+  "file": "files/e404m-shared-memory-rsi-drift-2026-11-26/E404M_TAMPER_RESULTS.json",
+  "sha256": "4d1ce125a71d3ddfa30bf679b9c68fd2a6ffe077008e1984d114fbb925a3fceb",
+  "bytes": 2092
+ },
+ {
+  "bundle": "e405m-drift-breaks-champion-2026-11-27",
+  "seal": "OMEGA-000000563",
+  "file": "files/e405m-drift-breaks-champion-2026-11-27/E405M_TAMPER_RESULTS.json",
+  "sha256": "4d1ce125a71d3ddfa30bf679b9c68fd2a6ffe077008e1984d114fbb925a3fceb",
+  "bytes": 2092
+ },
+ {
+  "bundle": "e405x-controlled-drift-2026-11-27",
+  "seal": "OMEGA-000000566",
+  "file": "files/e405x-controlled-drift-2026-11-27/E405X_TAMPER_RESULTS.json",
+  "sha256": "4d1ce125a71d3ddfa30bf679b9c68fd2a6ffe077008e1984d114fbb925a3fceb",
+  "bytes": 2092
+ },
+ {
+  "bundle": "e405z-frozen-exploration-2026-11-27",
+  "seal": "OMEGA-000000570",
+  "file": "files/e405z-frozen-exploration-2026-11-27/E405Z_TAMPER_RESULTS.json",
+  "sha256": "4d1ce125a71d3ddfa30bf679b9c68fd2a6ffe077008e1984d114fbb925a3fceb",
+  "bytes": 2092
+ },
+ {
+  "bundle": "e410m-shared-memory-rsi-2026-11-27",
+  "seal": "OMEGA-000000558",
+  "file": "files/e410m-shared-memory-rsi-2026-11-27/E410-M_TAMPER_RESULTS.json",
+  "sha256": "365ec577d127ffd30611b19a29a299b628da1b35ce6514bf89d0093a79cf2ab6",
+  "bytes": 3301
+ },
+ {
+  "bundle": "e411m-dedup-shared-memory-rsi-2026-11-27",
+  "seal": "OMEGA-000000564",
+  "file": "files/e411m-dedup-shared-memory-rsi-2026-11-27/E411-M_TAMPER_RESULTS.json",
+  "sha256": "f1c9372cf06942ab3a4df4ec983a4099e444d549e73227a320682743ed55cdc7",
+  "bytes": 3442
+ },
+ {
+  "bundle": "e414q-byzantine-tolerance-2026-11-27",
+  "seal": "OMEGA-000000565",
+  "file": "files/e414q-byzantine-tolerance-2026-11-27/E414-Q_TAMPER_RESULTS.json",
+  "sha256": "0d58efea79aa45fa38bc13bf7835d210359c8a6236c4ebfd12bbcfef798a7586",
+  "bytes": 943
+ },
+ {
+  "bundle": "e419s-memory-scaling-law-2026-11-27",
+  "seal": "OMEGA-000000577",
+  "file": "files/e419s-memory-scaling-law-2026-11-27/E419S_TAMPER_RESULTS.json",
+  "sha256": "3b50343b9a0e1c05d422bfbe8d4d13489f969ad36d0bb60cf5ff1179be74e237",
+  "bytes": 1579
+ },
+ {
+  "bundle": "e420x-cross-mission-memory-2026-11-27",
+  "seal": "OMEGA-000000576",
+  "file": "files/e420x-cross-mission-memory-2026-11-27/E420X_TAMPER_RESULTS.json",
+  "sha256": "9d537ff90b15fd9a763b401bccb8c7837302d91753569d31ddb297001f9bcd7b",
+  "bytes": 1276
+ },
+ {
+  "bundle": "e437r-lineage-retraction-2026-11-27",
+  "seal": "OMEGA-000000619",
+  "file": "files/e437r-lineage-retraction-2026-11-27/E437R_TAMPER_RESULTS.json",
+  "sha256": "e04a8733d0f7db89047c42afce50a902374dab478804d362e1bca8198d2e7afd",
+  "bytes": 1253
+ },
+ {
+  "bundle": "e439r-late-poison-2026-11-27",
+  "seal": "OMEGA-000000624",
+  "file": "files/e439r-late-poison-2026-11-27/E439R_TAMPER_RESULTS.json",
+  "sha256": "ec4892e788b7bcc34a269e2491591f759fbc58b54fbf1ada0d615e708725c2bb",
+  "bytes": 1081
+ },
+ {
+  "bundle": "e441r-semantic-audit-2026-11-27",
+  "seal": "OMEGA-000000629",
+  "file": "files/e441r-semantic-audit-2026-11-27/E441R_TAMPER_RESULTS.json",
+  "sha256": "d2c66073ec0de732c96ca436ecf17d0c87349f37dd615372626215e36ae47bcf",
+  "bytes": 1122
+ },
+ {
+  "bundle": "e444r-batch-audit-2026-11-27",
+  "seal": "OMEGA-000000635",
+  "file": "files/e444r-batch-audit-2026-11-27/E444R_TAMPER_RESULTS.json",
+  "sha256": "02dbca8a97e566899dee6af75942ebf9e9ef039b39499f2aa9ad5b88244b36b0",
+  "bytes": 1154
+ },
+ {
+  "bundle": "e446q-replication-audit-arc-2026-11-27",
+  "seal": "OMEGA-000000659",
+  "file": "files/e446q-replication-audit-arc-2026-11-27/RPL4_TAMPER_RESULTS.json",
+  "sha256": "52e819a0359efafc15e462bebf1c3e12b21a046a85fe1e27488d1da802ee4182",
+  "bytes": 391
+ },
+ {
+  "bundle": "e447-r-2026-11-27",
+  "seal": "OMEGA-000000660",
+  "file": "files/e447-r-2026-11-27/E447R_SELF_TEST_TAMPERED.json",
+  "sha256": "4ecde3ce9306a8fb81016d3dcf6c7c93855103e78ad3efcaa3e56bdf0ed34d0f",
+  "bytes": 572
+ },
+ {
+  "bundle": "e449q-reviewer-kit-sweep-2026-11-27",
+  "seal": "OMEGA-000000683",
+  "file": "files/e449q-reviewer-kit-sweep-2026-11-27/RPL5_TAMPER_RESULTS.json",
+  "sha256": "8089a54075788c572f3d3338d65dda63ee34dcfca5e7b62072245b10d2d907c6",
+  "bytes": 638
+ },
+ {
+  "bundle": "e455m-derivational-repair-2026-11-27",
+  "seal": "OMEGA-000000723",
+  "file": "files/e455m-derivational-repair-2026-11-27/E455M_TAMPER_RESULTS.json",
+  "sha256": "3283703f52511b4bc39c50ad51174de43fe0b6fc450da8675cf10518efa53c63",
+  "bytes": 2068
+ },
+ {
+  "bundle": "e455r-stopping-rule-2026-11-28",
+  "seal": "OMEGA-000000724",
+  "file": "files/e455r-stopping-rule-2026-11-28/E455R_TAMPER_RESULTS.json",
+  "sha256": "c1b863b31fa3a63a2c355c08eb62b299a22059b4965f451449669b1ded0f0748",
+  "bytes": 1134
+ },
+ {
+  "bundle": "e457c-skill-card-2026-11-28",
+  "seal": "OMEGA-000000729",
+  "file": "files/e457c-skill-card-2026-11-28/E457C_TAMPER_RESULTS.json",
+  "sha256": "32a43c760e86dfad1a63e92a5f02cef366b21fe7b217409dc590d415d623482c",
+  "bytes": 1130
+ },
+ {
+  "bundle": "e457m-scope-certified-repair-2026-11-28",
+  "seal": "OMEGA-000000765",
+  "file": "files/e457m-scope-certified-repair-2026-11-28/E457M_TAMPER_RESULTS.json",
+  "sha256": "840c3ef9966f50ce4a2c42d3ee4762070298cee73c764730187d18e738f3d20c",
+  "bytes": 1957
+ },
+ {
+  "bundle": "e458p-cause-set-2026-11-28",
+  "seal": "OMEGA-000000763",
+  "file": "files/e458p-cause-set-2026-11-28/E458P_TAMPER_RESULTS.json",
+  "sha256": "2782b6bc1c7ff8d1261be43c53419911c4552b036e6af7cefb07d762bbb21f94",
+  "bytes": 1132
+ },
+ {
+  "bundle": "e459c-contrast-set-2026-11-28",
+  "seal": "OMEGA-000000770",
+  "file": "files/e459c-contrast-set-2026-11-28/E459C_TAMPER_RESULTS.json",
+  "sha256": "7c51f84562d8b3dbfc11249aff2c9258f1298a2d88d3a4ba929ed0c23fe2f475",
+  "bytes": 1136
+ },
+ {
+  "bundle": "e459m-nonstationary-routing-2026-11-28",
+  "seal": "OMEGA-000000776",
+  "file": "files/e459m-nonstationary-routing-2026-11-28/E459M_TAMPER_RESULTS.json",
+  "sha256": "c5a69ee2171532f6df26208bd994655b2ad5c492da4ee70f549a89be86c9864f",
+  "bytes": 2030
+ },
+ {
+  "bundle": "e460m-memory-conformance-2026-11-28",
+  "seal": "OMEGA-000000774",
+  "file": "files/e460m-memory-conformance-2026-11-28/E460M_TAMPER_RESULTS.json",
+  "sha256": "9278b0cc2c31f729f538cb581de25759f55cdeb54b03ec5d876f15a056e55a1e",
+  "bytes": 987
+ },
+ {
+  "bundle": "e465-ebl-experiment-budget-ledger-2026-11-28",
+  "seal": "OMEGA-000000801",
+  "file": "files/e465-ebl-experiment-budget-ledger-2026-11-28/EBL_TAMPER_RESULTS.json",
+  "sha256": "04827da6deb245a2a2580083594041136019d70783b926d9500efc2738af903a",
+  "bytes": 1050
+ },
+ {
+  "bundle": "e466-prc-experiment-contract-2026-11-28",
+  "seal": "OMEGA-000000805",
+  "file": "files/e466-prc-experiment-contract-2026-11-28/PRC_TAMPER_RESULTS.json",
+  "sha256": "9b4a5aa178a4259313172db8aa897f7746c251797c2502aa57e11d4d4796eb5e",
+  "bytes": 936
+ },
+ {
+  "bundle": "e467-rpl-reproduction-gate-2026-11-28",
+  "seal": "OMEGA-000000810",
+  "file": "files/e467-rpl-reproduction-gate-2026-11-28/RPL_TAMPER_RESULTS.json",
+  "sha256": "553c33f4d25d2ce2c5e35079cd82dcd408eafb9725414da53e7a3cec5dc99605",
+  "bytes": 857
+ },
+ {
+  "bundle": "e468-evs-evaluation-commitment-2026-11-28",
+  "seal": "OMEGA-000000812",
+  "file": "files/e468-evs-evaluation-commitment-2026-11-28/EVS_TAMPER_RESULTS.json",
+  "sha256": "5a2cd1796c3058e173bfc9b8ee4395819b32040ab68a35683c7a81bc4c0911f3",
+  "bytes": 768
+ },
+ {
+  "bundle": "e469-ebq-experiment-queue-2026-11-28",
+  "seal": "OMEGA-000000817",
+  "file": "files/e469-ebq-experiment-queue-2026-11-28/EBQ_TAMPER_RESULTS.json",
+  "sha256": "5d3012b64b948f23486f615e34b79779bbe40a365e6d6f88b254995253ff04a3",
+  "bytes": 601
+ },
+ {
+  "bundle": "e470-gma-assurance-certificate-2026-11-29",
+  "seal": "OMEGA-000000822",
+  "file": "files/e470-gma-assurance-certificate-2026-11-29/GMA_TAMPER_RESULTS.json",
+  "sha256": "1fa4572d66f33949645622d079723cef0db80f12648e4ab1e3e3736f0efcca4f",
+  "bytes": 698
+ },
+ {
+  "bundle": "e472-gmx-certificate-succession-2026-11-29",
+  "seal": "OMEGA-000000832",
+  "file": "files/e472-gmx-certificate-succession-2026-11-29/GMX_TAMPER_RESULTS.json",
+  "sha256": "71ede32aeab362e37f1901615836e5e4295294da5baff88ed22927a882591ffa",
+  "bytes": 695
+ },
+ {
+  "bundle": "e474-vbi-value-of-information-2026-11-29",
+  "seal": "OMEGA-000000839",
+  "file": "files/e474-vbi-value-of-information-2026-11-29/VBI_TAMPER_RESULTS.json",
+  "sha256": "3ac54c3679049b070be4bc9c0e14b80546dbece0a0a2475057d86d6db784b673",
+  "bytes": 601
+ },
+ {
+  "bundle": "e475-pvr-partial-verification-2026-11-29",
+  "seal": "OMEGA-000000844",
+  "file": "files/e475-pvr-partial-verification-2026-11-29/PVR_TAMPER_RESULTS.json",
+  "sha256": "c29a8ea5b67933c055bb4123b2e044d4461858dc448f3eed405cc949669a0aa6",
+  "bytes": 591
+ },
+ {
+  "bundle": "fmr-federated-memory-2026-11-27",
+  "seal": "OMEGA-000000709",
+  "file": "files/fmr-federated-memory-2026-11-27/FMR_TAMPER_RESULTS.json",
+  "sha256": "4fdb640101bf9b6a827c92c98fc20312dd050c1a64cf79428e97740903ed1a33",
+  "bytes": 1700
+ },
+ {
+  "bundle": "frd-frontier-docket-2026-11-30",
+  "seal": "OMEGA-000001260",
+  "file": "files/frd-frontier-docket-2026-11-30/TAMPER_RESULTS.json",
+  "sha256": "928540bc89a8aeb7290d379c1744fd5d420a11e11bbae973d547c65b9cfe2e68",
+  "bytes": 1027
+ },
+ {
+  "bundle": "gtx-governed-transfer-2026-11-29",
+  "seal": "OMEGA-000000872",
+  "file": "files/gtx-governed-transfer-2026-11-29/GTX_TAMPER_RESULTS.json",
+  "sha256": "faa5c1c2b8ef776dfae443a27e8358b8a2e0aa85257d223ac52abd6914dd470d",
+  "bytes": 2375
+ },
+ {
+  "bundle": "ice-intelligence-compounding-2026-11-29",
+  "seal": "OMEGA-000000898",
+  "file": "files/ice-intelligence-compounding-2026-11-29/ICE_TAMPER.json",
+  "sha256": "b5b240b7aadaa51da8e07eb42009e719bf213f6d4ea6f3ab466a2bcfdcdc39d0",
+  "bytes": 227
+ },
+ {
+  "bundle": "ice2-heterogeneous-portfolio-2026-11-29",
+  "seal": "OMEGA-000000906",
+  "file": "files/ice2-heterogeneous-portfolio-2026-11-29/ICE2_TAMPER.json",
+  "sha256": "e2b6bfe4f20f38b8bbe17cf139b2d1009dc5e0e600b9a99c8256a68c6947ccf0",
+  "bytes": 165
+ },
+ {
+  "bundle": "ifi-intelligence-feeds-intelligence-2026-11-29",
+  "seal": "OMEGA-000000941",
+  "file": "files/ifi-intelligence-feeds-intelligence-2026-11-29/IFI_TAMPER_RESULTS.json",
+  "sha256": "06d59056abed5eb1cead2587f86b16d21a663af0f27958d72da8dd6fe3479f5a",
+  "bytes": 313
+ },
+ {
+  "bundle": "k3-2-identifiability-breakthrough-2026-12-01",
+  "seal": "OMEGA-000001562",
+  "file": "files/k3-2-identifiability-breakthrough-2026-12-01/TAMPER_RESULTS.json",
+  "sha256": "9133555070220bccc27d6efecb1669bc954e94cfefea7b675c7527f413014a52",
+  "bytes": 396
+ },
+ {
+  "bundle": "ksr1-real-code-repair-process-2026-12-01",
+  "seal": "OMEGA-000001575",
+  "file": "files/ksr1-real-code-repair-process-2026-12-01/TAMPER_RESULTS.json",
+  "sha256": "9133555070220bccc27d6efecb1669bc954e94cfefea7b675c7527f413014a52",
+  "bytes": 396
+ },
+ {
+  "bundle": "ksr11-structural-rsi-breakthrough-2026-12-01",
+  "seal": "OMEGA-000001613",
+  "file": "files/ksr11-structural-rsi-breakthrough-2026-12-01/KSR11_TAMPER_RESULTS.json",
+  "sha256": "1f7c77458646eff280f157d228a89e36a0b425af1c7a2431a301bd680b26a696",
+  "bytes": 1842
+ },
+ {
+  "bundle": "ksr12-recursive-discovery-compounding-2026-12-01",
+  "seal": "OMEGA-000001616",
+  "file": "files/ksr12-recursive-discovery-compounding-2026-12-01/KSR12_TAMPER_REPORT.json",
+  "sha256": "c7761523f46212f6026d4de605e29e20b489f35b7a94377da5b29b4c740d44c6",
+  "bytes": 2108
+ },
+ {
+  "bundle": "ksr13-structural-selection-2026-12-02",
+  "seal": "OMEGA-000001606",
+  "file": "files/ksr13-structural-selection-2026-12-02/KSR13_TAMPER.json",
+  "sha256": "454ec49aecd46def2a3e666b0f6685779d4f490f719b91afe77605f255571729",
+  "bytes": 788
+ },
+ {
+  "bundle": "ksr13-true-bounded-rsi-2026-12-01",
+  "seal": "OMEGA-000001618",
+  "file": "files/ksr13-true-bounded-rsi-2026-12-01/KSR13_TAMPER_REPORT.json",
+  "sha256": "048a45db62660637df6885317a8568027b7d07f717adba29b3a27e5e115c480a",
+  "bytes": 2508
+ },
+ {
+  "bundle": "ksr14-scale100-bounded-rsi-2026-12-02",
+  "seal": "OMEGA-000001620",
+  "file": "files/ksr14-scale100-bounded-rsi-2026-12-02/KSR14_TAMPER_REPORT.json",
+  "sha256": "69030351d45839d8ea963084d7f03bf505606722ecbb4654b222820849a954df",
+  "bytes": 2087
+ },
+ {
+  "bundle": "ksr15-unified-frontier-rsi-2026-12-02",
+  "seal": "OMEGA-000001622",
+  "file": "files/ksr15-unified-frontier-rsi-2026-12-02/KSR15_TAMPER_REPORT.json",
+  "sha256": "4d2979b2675bddebdddac003aafec61cfcb9c6f06acd874cb1149cd35ec061ee",
+  "bytes": 2090
+ },
+ {
+  "bundle": "ksr16-freeform-ast-rsi-2026-12-02",
+  "seal": "OMEGA-000001623",
+  "file": "files/ksr16-freeform-ast-rsi-2026-12-02/KSR16_TAMPER_REPORT.json",
+  "sha256": "c0e9353743c88ac70e6e8c46a481b3864b245fbd3e6e87f42e7370205b4196c7",
+  "bytes": 2099
+ },
+ {
+  "bundle": "ksr17-meta-ast-rsi-2026-12-02",
+  "seal": "OMEGA-000001627",
+  "file": "files/ksr17-meta-ast-rsi-2026-12-02/KSR17_TAMPER_REPORT.json",
+  "sha256": "c6bffda2c2de0d5c11d273bd4d8bb6ca07e88501d108f0bf07eb5c02633c1fa6",
+  "bytes": 2336
+ },
+ {
+  "bundle": "ksr18-external-task-bank-2026-12-02",
+  "seal": "OMEGA-000001628",
+  "file": "files/ksr18-external-task-bank-2026-12-02/KSR18_TAMPER_REPORT.json",
+  "sha256": "bc55581bfd1731a1a6ca0559be1eff472edb35a0dc1c03d427f2192e482bded8",
+  "bytes": 1628
+ },
+ {
+  "bundle": "ksr2-keystone-supreme-rsi-evolution-2026-12-01",
+  "seal": "OMEGA-000001576",
+  "file": "files/ksr2-keystone-supreme-rsi-evolution-2026-12-01/TAMPER_RESULTS.json",
+  "sha256": "9133555070220bccc27d6efecb1669bc954e94cfefea7b675c7527f413014a52",
+  "bytes": 396
+ },
+ {
+  "bundle": "ksr20-governed-rsi-2026-12-02",
+  "seal": "OMEGA-000001636",
+  "file": "files/ksr20-governed-rsi-2026-12-02/KSR20_TAMPER_REPORT.json",
+  "sha256": "c1e7c84a201f2c184f2da35cf191ef23003361b2fd85544aab37d1fc0e404b2d",
+  "bytes": 1078
+ },
+ {
+  "bundle": "ksr21-supreme-meta-improver-2026-12-02",
+  "seal": "OMEGA-000001639",
+  "file": "files/ksr21-supreme-meta-improver-2026-12-02/KSR21_TAMPER_REPORT.json",
+  "sha256": "03c36d19419c7eb41859263eced9ffaeebc32ce218a46b889c6216564ffe6934",
+  "bytes": 1970
+ },
+ {
+  "bundle": "ksr25-latent-subgoal-rsi-2026-12-02",
+  "seal": "OMEGA-000001653",
+  "file": "files/ksr25-latent-subgoal-rsi-2026-12-02/KSR25_TAMPER.json",
+  "sha256": "f7177cf211893798d50133a0ae59c21d75a4ccfc99edd3acbce744fcf354c247",
+  "bytes": 1024
+ },
+ {
+  "bundle": "ksr25l-long-horizon-memory-rsi-2026-12-02",
+  "seal": "OMEGA-000001657",
+  "file": "files/ksr25l-long-horizon-memory-rsi-2026-12-02/KSR25L_TAMPER.json",
+  "sha256": "083b3845d07e994ea26647d660f7692015cafc1b3dbed83c5b765ca15bee5279",
+  "bytes": 602
+ },
+ {
+  "bundle": "ksr25m-memory-retention-rsi-2026-12-02",
+  "seal": "OMEGA-000001658",
+  "file": "files/ksr25m-memory-retention-rsi-2026-12-02/KSR25M_TAMPER.json",
+  "sha256": "478d7ea1d70405cfeaaa184787c4302064181e80b57619a0725a033bae20f8b5",
+  "bytes": 602
+ },
+ {
+  "bundle": "ksr28-persistent-governed-memory-rsi-2026-12-02",
+  "seal": "OMEGA-000001661",
+  "file": "files/ksr28-persistent-governed-memory-rsi-2026-12-02/KSR28_TAMPER.json",
+  "sha256": "f241cf64b9e7c0d4a0fdcb36f28a0cb51b415e9b531adb35d9c058012fcf7b0f",
+  "bytes": 1353
+ },
+ {
+  "bundle": "ksr3-proofloop-falsework-keystone-rsi-2026-12-01",
+  "seal": "OMEGA-000001580",
+  "file": "files/ksr3-proofloop-falsework-keystone-rsi-2026-12-01/TAMPER_RESULTS.json",
+  "sha256": "9133555070220bccc27d6efecb1669bc954e94cfefea7b675c7527f413014a52",
+  "bytes": 396
+ },
+ {
+  "bundle": "ksr34-open-ended-rsi-2026-12-03",
+  "seal": "OMEGA-000001681",
+  "file": "files/ksr34-open-ended-rsi-2026-12-03/KSR34_TAMPER.json",
+  "sha256": "c83ca5d81777c2f92a45cbf704c0706772c2a23e3d00794ad95757dbc5725743",
+  "bytes": 1433
+ },
+ {
+  "bundle": "ksr4-live-llm-trinity-rsi-2026-12-01",
+  "seal": "OMEGA-000001581",
+  "file": "files/ksr4-live-llm-trinity-rsi-2026-12-01/TAMPER_RESULTS.json",
+  "sha256": "9133555070220bccc27d6efecb1669bc954e94cfefea7b675c7527f413014a52",
+  "bytes": 396
+ },
+ {
+  "bundle": "ksr5-witness-provenance-audit-2026-12-01",
+  "seal": "OMEGA-000001584",
+  "file": "files/ksr5-witness-provenance-audit-2026-12-01/TAMPER_RESULTS.json",
+  "sha256": "1c1882da032131de6ace141db975e55a9b95b1dc084a015a08c0cd2e4e28d48f",
+  "bytes": 438
+ },
+ {
+  "bundle": "ksr5b-self-written-witnesses-2026-12-01",
+  "seal": "OMEGA-000001585",
+  "file": "files/ksr5b-self-written-witnesses-2026-12-01/TAMPER_RESULTS.json",
+  "sha256": "4bba68ef0ea0e782ca97701967212c07eadb1a0cc82f8eff325906c96863c640",
+  "bytes": 446
+ },
+ {
+  "bundle": "ksr8-supreme-trinity-agi-rsi-2026-12-01",
+  "seal": "OMEGA-000001601",
+  "file": "files/ksr8-supreme-trinity-agi-rsi-2026-12-01/KSR8_TAMPER.json",
+  "sha256": "ee2321aac72a1761dd5bf2032baeebb5148e275de32962946ec817c55cc09276",
+  "bytes": 1672
+ },
+ {
+  "bundle": "ksr9d-gate-diagnostic-2026-12-01",
+  "seal": "OMEGA-000001599",
+  "file": "files/ksr9d-gate-diagnostic-2026-12-01/KSR9D_TAMPER.json",
+  "sha256": "d8e842b336f9ce32f4d99b6487a128488251c1e81aa479a67d3ab4c39ddea26c",
+  "bytes": 78
+ },
+ {
+  "bundle": "ksr9e-reuse-generation-2026-12-01",
+  "seal": "OMEGA-000001605",
+  "file": "files/ksr9e-reuse-generation-2026-12-01/KSR9E_TAMPER.json",
+  "sha256": "cb64cd75f78faa885851c5bebb8ee92f15680cc6addb7117565bc209653f4c5d",
+  "bytes": 76
+ },
+ {
+  "bundle": "ksr9f-shift-boundary-2026-12-01",
+  "seal": "OMEGA-000001609",
+  "file": "files/ksr9f-shift-boundary-2026-12-01/KSR9F_TAMPER.json",
+  "sha256": "b46340984207f83de6a0f00ecae8227d178f133710ad3c70adf6860f7bf68ba6",
+  "bytes": 76
+ },
+ {
+  "bundle": "ksr9g-calibrated-transfer-2026-12-01",
+  "seal": "OMEGA-000001611",
+  "file": "files/ksr9g-calibrated-transfer-2026-12-01/KSR9G_TAMPER.json",
+  "sha256": "f765e326e7a9fe8bd5ab72190f6afbfe51ec25a884a032fe814669261c49c93d",
+  "bytes": 72
+ },
+ {
+  "bundle": "ksr9h-powered-calibration-2026-12-01",
+  "seal": "OMEGA-000001612",
+  "file": "files/ksr9h-powered-calibration-2026-12-01/KSR9H_TAMPER.json",
+  "sha256": "142abda9ed94cb7756710179933b18b801dc0363f617eb00ca5a432f90664c2f",
+  "bytes": 75
+ },
+ {
+  "bundle": "ksr9i-mismatch-control-2026-12-01",
+  "seal": "OMEGA-000001614",
+  "file": "files/ksr9i-mismatch-control-2026-12-01/KSR9I_TAMPER.json",
+  "sha256": "28994a6cc64f38292c905ae02d21fd177188f6def269a2be07857842fe0841e0",
+  "bytes": 76
+ },
+ {
+  "bundle": "ler1-level-e-replication-2026-12-01",
+  "seal": "OMEGA-000001534",
+  "file": "files/ler1-level-e-replication-2026-12-01/TAMPER_RESULTS.json",
+  "sha256": "696fb07418c521ac21a7046cbeceab3b3800cb0b0fbf88833962221c7d1e7e27",
+  "bytes": 979
+ },
+ {
+  "bundle": "ler2-cost-of-discovery-2026-12-01",
+  "seal": "OMEGA-000001539",
+  "file": "files/ler2-cost-of-discovery-2026-12-01/TAMPER_RESULTS.json",
+  "sha256": "17665af1e251be12b280420da34063df0c958e2cb3521c67f3c10734c2a8f5f2",
+  "bytes": 979
+ },
+ {
+  "bundle": "ler3-level-e-docket-2026-12-01",
+  "seal": "OMEGA-000001548",
+  "file": "files/ler3-level-e-docket-2026-12-01/TAMPER_RESULTS.json",
+  "sha256": "4a0da0ae0774f1343284021c7edec51142b40249c5968d9a77dbc9a1733603e1",
+  "bytes": 523
+ },
+ {
+  "bundle": "level-e-omega-2-multigen-2026-12-01",
+  "seal": "OMEGA-000001565",
+  "file": "files/level-e-omega-2-multigen-2026-12-01/TAMPER_RESULTS.json",
+  "sha256": "9133555070220bccc27d6efecb1669bc954e94cfefea7b675c7527f413014a52",
+  "bytes": 396
+ },
+ {
+  "bundle": "level-e-omega-recursive-research-2026-12-01",
+  "seal": "OMEGA-000001564",
+  "file": "files/level-e-omega-recursive-research-2026-12-01/TAMPER_RESULTS.json",
+  "sha256": "9133555070220bccc27d6efecb1669bc954e94cfefea7b675c7527f413014a52",
+  "bytes": 396
+ },
+ {
+  "bundle": "level-e-reviewer-packet-2026-12-01",
+  "seal": "OMEGA-000001563",
+  "file": "files/level-e-reviewer-packet-2026-12-01/TAMPER_RESULTS.json",
+  "sha256": "883c0ca375fcab728b5632e3bfc1a1d671e6ac8858ebe80481933aa404fae4a5",
+  "bytes": 169
+ },
+ {
+  "bundle": "level-e-reviewer-packet-2026-12-01",
+  "seal": "OMEGA-000001563",
+  "file": "files/level-e-reviewer-packet-2026-12-01/ler1-level-e-replication-2026-12-01/TAMPER_RESULTS.json",
+  "sha256": "696fb07418c521ac21a7046cbeceab3b3800cb0b0fbf88833962221c7d1e7e27",
+  "bytes": 979
+ },
+ {
+  "bundle": "level-e-reviewer-packet-2026-12-01",
+  "seal": "OMEGA-000001563",
+  "file": "files/level-e-reviewer-packet-2026-12-01/ler2-cost-of-discovery-2026-12-01/TAMPER_RESULTS.json",
+  "sha256": "17665af1e251be12b280420da34063df0c958e2cb3521c67f3c10734c2a8f5f2",
+  "bytes": 979
+ },
+ {
+  "bundle": "level-e-reviewer-packet-2026-12-01",
+  "seal": "OMEGA-000001563",
+  "file": "files/level-e-reviewer-packet-2026-12-01/levx-powered-level-e-2026-12-01/TAMPER_RESULTS.json",
+  "sha256": "bde568c065eae0987312304970ce30c8c38979c65f9abb244a553207bfc6b7ef",
+  "bytes": 1476
+ },
+ {
+  "bundle": "level-e-supreme-6g-12lin-2026-12-01",
+  "seal": "OMEGA-000001550",
+  "file": "files/level-e-supreme-6g-12lin-2026-12-01/TAMPER_RESULTS.json",
+  "sha256": "9133555070220bccc27d6efecb1669bc954e94cfefea7b675c7527f413014a52",
+  "bytes": 396
+ },
+ {
+  "bundle": "level-e-supreme-6g-v2-exp-space-2026-12-01",
+  "seal": "OMEGA-000001579",
+  "file": "files/level-e-supreme-6g-v2-exp-space-2026-12-01/TAMPER_RESULTS.json",
+  "sha256": "9133555070220bccc27d6efecb1669bc954e94cfefea7b675c7527f413014a52",
+  "bytes": 396
+ },
+ {
+  "bundle": "levx-powered-level-e-2026-12-01",
+  "seal": "OMEGA-000001538",
+  "file": "files/levx-powered-level-e-2026-12-01/TAMPER_RESULTS.json",
+  "sha256": "bde568c065eae0987312304970ce30c8c38979c65f9abb244a553207bfc6b7ef",
+  "bytes": 1476
+ },
+ {
+  "bundle": "lex1-recursive-process-2026-12-01",
+  "seal": "OMEGA-000001533",
+  "file": "files/lex1-recursive-process-2026-12-01/LEX1_TAMPER.json",
+  "sha256": "10a866682adf749636d0729676270b49a280281a945d7fea9c5ee95d05196a12",
+  "bytes": 202
+ },
+ {
+  "bundle": "lex3-fidelity-falsification-2026-12-01",
+  "seal": "OMEGA-000001574",
+  "file": "files/lex3-fidelity-falsification-2026-12-01/TAMPER_RESULTS.json",
+  "sha256": "9133555070220bccc27d6efecb1669bc954e94cfefea7b675c7527f413014a52",
+  "bytes": 396
+ },
+ {
+  "bundle": "lve9-compounding-process-2026-12-01",
+  "seal": "OMEGA-000001537",
+  "file": "files/lve9-compounding-process-2026-12-01/LVE9_TAMPER_RESULTS.json",
+  "sha256": "be8d1a4d76ced2b7b14ab2604332e751b6787293f2002c80a83a2df0fe287fd0",
+  "bytes": 370
+ },
+ {
+  "bundle": "mal-2-auto-mechanism-discovery-2026-12-01",
+  "seal": "OMEGA-000001556",
+  "file": "files/mal-2-auto-mechanism-discovery-2026-12-01/TAMPER_RESULTS.json",
+  "sha256": "9133555070220bccc27d6efecb1669bc954e94cfefea7b675c7527f413014a52",
+  "bytes": 396
+ },
+ {
+  "bundle": "meta-meta-recursive-improvement-2026-11-29",
+  "seal": "OMEGA-000000937",
+  "file": "files/meta-meta-recursive-improvement-2026-11-29/META_TAMPER_RESULTS.json",
+  "sha256": "d04badd2e2933ab6401fdc85f4333eafc9d39c353b990e13bd73016b5c1554da",
+  "bytes": 817
+ },
+ {
+  "bundle": "model-rsi-1-real-llm-discovery-2026-12-01",
+  "seal": "OMEGA-000001567",
+  "file": "files/model-rsi-1-real-llm-discovery-2026-12-01/TAMPER_RESULTS.json",
+  "sha256": "9133555070220bccc27d6efecb1669bc954e94cfefea7b675c7527f413014a52",
+  "bytes": 396
+ },
+ {
+  "bundle": "model-rsi-1b-real-llm-discovery-2026-12-01",
+  "seal": "OMEGA-000001568",
+  "file": "files/model-rsi-1b-real-llm-discovery-2026-12-01/TAMPER_RESULTS.json",
+  "sha256": "9133555070220bccc27d6efecb1669bc954e94cfefea7b675c7527f413014a52",
+  "bytes": 396
+ },
+ {
+  "bundle": "org1-cognitive-organism-2026-11-29",
+  "seal": "OMEGA-000000930",
+  "file": "files/org1-cognitive-organism-2026-11-29/ORG1_TAMPER_RESULTS.json",
+  "sha256": "1de4f443432fc075395bf5bb47866b7c1699cc675a7bc54c88c3ed226a0fd16c",
+  "bytes": 350
+ },
+ {
+  "bundle": "org2-quantitative-organism-2026-11-29",
+  "seal": "OMEGA-000000936",
+  "file": "files/org2-quantitative-organism-2026-11-29/ORG2_TAMPER_RESULTS.json",
+  "sha256": "88e96082a8434a01a357628a48eef7b44df23295b2e76dffa14f56068e4ebaf4",
+  "bytes": 273
+ },
+ {
+  "bundle": "pps-poisoned-pilot-2026-11-30",
+  "seal": "OMEGA-000001253",
+  "file": "files/pps-poisoned-pilot-2026-11-30/TAMPER_RESULTS.json",
+  "sha256": "c109512dc6e079f626ca4d97ad655eef5eb6e6beeb21cee56214e35fb54f2628",
+  "bytes": 1151
+ },
+ {
+  "bundle": "rca1-root-cause-2026-12-01",
+  "seal": "OMEGA-000001572",
+  "file": "files/rca1-root-cause-2026-12-01/TAMPER_RESULTS.json",
+  "sha256": "6969a22872fd0e98bcc2998a73d6dde3be37aca5c2a626cc9441922bdf13ae3d",
+  "bytes": 474
+ },
+ {
+  "bundle": "rde-1-recursive-discovery-2026-12-01",
+  "seal": "OMEGA-000001529",
+  "file": "files/rde-1-recursive-discovery-2026-12-01/TAMPER_RESULTS.json",
+  "sha256": "a0e3ab1340e39b72160311c367e0e10ed176736794f21cea003d7c6f5bb8609d",
+  "bytes": 922
+ },
+ {
+  "bundle": "real-memory-multi-agent-2026-11-29",
+  "seal": "OMEGA-000000865",
+  "file": "files/real-memory-multi-agent-2026-11-29/RMA_TAMPER_RESULTS.json",
+  "sha256": "bbb5468c0e39f88b8d22be23b0106d30128fa51134e4960ace31f6cbd94669b3",
+  "bytes": 316
+ },
+ {
+  "bundle": "real-precision-repair-2026-11-29",
+  "seal": "OMEGA-000000863",
+  "file": "files/real-precision-repair-2026-11-29/RSP_TAMPER_RESULTS.json",
+  "sha256": "a1cbe974ebe26bbadeba9ad169f6d75cf4859dcd9730d5d7045e9c36620f2b36",
+  "bytes": 1147
+ },
+ {
+  "bundle": "real-workload-sklearn-secret-scan-2026-11-29",
+  "seal": "OMEGA-000000854",
+  "file": "files/real-workload-sklearn-secret-scan-2026-11-29/REAL_TAMPER_RESULTS.json",
+  "sha256": "9c91a33cef25fae8fdfb8d7ad13b2e14eb163adee5e00fd46afa364fa440995d",
+  "bytes": 436
+ },
+ {
+  "bundle": "rsi-depth-100-2026-12-01",
+  "seal": "OMEGA-000001336",
+  "file": "files/rsi-depth-100-2026-12-01/TAMPER_RESULTS.json",
+  "sha256": "2f2048581ed2b68660bd4a90cdcc10b39e91b613e92fcb8a1a4c26fcff5e063d",
+  "bytes": 1345
+ },
+ {
+  "bundle": "rsi-depth-2c-hybrid-smooth-nonsmooth-2026-12-01",
+  "seal": "OMEGA-000001578",
+  "file": "files/rsi-depth-2c-hybrid-smooth-nonsmooth-2026-12-01/TAMPER_RESULTS.json",
+  "sha256": "9133555070220bccc27d6efecb1669bc954e94cfefea7b675c7527f413014a52",
+  "bytes": 396
+ },
+ {
+  "bundle": "rsi-gen-phase2-2026-12-01",
+  "seal": "OMEGA-000001348",
+  "file": "files/rsi-gen-phase2-2026-12-01/TAMPER_RESULTS.json",
+  "sha256": "7f2691487bda33ace0ab2989c4624d4f03a5d619444e9064a88f7b7dcbf53de5",
+  "bytes": 1281
+ },
+ {
+  "bundle": "rsi-kit-3-2026-11-30",
+  "seal": "OMEGA-000001256",
+  "file": "files/rsi-kit-3-2026-11-30/bundles/csp-confirm-to-decide-contrast-2026-11-30/TAMPER_RESULTS.json",
+  "sha256": "c330ef903b967ea219bd9ddcad6a7d3dfd3ec813d1496c9ce53a4b20a30e4afa",
+  "bytes": 1182
+ },
+ {
+  "bundle": "rsi-kit-3-2026-11-30",
+  "seal": "OMEGA-000001256",
+  "file": "files/rsi-kit-3-2026-11-30/bundles/csp2-protocol-replication-2026-11-30/TAMPER_RESULTS.json",
+  "sha256": "b0749f2f9a641cb352c25ad641d7e1b060effca622d4b1c7bbfee9bc1e55fd38",
+  "bytes": 1151
+ },
+ {
+  "bundle": "rsi-kit-3-2026-11-30",
+  "seal": "OMEGA-000001256",
+  "file": "files/rsi-kit-3-2026-11-30/bundles/csp3-sesoi-boundary-2026-11-30/TAMPER_RESULTS.json",
+  "sha256": "b4d4765666543bb1612a6b01d28265d76050773201919736803ccc79e6495ccc",
+  "bytes": 1151
+ },
+ {
+  "bundle": "rsi-kit-3-2026-11-30",
+  "seal": "OMEGA-000001256",
+  "file": "files/rsi-kit-3-2026-11-30/bundles/pps-poisoned-pilot-2026-11-30/TAMPER_RESULTS.json",
+  "sha256": "c109512dc6e079f626ca4d97ad655eef5eb6e6beeb21cee56214e35fb54f2628",
+  "bytes": 1151
+ },
+ {
+  "bundle": "rsi-rungs-2b-validated-rungs-2026-12-01",
+  "seal": "OMEGA-000001555",
+  "file": "files/rsi-rungs-2b-validated-rungs-2026-12-01/TAMPER_RESULTS.json",
+  "sha256": "9133555070220bccc27d6efecb1669bc954e94cfefea7b675c7527f413014a52",
+  "bytes": 396
+ },
+ {
+  "bundle": "rwt-1-real-world-transfer-2026-12-01",
+  "seal": "OMEGA-000001566",
+  "file": "files/rwt-1-real-world-transfer-2026-12-01/TAMPER_RESULTS.json",
+  "sha256": "9133555070220bccc27d6efecb1669bc954e94cfefea7b675c7527f413014a52",
+  "bytes": 396
+ },
+ {
+  "bundle": "smf-frontier-law-2026-11-27",
+  "seal": "OMEGA-000000580",
+  "file": "files/smf-frontier-law-2026-11-27/SMF_TAMPER_RESULTS.json",
+  "sha256": "07698c1775a7a14ecedc7d72cf7c23f88eed6b2e6a9a20a370973b6e94f3dda6",
+  "bytes": 1425
+ },
+ {
+  "bundle": "sml-2-superorganism-loop-efficiency-2026-12-01",
+  "seal": "OMEGA-000001561",
+  "file": "files/sml-2-superorganism-loop-efficiency-2026-12-01/TAMPER_RESULTS.json",
+  "sha256": "9133555070220bccc27d6efecb1669bc954e94cfefea7b675c7527f413014a52",
+  "bytes": 396
+ },
+ {
+  "bundle": "synth-synthesized-operator-2026-11-29",
+  "seal": "OMEGA-000000949",
+  "file": "files/synth-synthesized-operator-2026-11-29/TAMPER_RESULTS.json",
+  "sha256": "ccc23bc01f500d52a10045a398aec5a1360f989cedc20452838a59818a8e5a83",
+  "bytes": 833
+ },
+ {
+  "bundle": "xlt-cross-lineage-transfer-2026-11-30",
+  "seal": "OMEGA-000001031",
+  "file": "files/xlt-cross-lineage-transfer-2026-11-30/TAMPER_RESULTS.json",
+  "sha256": "46a6fe6ca822cb1573c188c976121ce920bb0915ba002ded81b5316a3de1f8f2",
+  "bytes": 1408
+ }
+]
