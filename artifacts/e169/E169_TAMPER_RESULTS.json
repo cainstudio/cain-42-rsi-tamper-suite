@@ -1,0 +1,55 @@
+{
+ "schema": "cain42.e169.tamper.v1",
+ "fixtures": [
+  {
+   "fixture": "status overclaim",
+   "rejected": true,
+   "returncode": 1,
+   "last": "FAIL merkle"
+  },
+  {
+   "fixture": "sealed score changed",
+   "rejected": true,
+   "returncode": 1,
+   "last": "FAIL merkle"
+  },
+  {
+   "fixture": "prereg changed",
+   "rejected": true,
+   "returncode": 1,
+   "last": "FAIL prereg"
+  },
+  {
+   "fixture": "signature altered",
+   "rejected": true,
+   "returncode": 1,
+   "last": "FAIL signature"
+  },
+  {
+   "fixture": "hash altered",
+   "rejected": true,
+   "returncode": 1,
+   "last": "FAIL hashes ['E169_BASELINE.json']"
+  },
+  {
+   "fixture": "file deleted",
+   "rejected": true,
+   "returncode": 1,
+   "last": "FAIL merkle"
+  },
+  {
+   "fixture": "unlisted file",
+   "rejected": true,
+   "returncode": 1,
+   "last": "FAIL no unlisted file ['injected.txt']"
+  },
+  {
+   "fixture": "H1 verdict flipped",
+   "rejected": true,
+   "returncode": 1,
+   "last": "FAIL merkle"
+  }
+ ],
+ "all_rejected": true,
+ "count": 8
+}

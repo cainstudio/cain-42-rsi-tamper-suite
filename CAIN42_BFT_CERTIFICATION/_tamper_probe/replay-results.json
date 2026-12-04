@@ -1,0 +1,49 @@
+{
+ "artifact_meta": {
+  "build": "2026-09-22T14:42:33.357459+00:00",
+  "cluster_id": "cain-cert-qf3-5e3ae0",
+  "commit": "a075ca6fa6ca70b158a87607c7a3c4ffba0af5b6",
+  "epoch": 42,
+  "evidence_reference": "CAIN42_BFT_CERTIFICATION/replay-results.json",
+  "input_digest": "c7fe1f388d03a7ee3efc6d0c39ba44b44886f05da95042f91b9f5b539afa6ef1",
+  "result": "PASS",
+  "test_id": "replay-results.json",
+  "version": "1.0.0"
+ },
+ "cases": [
+  {
+   "expect": "idempotent",
+   "first": {
+    "status": "COMMITTED"
+   },
+   "label": "same_request_id_same_payload",
+   "second": {
+    "accepted": true,
+    "reason": "CACHED_IDEMPOTENT",
+    "status": "CACHED_IDEMPOTENT"
+   }
+  },
+  {
+   "expect": "rejected",
+   "first": {
+    "status": "COMMITTED"
+   },
+   "label": "same_request_id_different_payload",
+   "second": {
+    "accepted": false,
+    "reason": "Conflicting request payload for existing request_id 'replay-267691c0'",
+    "status": "CONFLICTING_REQUEST_DETECTED"
+   }
+  },
+  {
+   "expect": "rejected",
+   "label": "stale_certificate_rewound_sequence",
+   "second": {
+    "accepted": false,
+    "verdict": "CORRUPTED"
+   }
+  }
+ ],
+ "cluster_id": "cain-cert-qf3-5e3ae0",
+ "overall": "PASS"
+}

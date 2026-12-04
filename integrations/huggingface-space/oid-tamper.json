@@ -1,0 +1,42 @@
+{
+ "schema": "cain42.oid.tamper.v1",
+ "study": "OID",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-28T13:42:09Z",
+ "count": 8,
+ "rejected": 8,
+ "cases": [
+  {
+   "bundle": "e458-xfr-abstraction-transfer-2026-11-28",
+   "rejected": true
+  },
+  {
+   "bundle": "omr-operational-mission-receipt-2026-11-28",
+   "rejected": true
+  },
+  {
+   "bundle": "e457m-scope-certified-repair-2026-11-28",
+   "rejected": true
+  },
+  {
+   "bundle": "tsm-tombstone-merge-2026-11-28",
+   "rejected": true
+  },
+  {
+   "bundle": "e458p-cause-set-2026-11-28",
+   "rejected": true
+  },
+  {
+   "bundle": "amr-anchored-mission-receipt-2026-11-28",
+   "rejected": true
+  },
+  {
+   "bundle": "e457c-skill-card-2026-11-28",
+   "rejected": true
+  },
+  {
+   "bundle": "cmj-colony-merge-2026-11-28",
+   "rejected": true
+  }
+ ]
+}

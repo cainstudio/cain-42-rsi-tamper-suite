@@ -1,0 +1,62 @@
+{
+ "schema": "cain42.trb.tamper.v1",
+ "count": 11,
+ "rejected": 11,
+ "results": [
+  {
+   "mutation": "verdict",
+   "rejected": true,
+   "tail": "213/214 checks passed"
+  },
+  {
+   "mutation": "h1",
+   "rejected": true,
+   "tail": "213/214 checks passed"
+  },
+  {
+   "mutation": "h3",
+   "rejected": true,
+   "tail": "211/214 checks passed"
+  },
+  {
+   "mutation": "first_capture",
+   "rejected": true,
+   "tail": "213/214 checks passed"
+  },
+  {
+   "mutation": "confirm_true",
+   "rejected": true,
+   "tail": "213/214 checks passed"
+  },
+  {
+   "mutation": "clone_true",
+   "rejected": true,
+   "tail": "213/214 checks passed"
+  },
+  {
+   "mutation": "world",
+   "rejected": true,
+   "tail": "213/214 checks passed"
+  },
+  {
+   "mutation": "memory_count",
+   "rejected": true,
+   "tail": "213/214 checks passed"
+  },
+  {
+   "mutation": "memory_value",
+   "rejected": true,
+   "tail": ""
+  },
+  {
+   "mutation": "memory_hash",
+   "rejected": true,
+   "tail": "213/214 checks passed"
+  },
+  {
+   "mutation": "salt",
+   "rejected": true,
+   "tail": "165/214 checks passed"
+  }
+ ]
+}

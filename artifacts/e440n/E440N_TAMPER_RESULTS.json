@@ -1,0 +1,46 @@
+{
+ "schema": "cain42.e440n.tamper.v1",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "post_seal": true,
+ "count": 8,
+ "rejected": 8,
+ "clean_copy_passes": true,
+ "cases": [
+  {
+   "mutation": "NONE (clean copy)",
+   "rejected": false
+  },
+  {
+   "mutation": "verdict",
+   "rejected": true
+  },
+  {
+   "mutation": "headline",
+   "rejected": true
+  },
+  {
+   "mutation": "measurement",
+   "rejected": true
+  },
+  {
+   "mutation": "H2 verdict",
+   "rejected": true
+  },
+  {
+   "mutation": "row",
+   "rejected": true
+  },
+  {
+   "mutation": "manifest hash",
+   "rejected": true
+  },
+  {
+   "mutation": "merkle",
+   "rejected": true
+  },
+  {
+   "mutation": "missing",
+   "rejected": true
+  }
+ ]
+}

@@ -1,0 +1,86 @@
+{
+ "schema": "cain42.depth.tamper.v1",
+ "study": "RSI-DEPTH",
+ "cases": [
+  {
+   "case": "prereg",
+   "expected": "prereg hash",
+   "failed": [
+    "prereg hash"
+   ],
+   "ok": true
+  },
+  {
+   "case": "rows-salt",
+   "expected": "salts used",
+   "failed": [
+    "salts used"
+   ],
+   "ok": true
+  },
+  {
+   "case": "hypothesis",
+   "expected": "every hypothesis recomputes",
+   "failed": [
+    "every hypothesis recomputes"
+   ],
+   "ok": true
+  },
+  {
+   "case": "verdict",
+   "expected": "verdict",
+   "failed": [
+    "verdict"
+   ],
+   "ok": true
+  },
+  {
+   "case": "primary",
+   "expected": "primary claim",
+   "failed": [
+    "primary claim"
+   ],
+   "ok": true
+  },
+  {
+   "case": "d-star",
+   "expected": "every hypothesis recomputes",
+   "failed": [
+    "every hypothesis recomputes",
+    "hypothesis count",
+    "primary claim",
+    "verdict"
+   ],
+   "ok": true
+  },
+  {
+   "case": "salt",
+   "expected": "salt commitment",
+   "failed": [
+    "salt commitment",
+    "salts used"
+   ],
+   "ok": true
+  },
+  {
+   "case": "manifest-hash",
+   "expected": "file hashes",
+   "failed": [
+    "manifest signature",
+    "file hashes"
+   ],
+   "ok": true
+  },
+  {
+   "case": "signature",
+   "expected": "manifest signature",
+   "failed": [
+    "manifest signature"
+   ],
+   "ok": true
+  }
+ ],
+ "passed": 9,
+ "total": 9,
+ "all_rejected": true
+}

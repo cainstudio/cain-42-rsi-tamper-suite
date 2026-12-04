@@ -1,0 +1,56 @@
+{
+ "count": 7,
+ "rejected": 7,
+ "all_rejected": true,
+ "cases": [
+  {
+   "case": "verdict flipped",
+   "rejected": true,
+   "tail": [
+    "VERIFY FAILED: verdict"
+   ]
+  },
+  {
+   "case": "H1 flipped",
+   "rejected": true,
+   "tail": [
+    "VERIFY FAILED: hypotheses"
+   ]
+  },
+  {
+   "case": "external status flipped",
+   "rejected": true,
+   "tail": [
+    "VERIFY FAILED: external review status"
+   ]
+  },
+  {
+   "case": "attestation verdict altered",
+   "rejected": true,
+   "tail": [
+    "cryptography.exceptions.InvalidSignature"
+   ]
+  },
+  {
+   "case": "kit file altered",
+   "rejected": true,
+   "tail": [
+    "VERIFY FAILED: kit hash verify_all.py"
+   ]
+  },
+  {
+   "case": "preregistration edited",
+   "rejected": true,
+   "tail": [
+    "VERIFY FAILED: preregistration hash"
+   ]
+  },
+  {
+   "case": "unlisted extra file",
+   "rejected": true,
+   "tail": [
+    "VERIFY FAILED: no unlisted files"
+   ]
+  }
+ ]
+}

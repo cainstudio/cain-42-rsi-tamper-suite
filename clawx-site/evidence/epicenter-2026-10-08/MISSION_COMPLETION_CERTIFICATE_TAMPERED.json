@@ -1,0 +1,41 @@
+{
+ "body": {
+  "agent_identity": "agent:ops-1",
+  "assurance_state": "ACTIVE",
+  "authority_version": "auth-1",
+  "certificate_id": "cert-1",
+  "completed_subgoals": [
+   "s-deploy",
+   "s-health"
+  ],
+  "completion_verdict": "IN_DOUBT",
+  "effects_observed": [
+   "service_up",
+   "health_ok"
+  ],
+  "evidence_digest": "ev-demo-digest",
+  "evidence_grade": "E4_INDEPENDENTLY_VERIFIED",
+  "final_state": "COMPLETED",
+  "mission_graph_digest": "graph-demo-digest",
+  "mission_id": "mission-demo-1",
+  "mission_version": "1",
+  "nonce": "cert-1",
+  "objective": "deploy service X to prod-1",
+  "plan_version": "1",
+  "prediction_state": "TRUSTED",
+  "principal": "human:root",
+  "recovery_count": 0,
+  "replan_count": 0,
+  "required_subgoals": [
+   "s-deploy",
+   "s-health"
+  ],
+  "timestamp": 1791479025.2063541,
+  "valid_until": 1791482625.2063541,
+  "verifier_version": "1"
+ },
+ "digest": "3a6852ddff7e76d689257b4d96da3af3a140c45520a44eb531ba820676ff75d0",
+ "signature": "wk2u4J1mlqqIEY/DI1Kew/HzZYPOwwbl8aELXgnuGwSrFlK+CSAavPv8bN7nvNA5ANd1qt0Qm2ChW4JgeT2mBA==",
+ "signer_pub": "YwV4dSNSXp1MJpL4DR85Ke66bZHXj+TLUov3IBlWDvc=",
+ "version": 1
+}

@@ -1,0 +1,163 @@
+{
+ "schema": "cain42.e369.tamper.v1",
+ "count": 26,
+ "rejected": 26,
+ "results": [
+  {
+   "mutation": "verdict -> NOT_SUPPORTED",
+   "target": "E369_RUN_REPORT.json",
+   "rejected": true,
+   "output": "1408/1410 checks passed\nFAIL pooled verdict: NOT_SUPPORTED vs FLAT_BUDGET_TIMING_LAW_SUPPORTED\nFAIL headline verdict:"
+  },
+  {
+   "mutation": "flat bound changed",
+   "target": "E369_RUN_REPORT.json",
+   "rejected": true,
+   "output": "hain 11: \nFAIL chain 12: \nFAIL chain 13: \nFAIL chain 14: \nFAIL chain 15: \nFAIL chain 16: \nFAIL chain 17: \nFAIL chain 18: \nFAIL chain 19: \nFAIL chain 20: \nFAIL chain 21: \nFAIL chain 22: \nFAIL chain 23:"
+  },
+  {
+   "mutation": "adapt bound changed",
+   "target": "E369_RUN_REPORT.json",
+   "rejected": true,
+   "output": "hain 11: \nFAIL chain 12: \nFAIL chain 13: \nFAIL chain 14: \nFAIL chain 15: \nFAIL chain 16: \nFAIL chain 17: \nFAIL chain 18: \nFAIL chain 19: \nFAIL chain 20: \nFAIL chain 21: \nFAIL chain 22: \nFAIL chain 23:"
+  },
+  {
+   "mutation": "burst bound changed",
+   "target": "E369_RUN_REPORT.json",
+   "rejected": true,
+   "output": "hain 11: \nFAIL chain 12: \nFAIL chain 13: \nFAIL chain 14: \nFAIL chain 15: \nFAIL chain 16: \nFAIL chain 17: \nFAIL chain 18: \nFAIL chain 19: \nFAIL chain 20: \nFAIL chain 21: \nFAIL chain 22: \nFAIL chain 23:"
+  },
+  {
+   "mutation": "round size changed",
+   "target": "E369_RUN_REPORT.json",
+   "rejected": true,
+   "output": "hain 11: \nFAIL chain 12: \nFAIL chain 13: \nFAIL chain 14: \nFAIL chain 15: \nFAIL chain 16: \nFAIL chain 17: \nFAIL chain 18: \nFAIL chain 19: \nFAIL chain 20: \nFAIL chain 21: \nFAIL chain 22: \nFAIL chain 23:"
+  },
+  {
+   "mutation": "cost changed",
+   "target": "E369_RUN_REPORT.json",
+   "rejected": true,
+   "output": "hain 11: \nFAIL chain 12: \nFAIL chain 13: \nFAIL chain 14: \nFAIL chain 15: \nFAIL chain 16: \nFAIL chain 17: \nFAIL chain 18: \nFAIL chain 19: \nFAIL chain 20: \nFAIL chain 21: \nFAIL chain 22: \nFAIL chain 23:"
+  },
+  {
+   "mutation": "flat_at_cost changed",
+   "target": "E369_RUN_REPORT.json",
+   "rejected": true,
+   "output": "hain 11: \nFAIL chain 12: \nFAIL chain 13: \nFAIL chain 14: \nFAIL chain 15: \nFAIL chain 16: \nFAIL chain 17: \nFAIL chain 18: \nFAIL chain 19: \nFAIL chain 20: \nFAIL chain 21: \nFAIL chain 22: \nFAIL chain 23:"
+  },
+  {
+   "mutation": "mean_by_t changed",
+   "target": "E369_RUN_REPORT.json",
+   "rejected": true,
+   "output": "hain 11: \nFAIL chain 12: \nFAIL chain 13: \nFAIL chain 14: \nFAIL chain 15: \nFAIL chain 16: \nFAIL chain 17: \nFAIL chain 18: \nFAIL chain 19: \nFAIL chain 20: \nFAIL chain 21: \nFAIL chain 22: \nFAIL chain 23:"
+  },
+  {
+   "mutation": "K_fast changed",
+   "target": "E369_RUN_REPORT.json",
+   "rejected": true,
+   "output": "hain 11: \nFAIL chain 12: \nFAIL chain 13: \nFAIL chain 14: \nFAIL chain 15: \nFAIL chain 16: \nFAIL chain 17: \nFAIL chain 18: \nFAIL chain 19: \nFAIL chain 20: \nFAIL chain 21: \nFAIL chain 22: \nFAIL chain 23:"
+  },
+  {
+   "mutation": "K0 changed",
+   "target": "E369_RUN_REPORT.json",
+   "rejected": true,
+   "output": "hain 11: \nFAIL chain 12: \nFAIL chain 13: \nFAIL chain 14: \nFAIL chain 15: \nFAIL chain 16: \nFAIL chain 17: \nFAIL chain 18: \nFAIL chain 19: \nFAIL chain 20: \nFAIL chain 21: \nFAIL chain 22: \nFAIL chain 23:"
+  },
+  {
+   "mutation": "horizon changed",
+   "target": "E369_RUN_REPORT.json",
+   "rejected": true,
+   "output": "hain 10: \nFAIL chain 11: \nFAIL chain 12: \nFAIL chain 13: \nFAIL chain 14: \nFAIL chain 15: \nFAIL chain 16: \nFAIL chain 17: \nFAIL chain 18: \nFAIL chain 19: \nFAIL chain 20: \nFAIL chain 21: \nFAIL chain 22:"
+  },
+  {
+   "mutation": "R changed",
+   "target": "E369_RUN_REPORT.json",
+   "rejected": true,
+   "output": "hain 11: \nFAIL chain 12: \nFAIL chain 13: \nFAIL chain 14: \nFAIL chain 15: \nFAIL chain 16: \nFAIL chain 17: \nFAIL chain 18: \nFAIL chain 19: \nFAIL chain 20: \nFAIL chain 21: \nFAIL chain 22: \nFAIL chain 23:"
+  },
+  {
+   "mutation": "H2 verdict changed",
+   "target": "E369_RUN_REPORT.json",
+   "rejected": true,
+   "output": "1409/1410 checks passed\nFAIL primary H2_adaptive_doubles_the_bound: NOT_SUPPORTED vs SUPPORTED"
+  },
+  {
+   "mutation": "H6 verdict changed",
+   "target": "E369_RUN_REPORT.json",
+   "rejected": true,
+   "output": "1409/1410 checks passed\nFAIL H6 derived:"
+  },
+  {
+   "mutation": "H8 verdict changed",
+   "target": "E369_RUN_REPORT.json",
+   "rejected": true,
+   "output": "1409/1410 checks passed\nFAIL primary H8_dev_selection: NOT_SUPPORTED vs SUPPORTED"
+  },
+  {
+   "mutation": "selection changed",
+   "target": "E369_RUN_REPORT.json",
+   "rejected": true,
+   "output": " replication H8_dev_selection: SUPPORTED vs NOT_SUPPORTED\nFAIL pooled verdict: FLAT_BUDGET_TIMING_LAW_SUPPORTED vs NOT_SUPPORTED\nFAIL replication verdict: \nFAIL H6 derived: \nFAIL selection recomputed:"
+  },
+  {
+   "mutation": "dev instance changed",
+   "target": "E369_RUN_REPORT.json",
+   "rejected": true,
+   "output": "1409/1410 checks passed\nFAIL selection recomputed:"
+  },
+  {
+   "mutation": "chain hash changed",
+   "target": "E369_RUN_REPORT.json",
+   "rejected": true,
+   "output": "1409/1410 checks passed\nFAIL chain 0:"
+  },
+  {
+   "mutation": "summary flat count changed",
+   "target": "E369_RUN_REPORT.json",
+   "rejected": true,
+   "output": "1409/1410 checks passed\nFAIL summary all flat_exact: 23 vs 24"
+  },
+  {
+   "mutation": "summary adapt count changed",
+   "target": "E369_RUN_REPORT.json",
+   "rejected": true,
+   "output": "1409/1410 checks passed\nFAIL summary all adapt_double: 23 vs 24"
+  },
+  {
+   "mutation": "replication verdict changed",
+   "target": "E369_RUN_REPORT.json",
+   "rejected": true,
+   "output": "1409/1410 checks passed\nFAIL replication verdict:"
+  },
+  {
+   "mutation": "v1 bounds changed",
+   "target": "E369_RUN_REPORT.v1.json",
+   "rejected": true,
+   "output": "1409/1410 checks passed\nFAIL v1/v2 bounds identical:"
+  },
+  {
+   "mutation": "D1 removed",
+   "target": "E369_DEVIATIONS.json",
+   "rejected": true,
+   "output": "kgkw/b/verify_e369_offline.py\", line 64, in main\n    ck(\"reporting\" in dev[\"deviations\"][0][\"kind\"], \"D1 reporting-only\")\n                      ~~~~~~~~~~~~~~~~~^^^\nIndexError: list index out of range"
+  },
+  {
+   "mutation": "salt changed",
+   "target": "E369_SALT_REVEALED.json",
+   "rejected": true,
+   "output": "1409/1410 checks passed\nFAIL salt primary commitment:"
+  },
+  {
+   "mutation": "extra unlisted file",
+   "target": "*",
+   "rejected": true,
+   "output": "1409/1410 checks passed\nFAIL no unlisted files: ['INJECTED.md']"
+  },
+  {
+   "mutation": "signed headline changed",
+   "target": "manifest",
+   "rejected": true,
+   "output": "1408/1410 checks passed\nFAIL manifest signature: \nFAIL headline verdict:"
+  }
+ ]
+}

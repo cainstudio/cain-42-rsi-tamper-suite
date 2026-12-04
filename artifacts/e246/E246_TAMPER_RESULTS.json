@@ -1,0 +1,49 @@
+{
+ "schema": "cain42.e246.tamper.v1",
+ "count": 6,
+ "all_rejected": true,
+ "control": {
+  "fixture": "control",
+  "verifier_rc": 0,
+  "passed": true,
+  "tail": "{\"schema\": \"cain42.e246.verify.v1\", \"checks\": 36, \"passed\": 36, \"failed\": [], \"verdict\": \"NOT_SUPPORTED\"}"
+ },
+ "fixtures": [
+  {
+   "fixture": "per_world_changed",
+   "verifier_rc": 1,
+   "rejected": true,
+   "tail": "arginal verdict\", \"ok\": false, \"detail\": \"{'mean_diff': -0.06640979970310595, 'ci95': [-0.13719670907996412, 0.0036277207777120294], 'p_one_sided': 0.03248375812093953}\"}], \"verdict\": \"NOT_SUPPORTED\"}"
+  },
+  {
+   "fixture": "mean_changed",
+   "verifier_rc": 1,
+   "rejected": true,
+   "tail": "{\"schema\": \"cain42.e246.verify.v1\", \"checks\": 36, \"passed\": 35, \"failed\": [{\"check\": \"G3 mean\", \"ok\": false, \"detail\": \"0.32924362181171063 vs 0.0\"}], \"verdict\": \"NOT_SUPPORTED\"}"
+  },
+  {
+   "fixture": "h1_flipped",
+   "verifier_rc": 1,
+   "rejected": true,
+   "tail": "essor verdict\", \"ok\": false, \"detail\": \"{'mean_diff': -0.00015344873723616235, 'ci95': [-0.047096390524081766, 0.042117666654998366], 'p_one_sided': 0.4962518740629685}\"}], \"verdict\": \"NOT_SUPPORTED\"}"
+  },
+  {
+   "fixture": "verdict_flipped",
+   "verifier_rc": 1,
+   "rejected": true,
+   "tail": "{\"schema\": \"cain42.e246.verify.v1\", \"checks\": 36, \"passed\": 35, \"failed\": [{\"check\": \"verdict\", \"ok\": false, \"detail\": \"NOT_SUPPORTED vs RSI_POLICY_SUPPORTED\"}], \"verdict\": \"NOT_SUPPORTED\"}"
+  },
+  {
+   "fixture": "unlisted",
+   "verifier_rc": 1,
+   "rejected": true,
+   "tail": "{\"schema\": \"cain42.e246.verify.v1\", \"checks\": 36, \"passed\": 35, \"failed\": [{\"check\": \"no unlisted\", \"ok\": false, \"detail\": \"['EXTRA.txt']\"}], \"verdict\": \"NOT_SUPPORTED\"}"
+  },
+  {
+   "fixture": "engine_source",
+   "verifier_rc": 1,
+   "rejected": true,
+   "tail": "{\"schema\": \"cain42.e246.verify.v1\", \"checks\": 36, \"passed\": 35, \"failed\": [{\"check\": \"code withheld\", \"ok\": false, \"detail\": \"\"}], \"verdict\": \"NOT_SUPPORTED\"}"
+  }
+ ]
+}

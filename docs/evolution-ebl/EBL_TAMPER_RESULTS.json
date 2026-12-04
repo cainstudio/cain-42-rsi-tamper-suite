@@ -1,0 +1,62 @@
+{
+ "schema": "cain42.ebl.tamper.v1",
+ "count": 11,
+ "rejected": 11,
+ "results": [
+  {
+   "mutation": "verdict",
+   "rejected": true,
+   "detail": "\"failed\":["
+  },
+  {
+   "mutation": "h1_verdict",
+   "rejected": true,
+   "detail": "\"failed\":["
+  },
+  {
+   "mutation": "ledger_solved",
+   "rejected": true,
+   "detail": "\"failed\":["
+  },
+  {
+   "mutation": "static_attempts",
+   "rejected": true,
+   "detail": "\"failed\":["
+  },
+  {
+   "mutation": "trust_overdraft",
+   "rejected": true,
+   "detail": "\"failed\":["
+  },
+  {
+   "mutation": "salt",
+   "rejected": true,
+   "detail": "\"failed\":["
+  },
+  {
+   "mutation": "row",
+   "rejected": true,
+   "detail": "\"failed\":["
+  },
+  {
+   "mutation": "row_overdraft",
+   "rejected": true,
+   "detail": "\"failed\":["
+  },
+  {
+   "mutation": "memory_semantic",
+   "rejected": true,
+   "detail": "\"failed\":["
+  },
+  {
+   "mutation": "memory_hash",
+   "rejected": true,
+   "detail": "\"failed\":["
+  },
+  {
+   "mutation": "missing_file",
+   "rejected": true,
+   "detail": "\"failed\":["
+  }
+ ]
+}

@@ -1,0 +1,77 @@
+{
+ "schema": "cain42.e458p.tamper.v1",
+ "count": 14,
+ "rejected": 14,
+ "cases": [
+  {
+   "case": "row replay flipped",
+   "rejected": true,
+   "rc": 1
+  },
+  {
+   "case": "mean support altered",
+   "rejected": true,
+   "rc": 1
+  },
+  {
+   "case": "verdict flipped",
+   "rejected": true,
+   "rc": 1
+  },
+  {
+   "case": "H1 verdict flipped",
+   "rejected": true,
+   "rc": 1
+  },
+  {
+   "case": "salt altered",
+   "rejected": true,
+   "rc": 1
+  },
+  {
+   "case": "prereg altered",
+   "rejected": true,
+   "rc": 1
+  },
+  {
+   "case": "memory entry value altered",
+   "rejected": true,
+   "rc": 1
+  },
+  {
+   "case": "memory entry deleted",
+   "rejected": true,
+   "rc": 1
+  },
+  {
+   "case": "random mean altered",
+   "rejected": true,
+   "rc": 1
+  },
+  {
+   "case": "governance bool flipped",
+   "rejected": true,
+   "rc": 1
+  },
+  {
+   "case": "unlisted file added",
+   "rejected": true,
+   "rc": 1
+  },
+  {
+   "case": "re-signed verdict flip",
+   "rejected": true,
+   "rc": 1
+  },
+  {
+   "case": "re-signed row flip",
+   "rejected": true,
+   "rc": 1
+  },
+  {
+   "case": "re-signed mean flip",
+   "rejected": true,
+   "rc": 1
+  }
+ ]
+}

@@ -1,0 +1,65 @@
+{
+ "schema": "cain42.omr.tamper.v1",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "count": 13,
+ "rejected": 13,
+ "clean_copy_passes": true,
+ "cases": [
+  {
+   "mutation": "NONE (clean copy)",
+   "rejected": false
+  },
+  {
+   "mutation": "verdict",
+   "rejected": true
+  },
+  {
+   "mutation": "seal verdict",
+   "rejected": true
+  },
+  {
+   "mutation": "seal signature",
+   "rejected": true
+  },
+  {
+   "mutation": "step decision",
+   "rejected": true
+  },
+  {
+   "mutation": "attack table",
+   "rejected": true
+  },
+  {
+   "mutation": "naive misses",
+   "rejected": true
+  },
+  {
+   "mutation": "anchor",
+   "rejected": true
+  },
+  {
+   "mutation": "cross host heads",
+   "rejected": true
+  },
+  {
+   "mutation": "nonce",
+   "rejected": true
+  },
+  {
+   "mutation": "hypothesis",
+   "rejected": true
+  },
+  {
+   "mutation": "manifest hash",
+   "rejected": true
+  },
+  {
+   "mutation": "merkle",
+   "rejected": true
+  },
+  {
+   "mutation": "missing summary",
+   "rejected": true
+  }
+ ]
+}

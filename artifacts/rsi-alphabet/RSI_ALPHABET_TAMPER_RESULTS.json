@@ -1,0 +1,40 @@
+{
+ "schema": "cain42.rsi_alphabet.tamper.v1",
+ "cases": [
+  {
+   "case": "verdict",
+   "rejected": true
+  },
+  {
+   "case": "h4",
+   "rejected": true
+  },
+  {
+   "case": "goal_packages",
+   "rejected": true
+  },
+  {
+   "case": "random_packages",
+   "rejected": true
+  },
+  {
+   "case": "r5",
+   "rejected": true
+  },
+  {
+   "case": "salt",
+   "rejected": true
+  },
+  {
+   "case": "rows_sealed",
+   "rejected": true
+  },
+  {
+   "case": "design",
+   "rejected": true
+  }
+ ],
+ "all_rejected": true,
+ "passed": 8,
+ "total": 8
+}

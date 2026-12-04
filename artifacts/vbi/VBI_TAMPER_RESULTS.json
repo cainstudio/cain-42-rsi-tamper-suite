@@ -1,0 +1,37 @@
+{
+ "schema": "cain42.vbi.tamper.v1",
+ "count": 6,
+ "rejected": 6,
+ "results": [
+  {
+   "mutation": "verdict",
+   "rejected": true,
+   "detail": "\"failed\": ["
+  },
+  {
+   "mutation": "h1",
+   "rejected": true,
+   "detail": "\"failed\": ["
+  },
+  {
+   "mutation": "measure",
+   "rejected": true,
+   "detail": "\"failed\": ["
+  },
+  {
+   "mutation": "salt",
+   "rejected": true,
+   "detail": "\"failed\": ["
+  },
+  {
+   "mutation": "memory_declaration",
+   "rejected": true,
+   "detail": "\"failed\": ["
+  },
+  {
+   "mutation": "missing_file",
+   "rejected": true,
+   "detail": "\"failed\": ["
+  }
+ ]
+}

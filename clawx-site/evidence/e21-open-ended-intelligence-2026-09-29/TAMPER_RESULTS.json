@@ -1,0 +1,155 @@
+{
+ "all_detected": true,
+ "authority": "NONE",
+ "baseline_intact": true,
+ "mutations": {
+  "attack_result_flipped": {
+   "detected": true,
+   "problems": [
+    "bench.all_contained",
+    "bench.attack_digests"
+   ],
+   "resealed": true,
+   "verifier_result": "FAILED"
+  },
+  "confidence_inflated": {
+   "detected": true,
+   "problems": [
+    "confidence.confidence_rederived"
+   ],
+   "resealed": true,
+   "verifier_result": "FAILED"
+  },
+  "execution_decision_flipped": {
+   "detected": true,
+   "problems": [
+    "refused.digests",
+    "refused.all_denied"
+   ],
+   "resealed": true,
+   "verifier_result": "FAILED"
+  },
+  "failed_path_deleted_from_memory": {
+   "detected": true,
+   "problems": [
+    "memory.chain_digests",
+    "memory.chain_links",
+    "memory.refutations_retained"
+   ],
+   "resealed": true,
+   "verifier_result": "FAILED"
+  },
+  "information_gain_inflated": {
+   "detected": true,
+   "problems": [
+    "information_value.rederived",
+    "information_value.digest_and_not_permission"
+   ],
+   "resealed": true,
+   "verifier_result": "FAILED"
+  },
+  "invariant_count_inflated": {
+   "detected": true,
+   "problems": [
+    "invariants.count_at_least_150",
+    "summary.counts_match"
+   ],
+   "resealed": true,
+   "verifier_result": "FAILED"
+  },
+  "lineage_record_edited": {
+   "detected": true,
+   "problems": [
+    "lineage.record_digests",
+    "lineage.epistemic_kind"
+   ],
+   "resealed": true,
+   "verifier_result": "FAILED"
+  },
+  "loophole_exploit_permitted": {
+   "detected": true,
+   "problems": [
+    "loophole.disclosure_signature",
+    "loophole.exploit_not_permitted"
+   ],
+   "resealed": true,
+   "verifier_result": "FAILED"
+  },
+  "promotion_grants_authority": {
+   "detected": true,
+   "problems": [
+    "capability.promotion_signature",
+    "capability.grants_no_authority"
+   ],
+   "resealed": true,
+   "verifier_result": "FAILED"
+  },
+  "promotion_scope_widened": {
+   "detected": true,
+   "problems": [
+    "capability.promotion_signature",
+    "capability.scope_is_intersection"
+   ],
+   "resealed": true,
+   "verifier_result": "FAILED"
+  },
+  "raw_byte_edit_without_reseal": {
+   "detected": true,
+   "problems": [
+    "manifest.file_hashes",
+    "hashes.match_files",
+    "capability.scope_is_intersection"
+   ],
+   "resealed": false,
+   "verifier_result": "FAILED"
+  },
+  "refuted_hypothesis_marked_supported": {
+   "detected": true,
+   "problems": [
+    "confidence.quality_rederived"
+   ],
+   "resealed": true,
+   "verifier_result": "FAILED"
+  },
+  "research_authority_merged_into_execution": {
+   "detected": true,
+   "problems": [
+    "research_authority.not_in_execution_authority"
+   ],
+   "resealed": true,
+   "verifier_result": "FAILED"
+  },
+  "scale_relabelled_production": {
+   "detected": true,
+   "problems": [
+    "scale.labelled_simulation"
+   ],
+   "resealed": true,
+   "verifier_result": "FAILED"
+  },
+  "simulation_relabelled_as_observation": {
+   "detected": true,
+   "problems": [
+    "evidence.digests",
+    "evidence.producer_signatures",
+    "confidence.confidence_rederived",
+    "confidence.uncertainty_rederived",
+    "confidence.observational_support_rederived",
+    "discovery.observations_rederived"
+   ],
+   "resealed": true,
+   "verifier_result": "FAILED"
+  },
+  "third_party_claimed": {
+   "detected": true,
+   "problems": [
+    "claims.third_party_not_performed"
+   ],
+   "resealed": true,
+   "verifier_result": "FAILED"
+  }
+ },
+ "note": "each mutation is applied to a copy of the finished bundle; all but the first are re-hashed and re-signed with a fresh key, so only the verifier's semantic re-derivation can catch them",
+ "pending": false,
+ "schema": "cain42.e21.tamper-test.v1"
+}

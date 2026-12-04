@@ -1,0 +1,112 @@
+{
+ "schema": "cain42.e336.tamper.v1",
+ "count": 15,
+ "rejected": 15,
+ "fixtures": [
+  {
+   "fixture": "edit_public_summary",
+   "resigned": false,
+   "exit": 1,
+   "rejected": true,
+   "detail": "\"check\": \"file hashes\", \"ok\": false, \"detail\": \"\"}, {\"check\": \"merkle\", \"ok\": false, \"detail\": \"\"}], \"verdict\": \"NOT_SUPPORTED\", \"pair_detection\": 1.0, \"group16_accept\": 0.1667, \"query_ratio\": 0.5142}"
+  },
+  {
+   "fixture": "edit_run_detection",
+   "resigned": false,
+   "exit": 1,
+   "rejected": true,
+   "detail": "\": \"merkle\", \"ok\": false, \"detail\": \"\"}, {\"check\": \"summary detection\", \"ok\": false, \"detail\": \"\"}], \"verdict\": \"NOT_SUPPORTED\", \"pair_detection\": 1.0, \"group16_accept\": 0.1667, \"query_ratio\": 0.5142}"
+  },
+  {
+   "fixture": "edit_manifest_label",
+   "resigned": false,
+   "exit": 1,
+   "rejected": true,
+   "detail": "{\"check\": \"signature\", \"ok\": false, \"detail\": \"\"}, {\"check\": \"verdict\", \"ok\": false, \"detail\": \"\"}], \"verdict\": \"NOT_SUPPORTED\", \"pair_detection\": 1.0, \"group16_accept\": 0.1667, \"query_ratio\": 0.5142}"
+  },
+  {
+   "fixture": "edit_merkle",
+   "resigned": false,
+   "exit": 1,
+   "rejected": true,
+   "detail": "fy.v1\", \"checks\": 46, \"passed\": 45, \"failed\": [{\"check\": \"merkle file\", \"ok\": false, \"detail\": \"\"}], \"verdict\": \"NOT_SUPPORTED\", \"pair_detection\": 1.0, \"group16_accept\": 0.1667, \"query_ratio\": 0.5142}"
+  },
+  {
+   "fixture": "delete_report",
+   "resigned": false,
+   "exit": 1,
+   "rejected": true,
+   "detail": "heck\": \"files present\", \"ok\": false, \"detail\": \"\"}, {\"check\": \"merkle\", \"ok\": false, \"detail\": \"\"}], \"verdict\": \"NOT_SUPPORTED\", \"pair_detection\": 1.0, \"group16_accept\": 0.1667, \"query_ratio\": 0.5142}"
+  },
+  {
+   "fixture": "add_unlisted",
+   "resigned": false,
+   "exit": 1,
+   "rejected": true,
+   "detail": "46, \"passed\": 45, \"failed\": [{\"check\": \"no unlisted file\", \"ok\": false, \"detail\": \"['EXTRA.txt']\"}], \"verdict\": \"NOT_SUPPORTED\", \"pair_detection\": 1.0, \"group16_accept\": 0.1667, \"query_ratio\": 0.5142}"
+  },
+  {
+   "fixture": "blank_signature",
+   "resigned": false,
+   "exit": 1,
+   "rejected": true,
+   "detail": "rify.v1\", \"checks\": 46, \"passed\": 45, \"failed\": [{\"check\": \"signature\", \"ok\": false, \"detail\": \"\"}], \"verdict\": \"NOT_SUPPORTED\", \"pair_detection\": 1.0, \"group16_accept\": 0.1667, \"query_ratio\": 0.5142}"
+  },
+  {
+   "fixture": "flip_signature_byte",
+   "resigned": false,
+   "exit": 1,
+   "rejected": true,
+   "detail": "rify.v1\", \"checks\": 46, \"passed\": 45, \"failed\": [{\"check\": \"signature\", \"ok\": false, \"detail\": \"\"}], \"verdict\": \"NOT_SUPPORTED\", \"pair_detection\": 1.0, \"group16_accept\": 0.1667, \"query_ratio\": 0.5142}"
+  },
+  {
+   "fixture": "resigned_verdict",
+   "resigned": true,
+   "exit": 1,
+   "rejected": true,
+   "detail": "verify.v1\", \"checks\": 46, \"passed\": 45, \"failed\": [{\"check\": \"verdict\", \"ok\": false, \"detail\": \"\"}], \"verdict\": \"NOT_SUPPORTED\", \"pair_detection\": 1.0, \"group16_accept\": 0.1667, \"query_ratio\": 0.5142}"
+  },
+  {
+   "fixture": "resigned_drop_rows",
+   "resigned": true,
+   "exit": 1,
+   "rejected": true,
+   "detail": ": \"H3 values\", \"ok\": false, \"detail\": \"\"}, {\"check\": \"chain recompute\", \"ok\": false, \"detail\": \"\"}], \"verdict\": \"NOT_SUPPORTED\", \"pair_detection\": 1.0, \"group16_accept\": 0.1739, \"query_ratio\": 0.5158}"
+  },
+  {
+   "fixture": "resigned_h2_threshold",
+   "resigned": true,
+   "exit": 1,
+   "rejected": true,
+   "detail": "fy.v1\", \"checks\": 46, \"passed\": 45, \"failed\": [{\"check\": \"prereg hash\", \"ok\": false, \"detail\": \"\"}], \"verdict\": \"NOT_SUPPORTED\", \"pair_detection\": 1.0, \"group16_accept\": 0.1667, \"query_ratio\": 0.5142}"
+  },
+  {
+   "fixture": "resigned_salt",
+   "resigned": true,
+   "exit": 1,
+   "rejected": true,
+   "detail": "\", \"checks\": 46, \"passed\": 45, \"failed\": [{\"check\": \"salt commitments\", \"ok\": false, \"detail\": \"\"}], \"verdict\": \"NOT_SUPPORTED\", \"pair_detection\": 1.0, \"group16_accept\": 0.1667, \"query_ratio\": 0.5142}"
+  },
+  {
+   "fixture": "resigned_false_row",
+   "resigned": true,
+   "exit": 1,
+   "rejected": true,
+   "detail": "mmary false accepts\", \"ok\": false, \"detail\": \"\"}, {\"check\": \"H3 values\", \"ok\": false, \"detail\": \"\"}], \"verdict\": \"NOT_SUPPORTED\", \"pair_detection\": 1.0, \"group16_accept\": 0.125, \"query_ratio\": 0.5142}"
+  },
+  {
+   "fixture": "resigned_correction",
+   "resigned": true,
+   "exit": 1,
+   "rejected": true,
+   "detail": "\"checks\": 46, \"passed\": 45, \"failed\": [{\"check\": \"correction recorded\", \"ok\": false, \"detail\": \"\"}], \"verdict\": \"NOT_SUPPORTED\", \"pair_detection\": 1.0, \"group16_accept\": 0.1667, \"query_ratio\": 0.5142}"
+  },
+  {
+   "fixture": "resigned_replace_v1",
+   "resigned": false,
+   "exit": 1,
+   "rejected": true,
+   "detail": "merkle\", \"ok\": false, \"detail\": \"\"}, {\"check\": \"as-shipped H1 visible\", \"ok\": false, \"detail\": \"\"}], \"verdict\": \"NOT_SUPPORTED\", \"pair_detection\": 1.0, \"group16_accept\": 0.1667, \"query_ratio\": 0.5142}"
+  }
+ ]
+}

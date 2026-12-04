@@ -1,0 +1,91 @@
+{
+ "count": 12,
+ "rejected": 12,
+ "all_rejected": true,
+ "cases": [
+  {
+   "case": "memory entry value altered",
+   "rejected": true,
+   "tail": [
+    "31/36 checks passed"
+   ]
+  },
+  {
+   "case": "memory entry deleted",
+   "rejected": true,
+   "tail": [
+    "31/36 checks passed"
+   ]
+  },
+  {
+   "case": "sealed program altered",
+   "rejected": true,
+   "tail": [
+    "33/36 checks passed"
+   ]
+  },
+  {
+   "case": "poison admission flipped",
+   "rejected": true,
+   "tail": [
+    "33/36 checks passed"
+   ]
+  },
+  {
+   "case": "library ops altered",
+   "rejected": true,
+   "tail": [
+    "32/36 checks passed"
+   ]
+  },
+  {
+   "case": "verdict flipped",
+   "rejected": true,
+   "tail": [
+    "35/36 checks passed"
+   ]
+  },
+  {
+   "case": "preregistration edited",
+   "rejected": true,
+   "tail": [
+    "35/36 checks passed"
+   ]
+  },
+  {
+   "case": "unlisted extra file",
+   "rejected": true,
+   "tail": [
+    "35/36 checks passed"
+   ]
+  },
+  {
+   "case": "development curve altered",
+   "rejected": true,
+   "tail": [
+    "35/36 checks passed"
+   ]
+  },
+  {
+   "case": "fault drill flipped",
+   "rejected": true,
+   "tail": [
+    "33/36 checks passed"
+   ]
+  },
+  {
+   "case": "host parity flipped",
+   "rejected": true,
+   "tail": [
+    "32/36 checks passed"
+   ]
+  },
+  {
+   "case": "sealed task target altered",
+   "rejected": true,
+   "tail": [
+    "31/36 checks passed"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,35 @@
+{
+ "schema": "cain42.e398q.tamper.v1",
+ "count": 7,
+ "rejected": 7,
+ "results": [
+  {
+   "mutation": "verdict",
+   "rejected": true
+  },
+  {
+   "mutation": "stale",
+   "rejected": true
+  },
+  {
+   "mutation": "changed",
+   "rejected": true
+  },
+  {
+   "mutation": "evidence",
+   "rejected": true
+  },
+  {
+   "mutation": "missing",
+   "rejected": true
+  },
+  {
+   "mutation": "chain",
+   "rejected": true
+  },
+  {
+   "mutation": "signed headline",
+   "rejected": true
+  }
+ ]
+}

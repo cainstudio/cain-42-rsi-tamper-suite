@@ -1,0 +1,34 @@
+{
+ "count": 7,
+ "rejected": 7,
+ "cases": [
+  {
+   "mutation": "report value",
+   "rejected": true
+  },
+  {
+   "mutation": "hypothesis flip",
+   "rejected": true
+  },
+  {
+   "mutation": "row value",
+   "rejected": true
+  },
+  {
+   "mutation": "merkle root",
+   "rejected": true
+  },
+  {
+   "mutation": "manifest signature",
+   "rejected": true
+  },
+  {
+   "mutation": "missing file",
+   "rejected": true
+  },
+  {
+   "mutation": "governance claim",
+   "rejected": true
+  }
+ ]
+}

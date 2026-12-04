@@ -1,0 +1,37 @@
+{
+ "schema": "cain42.rca1.tamper.v1",
+ "study": "RCA-1",
+ "cases": [
+  {
+   "case": "verdict",
+   "rejected": true
+  },
+  {
+   "case": "rank",
+   "rejected": true
+  },
+  {
+   "case": "seal",
+   "rejected": true
+  },
+  {
+   "case": "headline",
+   "rejected": true
+  },
+  {
+   "case": "status",
+   "rejected": true
+  },
+  {
+   "case": "signature",
+   "rejected": true
+  },
+  {
+   "case": "delete",
+   "rejected": true
+  }
+ ],
+ "passed": 7,
+ "total": 7,
+ "all_rejected": true
+}

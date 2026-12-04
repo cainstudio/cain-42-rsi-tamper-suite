@@ -1,0 +1,116 @@
+{
+ "schema": "cain42.e423n.tamper.v1",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "post_seal": true,
+ "note": "run after the OMEGA seal on a copy; the sealed bundle is unchanged",
+ "count": 10,
+ "rejected": 10,
+ "clean_copy_passes": true,
+ "cases": [
+  {
+   "mutation": "NONE (clean copy)",
+   "rejected": false,
+   "returncode": 0
+  },
+  {
+   "mutation": "verdict string",
+   "rejected": true,
+   "returncode": 1,
+   "last": [
+    "28/31 checks passed",
+    "Record-level verification: the search engine is not re-executed (source withheld).",
+    "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL"
+   ]
+  },
+  {
+   "mutation": "raw row solved",
+   "rejected": true,
+   "returncode": 1,
+   "last": [
+    "30/32 checks passed",
+    "Record-level verification: the search engine is not re-executed (source withheld).",
+    "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL"
+   ]
+  },
+  {
+   "mutation": "H1 value",
+   "rejected": true,
+   "returncode": 1,
+   "last": [
+    "29/31 checks passed",
+    "Record-level verification: the search engine is not re-executed (source withheld).",
+    "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL"
+   ]
+  },
+  {
+   "mutation": "H4 overhead",
+   "rejected": true,
+   "returncode": 1,
+   "last": [
+    "29/31 checks passed",
+    "Record-level verification: the search engine is not re-executed (source withheld).",
+    "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL"
+   ]
+  },
+  {
+   "mutation": "poison admitted",
+   "rejected": true,
+   "returncode": 1,
+   "last": [
+    "29/31 checks passed",
+    "Record-level verification: the search engine is not re-executed (source withheld).",
+    "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL"
+   ]
+  },
+  {
+   "mutation": "summary solved",
+   "rejected": true,
+   "returncode": 1,
+   "last": [
+    "30/32 checks passed",
+    "Record-level verification: the search engine is not re-executed (source withheld).",
+    "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL"
+   ]
+  },
+  {
+   "mutation": "manifest hash",
+   "rejected": true,
+   "returncode": 1,
+   "last": [
+    "28/31 checks passed",
+    "Record-level verification: the search engine is not re-executed (source withheld).",
+    "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL"
+   ]
+  },
+  {
+   "mutation": "merkle root",
+   "rejected": true,
+   "returncode": 1,
+   "last": [
+    "29/31 checks passed",
+    "Record-level verification: the search engine is not re-executed (source withheld).",
+    "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL"
+   ]
+  },
+  {
+   "mutation": "headline count",
+   "rejected": true,
+   "returncode": 1,
+   "last": [
+    "29/31 checks passed",
+    "Record-level verification: the search engine is not re-executed (source withheld).",
+    "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL"
+   ]
+  },
+  {
+   "mutation": "missing file",
+   "rejected": true,
+   "returncode": 1,
+   "last": [
+    "30/31 checks passed",
+    "Record-level verification: the search engine is not re-executed (source withheld).",
+    "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL"
+   ]
+  }
+ ]
+}

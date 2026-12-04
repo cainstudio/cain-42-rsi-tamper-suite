@@ -1,0 +1,121 @@
+{
+ "schema": "cain42.e389.tamper.v1",
+ "count": 19,
+ "rejected": 19,
+ "results": [
+  {
+   "mutation": "verdict -> NOT_SUPPORTED",
+   "target": "E389_RUN_REPORT.json",
+   "rejected": true,
+   "output": "3154/3156 checks passed\nFAIL pooled verdict: \nFAIL headline verdict:"
+  },
+  {
+   "mutation": "MAJ7 margin -> 0",
+   "target": "E389_RUN_REPORT.json",
+   "rejected": true,
+   "output": "hain 11: \nFAIL chain 12: \nFAIL chain 13: \nFAIL chain 14: \nFAIL chain 15: \nFAIL chain 16: \nFAIL chain 17: \nFAIL chain 18: \nFAIL chain 19: \nFAIL chain 20: \nFAIL chain 21: \nFAIL chain 22: \nFAIL chain 23:"
+  },
+  {
+   "mutation": "MAJ7 A50 -> 0",
+   "target": "E389_RUN_REPORT.json",
+   "rejected": true,
+   "output": "hain 11: \nFAIL chain 12: \nFAIL chain 13: \nFAIL chain 14: \nFAIL chain 15: \nFAIL chain 16: \nFAIL chain 17: \nFAIL chain 18: \nFAIL chain 19: \nFAIL chain 20: \nFAIL chain 21: \nFAIL chain 22: \nFAIL chain 23:"
+  },
+  {
+   "mutation": "BFT7 A100 -> 1",
+   "target": "E389_RUN_REPORT.json",
+   "rejected": true,
+   "output": "hain 11: \nFAIL chain 12: \nFAIL chain 13: \nFAIL chain 14: \nFAIL chain 15: \nFAIL chain 16: \nFAIL chain 17: \nFAIL chain 18: \nFAIL chain 19: \nFAIL chain 20: \nFAIL chain 21: \nFAIL chain 22: \nFAIL chain 23:"
+  },
+  {
+   "mutation": "MAJ7 common_mode -> 1",
+   "target": "E389_RUN_REPORT.json",
+   "rejected": true,
+   "output": "hain 11: \nFAIL chain 12: \nFAIL chain 13: \nFAIL chain 14: \nFAIL chain 15: \nFAIL chain 16: \nFAIL chain 17: \nFAIL chain 18: \nFAIL chain 19: \nFAIL chain 20: \nFAIL chain 21: \nFAIL chain 22: \nFAIL chain 23:"
+  },
+  {
+   "mutation": "H1 verdict changed",
+   "target": "E389_RUN_REPORT.json",
+   "rejected": true,
+   "output": "3155/3156 checks passed\nFAIL primary H1_independent_limit_reproduced: NOT_SUPPORTED vs SUPPORTED"
+  },
+  {
+   "mutation": "H3 verdict changed",
+   "target": "E389_RUN_REPORT.json",
+   "rejected": true,
+   "output": "3155/3156 checks passed\nFAIL primary H3_majority_gap_shrinks: NOT_SUPPORTED vs SUPPORTED"
+  },
+  {
+   "mutation": "H4 verdict changed",
+   "target": "E389_RUN_REPORT.json",
+   "rejected": true,
+   "output": "3155/3156 checks passed\nFAIL primary H4_common_mode_kills_all: NOT_SUPPORTED vs SUPPORTED"
+  },
+  {
+   "mutation": "H6 verdict changed",
+   "target": "E389_RUN_REPORT.json",
+   "rejected": true,
+   "output": "3155/3156 checks passed\nFAIL H6 derived:"
+  },
+  {
+   "mutation": "H8 verdict changed",
+   "target": "E389_RUN_REPORT.json",
+   "rejected": true,
+   "output": "3155/3156 checks passed\nFAIL primary H8_dev_selection: NOT_SUPPORTED vs SUPPORTED"
+  },
+  {
+   "mutation": "selection changed",
+   "target": "E389_RUN_REPORT.json",
+   "rejected": true,
+   "output": "H8_dev_selection: SUPPORTED vs NOT_SUPPORTED\nFAIL replication H8_dev_selection: SUPPORTED vs NOT_SUPPORTED\nFAIL pooled verdict: \nFAIL replication verdict: \nFAIL H6 derived: \nFAIL selection recomputed:"
+  },
+  {
+   "mutation": "dev changed",
+   "target": "E389_RUN_REPORT.json",
+   "rejected": true,
+   "output": "3154/3156 checks passed\nFAIL selection candidate MAJ10: \nFAIL selection recomputed:"
+  },
+  {
+   "mutation": "chain hash changed",
+   "target": "E389_RUN_REPORT.json",
+   "rejected": true,
+   "output": "3155/3156 checks passed\nFAIL chain 0:"
+  },
+  {
+   "mutation": "summary changed",
+   "target": "E389_RUN_REPORT.json",
+   "rejected": true,
+   "output": "3155/3156 checks passed\nFAIL summary all MAJ10 0.50 0.05:"
+  },
+  {
+   "mutation": "replication verdict changed",
+   "target": "E389_RUN_REPORT.json",
+   "rejected": true,
+   "output": "3155/3156 checks passed\nFAIL replication verdict:"
+  },
+  {
+   "mutation": "deviation removed",
+   "target": "E389_DEVIATIONS.json",
+   "rejected": true,
+   "output": "3155/3156 checks passed\nFAIL D1 recorded:"
+  },
+  {
+   "mutation": "salt changed",
+   "target": "E389_SALT_REVEALED.json",
+   "rejected": true,
+   "output": "3155/3156 checks passed\nFAIL salt primary commitment:"
+  },
+  {
+   "mutation": "extra unlisted file",
+   "target": "*",
+   "rejected": true,
+   "output": "3155/3156 checks passed\nFAIL no unlisted files: ['INJECTED.md']"
+  },
+  {
+   "mutation": "signed headline changed",
+   "target": "manifest",
+   "rejected": true,
+   "output": "3154/3156 checks passed\nFAIL manifest signature: \nFAIL headline verdict:"
+  }
+ ]
+}

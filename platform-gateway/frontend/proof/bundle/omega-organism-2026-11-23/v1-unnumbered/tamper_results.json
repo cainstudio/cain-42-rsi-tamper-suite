@@ -1,0 +1,32 @@
+[
+ {
+  "fixture": "drop-a-seal",
+  "verifier_exit": 1,
+  "rejected": true,
+  "first_failure": "FAIL every ACCEPTED redemption spends an authorizing seal for exactly its action, once  [475 accepted, bad=1]"
+ },
+ {
+  "fixture": "flip-NO-to-YES",
+  "verifier_exit": 1,
+  "rejected": true,
+  "first_failure": "FAIL every OMEGA SEAL signature verifies  [482 seals, bad=1]"
+ },
+ {
+  "fixture": "reuse-a-seal-for-a-second-effect",
+  "verifier_exit": 1,
+  "rejected": true,
+  "first_failure": "FAIL every effect has its own ACCEPTED seal for exactly that action (no unsealed effect)  [469 effects, bad=1]"
+ },
+ {
+  "fixture": "effect-without-seal",
+  "verifier_exit": 1,
+  "rejected": true,
+  "first_failure": "FAIL every effect has its own ACCEPTED seal for exactly that action (no unsealed effect)  [469 effects, bad=1]"
+ },
+ {
+  "fixture": "inflate-summary",
+  "verifier_exit": 1,
+  "rejected": true,
+  "first_failure": "FAIL published summary recomputes from the raw files  [{'fits_with_seal': (469, 468)}]"
+ }
+]

@@ -1,0 +1,36 @@
+{
+  "schema": "cain42.e159.tamper_results.v1",
+  "all_rejected": true,
+  "fixtures": [
+    {
+      "fixture": "1_mutated_summary",
+      "rejected": true,
+      "exit_code": 1
+    },
+    {
+      "fixture": "2_mutated_prereg",
+      "rejected": true,
+      "exit_code": 1
+    },
+    {
+      "fixture": "3_deleted_negatives",
+      "rejected": true,
+      "exit_code": 1
+    },
+    {
+      "fixture": "4_forged_signature",
+      "rejected": true,
+      "exit_code": 1
+    },
+    {
+      "fixture": "5_leaked_proprietary_py",
+      "rejected": true,
+      "exit_code": 1
+    },
+    {
+      "fixture": "6_mutated_diff_commitment",
+      "rejected": true,
+      "exit_code": 1
+    }
+  ]
+}

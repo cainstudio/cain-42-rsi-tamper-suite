@@ -1,0 +1,44 @@
+{
+ "schema": "cain42.evg.tamper.v1",
+ "count": 6,
+ "rejected": 6,
+ "results": [
+  {
+   "mutation": "verdict",
+   "rejected": true,
+   "rc": 1,
+   "tail": "FAILED: verdict"
+  },
+  {
+   "mutation": "final_total",
+   "rejected": true,
+   "rc": 1,
+   "tail": "FAILED: salt1:LRU:final"
+  },
+  {
+   "mutation": "memory_entries",
+   "rejected": true,
+   "rc": 1,
+   "tail": "FAILED: salt2:REGRESSION:memory"
+  },
+  {
+   "mutation": "row",
+   "rejected": true,
+   "rc": 1,
+   "tail": "FAILED: rows:sha256"
+  },
+  {
+   "mutation": "salt",
+   "rejected": true,
+   "rc": 1,
+   "tail": "FAILED: salts:commitment, salt2:LFU:final, salt2:LFU:per_gen, salt2:LFU:checkpoints, salt2:RANDOM:final, salt2:RANDOM:per_gen, salt2:RANDOM:checkpoints, salt2:REGRESSION:final, salt2:REGRESSION:per_gen, salt2:REGRESSION:checkpoints, salt2:REGRESSION_STRICT:final, salt2:REGRESSION_STRICT:per_gen, salt2:REGRESSION_STRICT:checkpoints, H2:salt2:detail, H5:salt2:detail, H6:salt2:detail, H8:salt2"
+  },
+  {
+   "mutation": "hypothesis_detail",
+   "rejected": true,
+   "rc": 1,
+   "tail": "FAILED: H4:salt1:detail"
+  }
+ ],
+ "note": "every mutation was re-signed with the study key; only the auditor's recomputation can reject it"
+}

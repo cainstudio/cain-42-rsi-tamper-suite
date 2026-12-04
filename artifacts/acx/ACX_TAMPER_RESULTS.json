@@ -1,0 +1,41 @@
+{
+ "schema": "cain42.acx.tamper.v1",
+ "cases": [
+  {
+   "case": "report_verdict",
+   "verifier_exit": 1,
+   "rejected": true
+  },
+  {
+   "case": "row_bit",
+   "verifier_exit": 1,
+   "rejected": true
+  },
+  {
+   "case": "hypothesis",
+   "verifier_exit": 1,
+   "rejected": true
+  },
+  {
+   "case": "registry_state",
+   "verifier_exit": 1,
+   "rejected": true
+  },
+  {
+   "case": "trace_summary",
+   "verifier_exit": 1,
+   "rejected": true
+  },
+  {
+   "case": "prereg_salt",
+   "verifier_exit": 1,
+   "rejected": true
+  },
+  {
+   "case": "signature",
+   "verifier_exit": 1,
+   "rejected": true
+  }
+ ],
+ "all_rejected": true
+}

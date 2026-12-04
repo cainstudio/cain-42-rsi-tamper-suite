@@ -1,0 +1,97 @@
+{
+ "schema": "cain42.e334.tamper.v1",
+ "count": 15,
+ "rejected": 15,
+ "results": [
+  {
+   "mutation": "final_report_verdict",
+   "rejected": true,
+   "returncode": 1,
+   "detail": "FAIL report verdict consistent "
+  },
+  {
+   "mutation": "add_source",
+   "rejected": true,
+   "returncode": 1,
+   "detail": "FAIL source withheld "
+  },
+  {
+   "mutation": "salt",
+   "rejected": true,
+   "returncode": 1,
+   "detail": "FAIL salt commitments "
+  },
+  {
+   "mutation": "row_chain",
+   "rejected": true,
+   "returncode": 1,
+   "detail": "FAIL row chain "
+  },
+  {
+   "mutation": "manifest_signature",
+   "rejected": true,
+   "returncode": 1,
+   "detail": "FAIL signature "
+  },
+  {
+   "mutation": "prereg",
+   "rejected": true,
+   "returncode": 1,
+   "detail": "FAIL prereg hash "
+  },
+  {
+   "mutation": "external",
+   "rejected": true,
+   "returncode": 1,
+   "detail": "FAIL external review blocked "
+  },
+  {
+   "mutation": "verdict_flip",
+   "rejected": true,
+   "returncode": 1,
+   "detail": "FAIL verdict recompute DISJOINTNESS_PURCHASE_SUPPORTED"
+  },
+  {
+   "mutation": "row_flip",
+   "rejected": true,
+   "returncode": 1,
+   "detail": "FAIL row chain "
+  },
+  {
+   "mutation": "finding_flip",
+   "rejected": true,
+   "returncode": 1,
+   "detail": "FAIL finding recompute "
+  },
+  {
+   "mutation": "hypothesis_flip",
+   "rejected": true,
+   "returncode": 1,
+   "detail": "FAIL hypotheses recompute {'H1_free_scarcity_replicates': 'SUPPORTED', 'H2_disjoint_construction': 'SUPPORTED', 'H3_label_price': 'SUPPORTED', 'H4_denial_beats_free4': 'SUPPORTED', 'H5_denial_beats_fr"
+  },
+  {
+   "mutation": "row_deleted",
+   "rejected": true,
+   "returncode": 1,
+   "detail": "FAIL cell count 47"
+  },
+  {
+   "mutation": "acceptance_flip",
+   "rejected": true,
+   "returncode": 1,
+   "detail": "FAIL acceptance registry "
+  },
+  {
+   "mutation": "deviations_removed",
+   "rejected": true,
+   "returncode": 1,
+   "detail": "FAIL deviation recorded "
+  },
+  {
+   "mutation": "free_disjoint_tamper",
+   "rejected": true,
+   "returncode": 1,
+   "detail": "FAIL row chain "
+  }
+ ]
+}

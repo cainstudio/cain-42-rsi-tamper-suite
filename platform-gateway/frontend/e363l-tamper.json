@@ -1,0 +1,92 @@
+{
+ "schema": "cain42.e363l.tamper.v1",
+ "count": 17,
+ "rejected": 17,
+ "results": [
+  {
+   "mutation": "verdict -> NOT_SUPPORTED",
+   "rejected": true,
+   "output": "E363-L offline verification: 729/730 checks passed\nFAIL: verdict:"
+  },
+  {
+   "mutation": "PERMANENT wrong uses",
+   "rejected": true,
+   "output": "E363-L offline verification: 727/730 checks passed\nFAIL: primary/T2_K2/w0 permanent: \nFAIL: episode chain: \nFAIL: H1 primary:"
+  },
+  {
+   "mutation": "ROTATE detection use",
+   "rejected": true,
+   "output": "E363-L offline verification: 727/730 checks passed\nFAIL: primary/T2_K2/w1 rotate detection: \nFAIL: episode chain: \nFAIL: H5 primary:"
+  },
+  {
+   "mutation": "ROTATE wrong uses",
+   "rejected": true,
+   "output": "E363-L offline verification: 727/730 checks passed\nFAIL: primary/T2_K2/w2 rotate wrong uses: \nFAIL: episode chain: \nFAIL: H5 primary:"
+  },
+  {
+   "mutation": "ROTATE labels",
+   "rejected": true,
+   "output": "E363-L offline verification: 727/730 checks passed\nFAIL: primary/T2_K2/w3 rotate labels: \nFAIL: primary/T2_K2/w3 ROTATE_32 labels/use: \nFAIL: episode chain:"
+  },
+  {
+   "mutation": "H3 verdict",
+   "rejected": true,
+   "output": "E363-L offline verification: 729/730 checks passed\nFAIL: reported H3_rotating_lease_bound:"
+  },
+  {
+   "mutation": "H6 verdict",
+   "rejected": true,
+   "output": "E363-L offline verification: 729/730 checks passed\nFAIL: reported H6_replication:"
+  },
+  {
+   "mutation": "chain hash",
+   "rejected": true,
+   "output": "E363-L offline verification: 729/730 checks passed\nFAIL: episode chain:"
+  },
+  {
+   "mutation": "summary permanent",
+   "rejected": true,
+   "output": "E363-L offline verification: 729/730 checks passed\nFAIL: summary permanent:"
+  },
+  {
+   "mutation": "SAMPLE detection",
+   "rejected": true,
+   "output": "E363-L offline verification: 728/730 checks passed\nFAIL: primary/T2_K2/w4 sample wrong uses: \nFAIL: episode chain:"
+  },
+  {
+   "mutation": "exceptions changed",
+   "rejected": true,
+   "output": "E363-L offline verification: 728/730 checks passed\nFAIL: primary/T2_K2/w5 ROTATE_32 exceptions: \nFAIL: episode chain:"
+  },
+  {
+   "mutation": "final correct flipped",
+   "rejected": true,
+   "output": "E363-L offline verification: 727/730 checks passed\nFAIL: primary/T3_K3/w0 ROTATE_32 final exact: \nFAIL: episode chain: \nFAIL: H5 primary:"
+  },
+  {
+   "mutation": "replication verdict",
+   "rejected": true,
+   "output": "E363-L offline verification: 729/730 checks passed\nFAIL: replication verdict:"
+  },
+  {
+   "mutation": "f1 mask changed",
+   "rejected": true,
+   "output": "E363-L offline verification: 728/730 checks passed\nFAIL: primary/T3_K3/w1 f1: \nFAIL: episode chain:"
+  },
+  {
+   "mutation": "lease perm changed",
+   "rejected": true,
+   "output": "E363-L offline verification: 729/730 checks passed\nFAIL: episode chain:"
+  },
+  {
+   "mutation": "salt revealed changed",
+   "rejected": true,
+   "output": "E363-L offline verification: 729/730 checks passed\nFAIL: salt primary commitment:"
+  },
+  {
+   "mutation": "signed headline changed",
+   "rejected": true,
+   "output": "E363-L offline verification: 729/730 checks passed\nFAIL: manifest signature:"
+  }
+ ]
+}

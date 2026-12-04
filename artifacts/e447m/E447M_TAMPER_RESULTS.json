@@ -1,0 +1,32 @@
+{
+ "schema": "cain42.e447m.tamper.v1",
+ "at": "2026-11-27T20:27:56Z",
+ "count": 6,
+ "rejected": 6,
+ "tests": [
+  {
+   "mutation": "verdict",
+   "rejected": true
+  },
+  {
+   "mutation": "rho",
+   "rejected": true
+  },
+  {
+   "mutation": "split",
+   "rejected": true
+  },
+  {
+   "mutation": "cov",
+   "rejected": true
+  },
+  {
+   "mutation": "perworld",
+   "rejected": true
+  },
+  {
+   "mutation": "status",
+   "rejected": true
+  }
+ ]
+}

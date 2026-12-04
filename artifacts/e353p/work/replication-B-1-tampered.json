@@ -1,0 +1,9 @@
+{
+ "policy_path": "/root/cain-studio-platform/artifacts/e353p/policies/tampered.json",
+ "results": [
+  {
+   "ok": false,
+   "reason": "POLICY_INVALID BAD_SIGNATURE alice"
+  }
+ ]
+}

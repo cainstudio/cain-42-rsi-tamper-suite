@@ -1,0 +1,126 @@
+{
+ "schema": "cain42.cii.tamper.v1",
+ "at": "2026-11-29T02:09:45Z",
+ "count": 11,
+ "rejected": 11,
+ "results": [
+  {
+   "mutation": "report_verdict_flipped_unsigned",
+   "file": "CII_RUN_REPORT.json",
+   "resigned": false,
+   "verifier_exit": 1,
+   "rejected": true,
+   "failed_checks": [
+    "every",
+    "verdict"
+   ]
+  },
+  {
+   "mutation": "report_verdict_flipped_resigned",
+   "file": "CII_RUN_REPORT.json",
+   "resigned": true,
+   "verifier_exit": 1,
+   "rejected": true,
+   "failed_checks": [
+    "verdict"
+   ]
+  },
+  {
+   "mutation": "hypothesis_h8_flipped_resigned",
+   "file": "CII_RUN_REPORT.json",
+   "resigned": true,
+   "verifier_exit": 1,
+   "rejected": true,
+   "failed_checks": [
+    "H8_second_order_compounding"
+   ]
+  },
+  {
+   "mutation": "index_row_dropped_resigned",
+   "file": "CANONICAL_EVIDENCE_INDEX.json",
+   "resigned": true,
+   "verifier_exit": 1,
+   "rejected": true,
+   "failed_checks": [
+    "H1",
+    "reconciliation"
+   ]
+  },
+  {
+   "mutation": "registry_state_upgraded_resigned",
+   "file": "CAPABILITY_REGISTRY.json",
+   "resigned": true,
+   "verifier_exit": 1,
+   "rejected": true,
+   "failed_checks": [
+    "registry"
+   ]
+  },
+  {
+   "mutation": "composition_pairs_inflated_resigned",
+   "file": "COMPOSITION_MATRIX.json",
+   "resigned": true,
+   "verifier_exit": 1,
+   "rejected": true,
+   "failed_checks": [
+    "H6",
+    "H6_composition_coverage"
+   ]
+  },
+  {
+   "mutation": "baseline_count_inflated_resigned",
+   "file": "PROTECTED_BASELINE.json",
+   "resigned": true,
+   "verifier_exit": 1,
+   "rejected": true,
+   "failed_checks": [
+    "H4",
+    "verdict",
+    "H4_protected_baseline_reproduces"
+   ]
+  },
+  {
+   "mutation": "reconciliation_disagreements_zeroed_resigned",
+   "file": "SURFACE_RECONCILIATION.json",
+   "resigned": true,
+   "verifier_exit": 1,
+   "rejected": true,
+   "failed_checks": [
+    "reconciliation",
+    "H3"
+   ]
+  },
+  {
+   "mutation": "prereg_hypothesis_text_edited",
+   "file": "CII_PREREGISTRATION.json",
+   "resigned": true,
+   "verifier_exit": 1,
+   "rejected": true,
+   "failed_checks": [
+    "prereg",
+    "freeze"
+   ]
+  },
+  {
+   "mutation": "map_scope_shrunk_resigned",
+   "file": "CAPABILITY_MAP.json",
+   "resigned": true,
+   "verifier_exit": 1,
+   "rejected": true,
+   "failed_checks": [
+    "freeze",
+    "map"
+   ]
+  },
+  {
+   "mutation": "index_status_line_changed_resigned",
+   "file": "CANONICAL_EVIDENCE_INDEX.json",
+   "resigned": true,
+   "verifier_exit": 1,
+   "rejected": true,
+   "failed_checks": [
+    "status"
+   ]
+  }
+ ]
+}

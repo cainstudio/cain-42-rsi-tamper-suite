@@ -1,0 +1,72 @@
+{
+ "schema": "cain42.rhv.tamper.v1",
+ "count": 13,
+ "rejected": 13,
+ "results": [
+  {
+   "mutation": "verdict",
+   "rejected": true,
+   "tail": "520/521 checks passed"
+  },
+  {
+   "mutation": "h1",
+   "rejected": true,
+   "tail": "520/521 checks passed"
+  },
+  {
+   "mutation": "h3",
+   "rejected": true,
+   "tail": "518/521 checks passed"
+  },
+  {
+   "mutation": "typical_null",
+   "rejected": true,
+   "tail": "519/521 checks passed"
+  },
+  {
+   "mutation": "theatre",
+   "rejected": true,
+   "tail": "520/521 checks passed"
+  },
+  {
+   "mutation": "safe_only",
+   "rejected": true,
+   "tail": "520/521 checks passed"
+  },
+  {
+   "mutation": "fresh_null",
+   "rejected": true,
+   "tail": "520/521 checks passed"
+  },
+  {
+   "mutation": "sweep",
+   "rejected": true,
+   "tail": "520/521 checks passed"
+  },
+  {
+   "mutation": "world",
+   "rejected": true,
+   "tail": "520/521 checks passed"
+  },
+  {
+   "mutation": "memory_count",
+   "rejected": true,
+   "tail": "520/521 checks passed"
+  },
+  {
+   "mutation": "memory_value",
+   "rejected": true,
+   "tail": "520/521 checks passed"
+  },
+  {
+   "mutation": "memory_hash",
+   "rejected": true,
+   "tail": "520/521 checks passed"
+  },
+  {
+   "mutation": "salt",
+   "rejected": true,
+   "tail": "352/521 checks passed"
+  }
+ ]
+}

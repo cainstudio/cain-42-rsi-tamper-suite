@@ -1,0 +1,23 @@
+{
+ "byte_tamper": {
+  "exit": 1,
+  "rejected": true
+ },
+ "signed_semantic_tamper": {
+  "exit": 1,
+  "rejected": true,
+  "target": [
+   "lve9-salt-alpha",
+   0,
+   0
+  ],
+  "reason": [
+   "FAIL sealed accuracies re-derived 1 mismatches; first=[('lve9-salt-alpha', 0, 0, 'E', 0.5859375, 0.785938)]"
+  ]
+ },
+ "clean": {
+  "exit": 0,
+  "accepted": true
+ },
+ "all_ok": true
+}

@@ -1,0 +1,89 @@
+{
+ "schema": "cain42.e240.tamper.v1",
+ "generated_at": "2026-11-25T01:46:53Z",
+ "count": 16,
+ "rejected": 16,
+ "all_rejected": true,
+ "results": [
+  {
+   "mutation": "T01_corrupt_manifest_sig",
+   "rejected": true,
+   "returncode": 1
+  },
+  {
+   "mutation": "T02_corrupt_merkle_root",
+   "rejected": true,
+   "returncode": 1
+  },
+  {
+   "mutation": "T03_modify_signed_body",
+   "rejected": true,
+   "returncode": 1
+  },
+  {
+   "mutation": "T04_delete_prereg_file",
+   "rejected": true,
+   "returncode": 1
+  },
+  {
+   "mutation": "T05_tamper_salt_revealed",
+   "rejected": true,
+   "returncode": 1
+  },
+  {
+   "mutation": "T06_tamper_freeze_hash",
+   "rejected": true,
+   "returncode": 1
+  },
+  {
+   "mutation": "T07_tamper_status_claim_agi",
+   "rejected": true,
+   "returncode": 1
+  },
+  {
+   "mutation": "T08_tamper_bus_event_hash",
+   "rejected": true,
+   "returncode": 1
+  },
+  {
+   "mutation": "T09_tamper_governance_receipt",
+   "rejected": true,
+   "returncode": 1
+  },
+  {
+   "mutation": "T10_tamper_witness_output",
+   "rejected": true,
+   "returncode": 1
+  },
+  {
+   "mutation": "T11_tamper_stat_p_value",
+   "rejected": true,
+   "returncode": 1
+  },
+  {
+   "mutation": "T12_delete_gate_from_registry",
+   "rejected": true,
+   "returncode": 1
+  },
+  {
+   "mutation": "T13_inject_private_path",
+   "rejected": true,
+   "returncode": 1
+  },
+  {
+   "mutation": "T14_inject_fake_private_key",
+   "rejected": true,
+   "returncode": 1
+  },
+  {
+   "mutation": "T15_modify_executive_summary",
+   "rejected": true,
+   "returncode": 1
+  },
+  {
+   "mutation": "T16_swap_manifest_pubkey",
+   "rejected": true,
+   "returncode": 1
+  }
+ ]
+}

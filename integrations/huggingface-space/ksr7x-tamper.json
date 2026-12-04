@@ -1,0 +1,33 @@
+{
+ "schema": "cain42.ksr7.tamper.v1",
+ "total": 5,
+ "rejected": 5,
+ "cases": [
+  {
+   "case": "headline",
+   "rejected": true,
+   "exit": 1
+  },
+  {
+   "case": "sealed_row",
+   "rejected": true,
+   "exit": 1
+  },
+  {
+   "case": "verdict",
+   "rejected": true,
+   "exit": 1
+  },
+  {
+   "case": "oracle",
+   "rejected": true,
+   "exit": 1
+  },
+  {
+   "case": "manifest",
+   "rejected": true,
+   "exit": 1
+  }
+ ],
+ "clean_verifier_exit": 0
+}

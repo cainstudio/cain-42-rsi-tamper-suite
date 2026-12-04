@@ -1,0 +1,62 @@
+{
+ "all_attempts_rejected": true,
+ "artifact_meta": {
+  "build": "2026-09-22T14:42:32.182282+00:00",
+  "cluster_id": "cain-cert-qf3-5e3ae0",
+  "commit": "a075ca6fa6ca70b158a87607c7a3c4ffba0af5b6",
+  "epoch": 42,
+  "evidence_reference": "CAIN42_BFT_CERTIFICATION/node-identities.json",
+  "input_digest": "3e3f140deb44636717a66262e3c7767bd929c4ddda63c98ae7ed14a9d828c7e9",
+  "result": "PASS",
+  "test_id": "node-identities.json",
+  "version": "1.0.0"
+ },
+ "attack_attempts": [
+  {
+   "attack": "identity_substitution_claim_member",
+   "response": {
+    "accepted": false,
+    "reason": "Authentication failed: Cryptographic signature verification failed for sender cain-cert-qf3-node-2"
+   }
+  },
+  {
+   "attack": "unknown_sender",
+   "response": {
+    "accepted": false,
+    "reason": "Unknown sender rejected: 'ghost-node' is not a cluster member"
+   }
+  },
+  {
+   "attack": "duplicate_node_id_second_key",
+   "response": {
+    "accepted": false,
+    "reason": "Authentication failed: Cryptographic signature verification failed for sender cain-cert-qf3-node-2"
+   }
+  },
+  {
+   "attack": "tampered_signature",
+   "response": {
+    "accepted": false,
+    "reason": "Authentication failed: Cryptographic signature verification failed for sender cain-cert-qf3-node-2"
+   }
+  }
+ ],
+ "cluster_id": "cain-cert-qf3-5e3ae0",
+ "distinct_keys": 4,
+ "membership_bound": true,
+ "nodes": {
+  "cain-cert-qf3-node-1": {
+   "public_key_b64": "j84QsoGHV8lvNcd0pLeThQnRbomSLpOa8LqbxDlhXds="
+  },
+  "cain-cert-qf3-node-2": {
+   "public_key_b64": "MbbKlWIA7G9KK7nkDtDBD3HUCxbcSALHZTD617klSNY="
+  },
+  "cain-cert-qf3-node-3": {
+   "public_key_b64": "wfZqU3fBStPc6HbvnslBuaweqRwtrcdGnh9qy6n06Dc="
+  },
+  "cain-cert-qf3-node-4": {
+   "public_key_b64": "BJpyQxlqcogj7DPLew3dE1SsX7Fd05wa9f3ZUsQicYs="
+  }
+ },
+ "overall": "PASS"
+}

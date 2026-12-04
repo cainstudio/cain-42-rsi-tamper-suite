@@ -1,0 +1,112 @@
+{
+ "schema": "cain42.e341.tamper.v1",
+ "count": 15,
+ "rejected": 15,
+ "fixtures": [
+  {
+   "fixture": "edit_public_summary",
+   "resigned": false,
+   "exit": 1,
+   "rejected": true,
+   "detail": " \"\"}], \"verdict\": \"REREAD_BOUNDARY_SUPPORTED\", \"e01_r3_det\": 0.9946, \"e01_r3_fr\": 0.06, \"e01_sel_det\": 0.9925, \"e01_sel_fr\": 0.0417, \"e05_r3_fr\": 0.61, \"e05_split_fr\": 0.4937, \"e05_split_det\": 0.9979}"
+  },
+  {
+   "fixture": "edit_run_fr",
+   "resigned": false,
+   "exit": 1,
+   "rejected": true,
+   "detail": " \"\"}], \"verdict\": \"REREAD_BOUNDARY_SUPPORTED\", \"e01_r3_det\": 0.9946, \"e01_r3_fr\": 0.06, \"e01_sel_det\": 0.9925, \"e01_sel_fr\": 0.0417, \"e05_r3_fr\": 0.61, \"e05_split_fr\": 0.4937, \"e05_split_det\": 0.9979}"
+  },
+  {
+   "fixture": "edit_manifest_label",
+   "resigned": false,
+   "exit": 1,
+   "rejected": true,
+   "detail": " \"\"}], \"verdict\": \"REREAD_BOUNDARY_SUPPORTED\", \"e01_r3_det\": 0.9946, \"e01_r3_fr\": 0.06, \"e01_sel_det\": 0.9925, \"e01_sel_fr\": 0.0417, \"e05_r3_fr\": 0.61, \"e05_split_fr\": 0.4937, \"e05_split_det\": 0.9979}"
+  },
+  {
+   "fixture": "edit_merkle_file",
+   "resigned": false,
+   "exit": 1,
+   "rejected": true,
+   "detail": " \"\"}], \"verdict\": \"REREAD_BOUNDARY_SUPPORTED\", \"e01_r3_det\": 0.9946, \"e01_r3_fr\": 0.06, \"e01_sel_det\": 0.9925, \"e01_sel_fr\": 0.0417, \"e05_r3_fr\": 0.61, \"e05_split_fr\": 0.4937, \"e05_split_det\": 0.9979}"
+  },
+  {
+   "fixture": "delete_limits",
+   "resigned": false,
+   "exit": 1,
+   "rejected": true,
+   "detail": " \"\"}], \"verdict\": \"REREAD_BOUNDARY_SUPPORTED\", \"e01_r3_det\": 0.9946, \"e01_r3_fr\": 0.06, \"e01_sel_det\": 0.9925, \"e01_sel_fr\": 0.0417, \"e05_r3_fr\": 0.61, \"e05_split_fr\": 0.4937, \"e05_split_det\": 0.9979}"
+  },
+  {
+   "fixture": "add_unlisted",
+   "resigned": false,
+   "exit": 1,
+   "rejected": true,
+   "detail": "']\"}], \"verdict\": \"REREAD_BOUNDARY_SUPPORTED\", \"e01_r3_det\": 0.9946, \"e01_r3_fr\": 0.06, \"e01_sel_det\": 0.9925, \"e01_sel_fr\": 0.0417, \"e05_r3_fr\": 0.61, \"e05_split_fr\": 0.4937, \"e05_split_det\": 0.9979}"
+  },
+  {
+   "fixture": "blank_signature",
+   "resigned": false,
+   "exit": 1,
+   "rejected": true,
+   "detail": " \"\"}], \"verdict\": \"REREAD_BOUNDARY_SUPPORTED\", \"e01_r3_det\": 0.9946, \"e01_r3_fr\": 0.06, \"e01_sel_det\": 0.9925, \"e01_sel_fr\": 0.0417, \"e05_r3_fr\": 0.61, \"e05_split_fr\": 0.4937, \"e05_split_det\": 0.9979}"
+  },
+  {
+   "fixture": "flip_signature_byte",
+   "resigned": false,
+   "exit": 1,
+   "rejected": true,
+   "detail": " \"\"}], \"verdict\": \"REREAD_BOUNDARY_SUPPORTED\", \"e01_r3_det\": 0.9946, \"e01_r3_fr\": 0.06, \"e01_sel_det\": 0.9925, \"e01_sel_fr\": 0.0417, \"e05_r3_fr\": 0.61, \"e05_split_fr\": 0.4937, \"e05_split_det\": 0.9979}"
+  },
+  {
+   "fixture": "resigned_verdict",
+   "resigned": true,
+   "exit": 1,
+   "rejected": true,
+   "detail": " \"\"}], \"verdict\": \"REREAD_BOUNDARY_SUPPORTED\", \"e01_r3_det\": 0.9946, \"e01_r3_fr\": 0.06, \"e01_sel_det\": 0.9925, \"e01_sel_fr\": 0.0417, \"e05_r3_fr\": 0.61, \"e05_split_fr\": 0.4937, \"e05_split_det\": 0.9979}"
+  },
+  {
+   "fixture": "resigned_drop_rows",
+   "resigned": true,
+   "exit": 1,
+   "rejected": true,
+   "detail": " \"\"}], \"verdict\": \"REREAD_BOUNDARY_SUPPORTED\", \"e01_r3_det\": 0.9943, \"e01_r3_fr\": 0.06, \"e01_sel_det\": 0.9926, \"e01_sel_fr\": 0.0417, \"e05_r3_fr\": 0.61, \"e05_split_fr\": 0.4937, \"e05_split_det\": 0.9978}"
+  },
+  {
+   "fixture": "resigned_h4_threshold",
+   "resigned": true,
+   "exit": 1,
+   "rejected": true,
+   "detail": " \"\"}], \"verdict\": \"REREAD_BOUNDARY_SUPPORTED\", \"e01_r3_det\": 0.9946, \"e01_r3_fr\": 0.06, \"e01_sel_det\": 0.9925, \"e01_sel_fr\": 0.0417, \"e05_r3_fr\": 0.61, \"e05_split_fr\": 0.4937, \"e05_split_det\": 0.9979}"
+  },
+  {
+   "fixture": "resigned_salt",
+   "resigned": true,
+   "exit": 1,
+   "rejected": true,
+   "detail": " \"\"}], \"verdict\": \"REREAD_BOUNDARY_SUPPORTED\", \"e01_r3_det\": 0.9946, \"e01_r3_fr\": 0.06, \"e01_sel_det\": 0.9925, \"e01_sel_fr\": 0.0417, \"e05_r3_fr\": 0.61, \"e05_split_fr\": 0.4937, \"e05_split_det\": 0.9979}"
+  },
+  {
+   "fixture": "resigned_force_accept",
+   "resigned": true,
+   "exit": 1,
+   "rejected": true,
+   "detail": " \"\"}], \"verdict\": \"REREAD_BOUNDARY_SUPPORTED\", \"e01_r3_det\": 0.9946, \"e01_r3_fr\": 0.06, \"e01_sel_det\": 0.9925, \"e01_sel_fr\": 0.0417, \"e05_r3_fr\": 0.61, \"e05_split_fr\": 0.4937, \"e05_split_det\": 0.9979}"
+  },
+  {
+   "fixture": "resigned_reads",
+   "resigned": true,
+   "exit": 1,
+   "rejected": true,
+   "detail": " \"\"}], \"verdict\": \"REREAD_BOUNDARY_SUPPORTED\", \"e01_r3_det\": 0.9946, \"e01_r3_fr\": 0.06, \"e01_sel_det\": 0.9925, \"e01_sel_fr\": 0.0417, \"e05_r3_fr\": 0.61, \"e05_split_fr\": 0.4937, \"e05_split_det\": 0.9979}"
+  },
+  {
+   "fixture": "resigned_hide_failure",
+   "resigned": true,
+   "exit": 1,
+   "rejected": true,
+   "detail": " \"\"}], \"verdict\": \"REREAD_BOUNDARY_SUPPORTED\", \"e01_r3_det\": 0.9946, \"e01_r3_fr\": 0.06, \"e01_sel_det\": 0.9925, \"e01_sel_fr\": 0.0417, \"e05_r3_fr\": 0.61, \"e05_split_fr\": 0.4937, \"e05_split_det\": 0.9979}"
+  }
+ ]
+}

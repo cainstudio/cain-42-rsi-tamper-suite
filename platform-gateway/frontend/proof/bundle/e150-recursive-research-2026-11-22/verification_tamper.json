@@ -1,0 +1,70 @@
+{
+ "baseline_passes": true,
+ "fixtures": [
+  {
+   "fixture": "data: flip one discovery in raw rows",
+   "rejected": true,
+   "failed_checks": [
+    "manifest: every file present with matching SHA-256  [21 files; bad ['raw/rows.jsonl']]",
+    "rows hash matches signed run record",
+    "every result row signed by the evaluator  [1759/1760]",
+    "H1 recomputed (exact McNemar + rate difference)  [INCONCLUSIVE: diff -0.0063, C3-only 0, G0-only 1, p 1]"
+   ]
+  },
+  {
+   "fixture": "source: edit a researcher genome in chains.json",
+   "rejected": true,
+   "failed_checks": [
+    "manifest: every file present with matching SHA-256  [21 files; bad ['chains/chains.json']]",
+    "chains.json matches the freeze record",
+    "researcher genome hashes recompute",
+    "source-level lineage: each child = accepted successor of its parent; meta budget respected  [C1:kept C2:kept C3:kept D1:acc D2:acc D3:kept B1:kept B2:kept B3:acc]"
+   ]
+  },
+  {
+   "fixture": "lineage: forge a parent hash",
+   "rejected": true,
+   "failed_checks": [
+    "manifest: every file present with matching SHA-256  [21 files; bad ['chains/chains.json']]",
+    "chains.json matches the freeze record",
+    "source-level lineage: each child = accepted successor of its parent; meta budget respected  [C1:kept C2:kept C3:kept D1:acc D2:acc D3:kept B1:kept B2:kept B3:acc]"
+   ]
+  },
+  {
+   "fixture": "statistics: change the H1 verdict in analysis.json",
+   "rejected": true,
+   "failed_checks": [
+    "manifest: every file present with matching SHA-256  [21 files; bad ['analysis.json']]",
+    "H1 recomputed (exact McNemar + rate difference)  [INCONCLUSIVE: diff +0.0000, C3-only 0, G0-only 0, p 1]"
+   ]
+  },
+  {
+   "fixture": "signature: corrupt one evaluator row signature",
+   "rejected": true,
+   "failed_checks": [
+    "manifest: every file present with matching SHA-256  [21 files; bad ['raw/rows.jsonl']]",
+    "rows hash matches signed run record",
+    "every result row signed by the evaluator  [1759/1760]"
+   ]
+  },
+  {
+   "fixture": "manifest: tamper a file and rewrite its manifest hash",
+   "rejected": true,
+   "failed_checks": [
+    "manifest Ed25519 signature",
+    "Merkle root recomputed  [a83d3c33f498d995]",
+    "rows hash matches signed run record",
+    "every result row signed by the evaluator  [1759/1760]"
+   ]
+  },
+  {
+   "fixture": "snapshot: flip the public promotion decision",
+   "rejected": true,
+   "failed_checks": [
+    "snapshot hash signed in manifest",
+    "promotion follows the gate matrix  [NOT_PROMOTED]"
+   ]
+  }
+ ],
+ "all_rejected": true
+}

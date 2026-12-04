@@ -1,0 +1,72 @@
+{
+ "schema": "cain42.esr.tamper.v1",
+ "count": 13,
+ "rejected": 13,
+ "results": [
+  {
+   "mutation": "verdict",
+   "rejected": true,
+   "tail": "264/265 checks passed"
+  },
+  {
+   "mutation": "h1",
+   "rejected": true,
+   "tail": "264/265 checks passed"
+  },
+  {
+   "mutation": "h5",
+   "rejected": true,
+   "tail": "261/265 checks passed"
+  },
+  {
+   "mutation": "rotate_over11",
+   "rejected": true,
+   "tail": "264/265 checks passed"
+  },
+  {
+   "mutation": "accum_true11",
+   "rejected": true,
+   "tail": "264/265 checks passed"
+  },
+  {
+   "mutation": "reuse_jump",
+   "rejected": true,
+   "tail": "264/265 checks passed"
+  },
+  {
+   "mutation": "gen_overclaim",
+   "rejected": true,
+   "tail": "265/266 checks passed"
+  },
+  {
+   "mutation": "memory_count",
+   "rejected": true,
+   "tail": "264/265 checks passed"
+  },
+  {
+   "mutation": "world_promotion",
+   "rejected": true,
+   "tail": "264/265 checks passed"
+  },
+  {
+   "mutation": "partition",
+   "rejected": true,
+   "tail": "264/265 checks passed"
+  },
+  {
+   "mutation": "memory_value",
+   "rejected": true,
+   "tail": ""
+  },
+  {
+   "mutation": "memory_hash",
+   "rejected": true,
+   "tail": "264/265 checks passed"
+  },
+  {
+   "mutation": "salt",
+   "rejected": true,
+   "tail": "196/413 checks passed"
+  }
+ ]
+}

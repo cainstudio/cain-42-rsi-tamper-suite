@@ -1,0 +1,70 @@
+{
+ "count": 9,
+ "rejected": 9,
+ "all_rejected": true,
+ "cases": [
+  {
+   "case": "rank altered",
+   "rejected": true,
+   "tail": [
+    "VERIFY FAILED: salt1 rank"
+   ]
+  },
+  {
+   "case": "truth acceptance altered",
+   "rejected": true,
+   "tail": [
+    "VERIFY FAILED: salt1 truth means"
+   ]
+  },
+  {
+   "case": "arm value altered",
+   "rejected": true,
+   "tail": [
+    "VERIFY FAILED: salt1 arm TOP3_ANY"
+   ]
+  },
+  {
+   "case": "H3 verdict flipped",
+   "rejected": true,
+   "tail": [
+    "VERIFY FAILED: reported H3_no_extra_false_accepts"
+   ]
+  },
+  {
+   "case": "memory mean altered",
+   "rejected": true,
+   "tail": [
+    "VERIFY FAILED: chain 1"
+   ]
+  },
+  {
+   "case": "claim procedure changed",
+   "rejected": true,
+   "tail": [
+    "VERIFY FAILED: chain 13"
+   ]
+  },
+  {
+   "case": "verdict flipped",
+   "rejected": true,
+   "tail": [
+    "VERIFY FAILED: verdict"
+   ]
+  },
+  {
+   "case": "preregistration edited",
+   "rejected": true,
+   "tail": [
+    "VERIFY FAILED: preregistration hash"
+   ]
+  },
+  {
+   "case": "unlisted extra file",
+   "rejected": true,
+   "tail": [
+    "VERIFY FAILED: file hashes"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,63 @@
+{
+ "count": 8,
+ "rejected": 8,
+ "all_rejected": true,
+ "cases": [
+  {
+   "case": "ciphertext altered",
+   "rejected": true,
+   "tail": [
+    "IndexError: 3"
+   ]
+  },
+  {
+   "case": "receipt digest changed",
+   "rejected": true,
+   "tail": [
+    "IndexError: 3"
+   ]
+  },
+  {
+   "case": "replica sha changed",
+   "rejected": true,
+   "tail": [
+    "IndexError: 3"
+   ]
+  },
+  {
+   "case": "log line removed",
+   "rejected": true,
+   "tail": [
+    "IndexError: 3"
+   ]
+  },
+  {
+   "case": "report seal flipped",
+   "rejected": true,
+   "tail": [
+    "IndexError: 3"
+   ]
+  },
+  {
+   "case": "verdict flipped",
+   "rejected": true,
+   "tail": [
+    "IndexError: 3"
+   ]
+  },
+  {
+   "case": "prereg edited",
+   "rejected": true,
+   "tail": [
+    "IndexError: 3"
+   ]
+  },
+  {
+   "case": "file changed",
+   "rejected": true,
+   "tail": [
+    "IndexError: 3"
+   ]
+  }
+ ]
+}

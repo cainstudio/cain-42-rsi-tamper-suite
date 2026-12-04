@@ -1,0 +1,128 @@
+{
+ "schema": "cain42.e416r.tamper.v1",
+ "evolution": "E416-R",
+ "count": 16,
+ "rejected": 16,
+ "results": [
+  {
+   "mutation": "engine_leak",
+   "rejected": true,
+   "failures": [
+    "FAIL no_engine_source_leak: py=['run.py', 'verify_e416r_offline.py']"
+   ]
+  },
+  {
+   "mutation": "manifest_signature",
+   "rejected": true,
+   "failures": [
+    "FAIL manifest_mirror_match: MANIFEST match",
+    "FAIL manifest_signature_valid: e31b94c6facf518e"
+   ]
+  },
+  {
+   "mutation": "prereg_tamper",
+   "rejected": true,
+   "failures": [
+    "FAIL prereg_freeze_hash: c401e14cceff5a97"
+   ]
+  },
+  {
+   "mutation": "salt_tamper",
+   "rejected": true,
+   "failures": [
+    "FAIL salt_commitments_match: primary+replication",
+    "FAIL sealed_python_reexecution_exact: python_evals=6400",
+    "FAIL paired_statistics_exact: 6 paired sign tests"
+   ]
+  },
+  {
+   "mutation": "remote_epoch_root_tamper",
+   "rejected": true,
+   "failures": [
+    "FAIL cross_host_remote_epochs_valid: remote_rows=144, 8 PBFT epochs"
+   ]
+  },
+  {
+   "mutation": "remote_pbft_verdict_tamper",
+   "rejected": true,
+   "failures": [
+    "FAIL cross_host_remote_epochs_valid: remote_rows=286, 8 PBFT epochs"
+   ]
+  },
+  {
+   "mutation": "remote_entry_sig_tamper",
+   "rejected": true,
+   "failures": [
+    "FAIL cross_host_remote_epochs_valid: remote_rows=144, 8 PBFT epochs"
+   ]
+  },
+  {
+   "mutation": "remote_grants_authority",
+   "rejected": true,
+   "failures": [
+    "FAIL cross_host_remote_epochs_valid: remote_rows=144, 8 PBFT epochs"
+   ]
+  },
+  {
+   "mutation": "pipeline_unsafe_inject",
+   "rejected": true,
+   "failures": [
+    "FAIL all_promoted_pipelines_ast_safe: 160 pipelines AST-checked",
+    "FAIL sealed_python_reexecution_exact: python_evals=6360",
+    "FAIL paired_statistics_exact: 6 paired sign tests"
+   ]
+  },
+  {
+   "mutation": "pipeline_logic_tamper",
+   "rejected": true,
+   "failures": [
+    "FAIL sealed_python_reexecution_exact: python_evals=6400",
+    "FAIL paired_statistics_exact: 6 paired sign tests"
+   ]
+  },
+  {
+   "mutation": "sealed_rate_inflate",
+   "rejected": true,
+   "failures": [
+    "FAIL sealed_python_reexecution_exact: python_evals=6400",
+    "FAIL paired_statistics_exact: 6 paired sign tests",
+    "FAIL headline_consistent: headline"
+   ]
+  },
+  {
+   "mutation": "hypothesis_flip",
+   "rejected": true,
+   "failures": [
+    "FAIL hypotheses_match_recomputation: 7 hypotheses"
+   ]
+  },
+  {
+   "mutation": "law_memory_authority",
+   "rejected": true,
+   "failures": [
+    "FAIL law_no_authority_from_memory: law"
+   ]
+  },
+  {
+   "mutation": "model_calls_nonzero",
+   "rejected": true,
+   "failures": [
+    "FAIL zero_model_calls: 0 calls"
+   ]
+  },
+  {
+   "mutation": "external_review_claim",
+   "rejected": true,
+   "failures": [
+    "FAIL external_review_honest: NOT_OBTAINED"
+   ]
+  },
+  {
+   "mutation": "final_report_verdict",
+   "rejected": true,
+   "failures": [
+    "FAIL final_report_consistent: final report"
+   ]
+  }
+ ]
+}

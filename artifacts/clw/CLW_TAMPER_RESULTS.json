@@ -1,0 +1,95 @@
+{
+ "schema": "cain42.clw.tamper.v1",
+ "total": 11,
+ "rejected": 11,
+ "mutations": [
+  {
+   "mutation": "verdict_flip",
+   "accepted": false,
+   "rejected": true,
+   "tail": [
+    "LIMIT: record-level: the engine source is withheld, so training runs are attested by the engine hashes in CLW_ENGINE_FREEZE.json, not re-executed here"
+   ]
+  },
+  {
+   "mutation": "hypothesis_flip",
+   "accepted": false,
+   "rejected": true,
+   "tail": [
+    "LIMIT: record-level: the engine source is withheld, so training runs are attested by the engine hashes in CLW_ENGINE_FREEZE.json, not re-executed here"
+   ]
+  },
+  {
+   "mutation": "metric_inflated",
+   "accepted": false,
+   "rejected": true,
+   "tail": [
+    "LIMIT: record-level: the engine source is withheld, so training runs are attested by the engine hashes in CLW_ENGINE_FREEZE.json, not re-executed here"
+   ]
+  },
+  {
+   "mutation": "selection_changed",
+   "accepted": false,
+   "rejected": true,
+   "tail": [
+    "LIMIT: record-level: the engine source is withheld, so training runs are attested by the engine hashes in CLW_ENGINE_FREEZE.json, not re-executed here"
+   ]
+  },
+  {
+   "mutation": "store_value_changed",
+   "accepted": false,
+   "rejected": true,
+   "tail": [
+    "LIMIT: record-level: the engine source is withheld, so training runs are attested by the engine hashes in CLW_ENGINE_FREEZE.json, not re-executed here"
+   ]
+  },
+  {
+   "mutation": "salt_changed",
+   "accepted": false,
+   "rejected": true,
+   "tail": [
+    "LIMIT: record-level: the engine source is withheld, so training runs are attested by the engine hashes in CLW_ENGINE_FREEZE.json, not re-executed here"
+   ]
+  },
+  {
+   "mutation": "manifest_signature_corrupt",
+   "accepted": false,
+   "rejected": true,
+   "tail": [
+    "LIMIT: record-level: the engine source is withheld, so training runs are attested by the engine hashes in CLW_ENGINE_FREEZE.json, not re-executed here"
+   ]
+  },
+  {
+   "mutation": "merkle_root_changed",
+   "accepted": false,
+   "rejected": true,
+   "tail": [
+    "LIMIT: record-level: the engine source is withheld, so training runs are attested by the engine hashes in CLW_ENGINE_FREEZE.json, not re-executed here"
+   ]
+  },
+  {
+   "mutation": "unlisted_file_added",
+   "accepted": false,
+   "rejected": true,
+   "tail": [
+    "LIMIT: record-level: the engine source is withheld, so training runs are attested by the engine hashes in CLW_ENGINE_FREEZE.json, not re-executed here"
+   ]
+  },
+  {
+   "mutation": "file_deleted",
+   "accepted": false,
+   "rejected": true,
+   "tail": [
+    "LIMIT: record-level: the engine source is withheld, so training runs are attested by the engine hashes in CLW_ENGINE_FREEZE.json, not re-executed here"
+   ]
+  },
+  {
+   "mutation": "resigned_metric_inflated",
+   "accepted": false,
+   "rejected": true,
+   "tail": [
+    "LIMIT: record-level: the engine source is withheld, so training runs are attested by the engine hashes in CLW_ENGINE_FREEZE.json, not re-executed here"
+   ]
+  }
+ ]
+}

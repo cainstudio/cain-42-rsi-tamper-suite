@@ -1,0 +1,21 @@
+{
+ "body": {
+  "schema": "t",
+  "f": 1.0,
+  "g": 4,
+  "s": "h\u00e9llo \u2028 \u0001 \"q\"",
+  "n": null,
+  "list": [
+   0.5,
+   true,
+   {
+    "z": 1,
+    "a": 2
+   }
+  ],
+  "emoji": "\ud83d\ude00"
+ },
+ "sha256": "56cb6ea971d23e2981e2a413c5c153b86107623bca7a9e97f37553325054dc96",
+ "signature": "9419334a9171e854caf5da3eca3827c41a1bff183a0fb831cd198195a6187684f692deb5f0c646b9f284589f51f786a0153a7b1bf4c2cb6e45ad72118019dc0b",
+ "public_key": "dbfb3304ad2e4a0d90cc799d8c099c63719e994959f84da06c4a319344260ef0"
+}

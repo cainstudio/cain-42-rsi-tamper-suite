@@ -1,0 +1,27 @@
+{
+ "schema": "cain42.real_workload.tamper.v1",
+ "count": 4,
+ "rejected": 4,
+ "results": [
+  {
+   "mutation": "row",
+   "rejected": true,
+   "detail": "\"failed\": ["
+  },
+  {
+   "mutation": "probe",
+   "rejected": true,
+   "detail": "\"failed\": ["
+  },
+  {
+   "mutation": "memory_hash",
+   "rejected": true,
+   "detail": "\"failed\": ["
+  },
+  {
+   "mutation": "missing_file",
+   "rejected": true,
+   "detail": "\"failed\": ["
+  }
+ ]
+}

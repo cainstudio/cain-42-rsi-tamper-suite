@@ -1,0 +1,67 @@
+{
+ "schema": "cain42.evd.tamper.v1",
+ "count": 12,
+ "rejected": 12,
+ "results": [
+  {
+   "mutation": "verdict",
+   "rejected": true,
+   "tail": "FAIL verdict"
+  },
+  {
+   "mutation": "h2",
+   "rejected": true,
+   "tail": "FAIL verdict"
+  },
+  {
+   "mutation": "summary_rate",
+   "rejected": true,
+   "tail": "FAIL summary"
+  },
+  {
+   "mutation": "summary_rows",
+   "rejected": true,
+   "tail": "FAIL summary"
+  },
+  {
+   "mutation": "row_promote",
+   "rejected": true,
+   "tail": "FAIL values salt1:ess_cache:alt"
+  },
+  {
+   "mutation": "row_n",
+   "rejected": true,
+   "tail": "FAIL values salt2:naive_cache:null"
+  },
+  {
+   "mutation": "row_drop",
+   "rejected": true,
+   "tail": "FAIL rows salt1:ess_nocache:null"
+  },
+  {
+   "mutation": "memory_promote",
+   "rejected": true,
+   "tail": "FAIL memory values salt1:ess_cache:null"
+  },
+  {
+   "mutation": "memory_reads",
+   "rejected": true,
+   "tail": "FAIL memory values salt2:naive_cache:null"
+  },
+  {
+   "mutation": "memory_hash",
+   "rejected": true,
+   "tail": "FAIL memory chain salt1:ess_cache"
+  },
+  {
+   "mutation": "salt",
+   "rejected": true,
+   "tail": "FAIL memory values salt1:ess_nocache:alt"
+  },
+  {
+   "mutation": "hypothesis_text",
+   "rejected": true,
+   "tail": "FAIL prereg hypotheses"
+  }
+ ]
+}

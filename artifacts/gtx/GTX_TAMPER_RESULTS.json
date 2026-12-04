@@ -1,0 +1,85 @@
+{
+ "schema": "cain42.gtx.tamper.v1",
+ "count": 13,
+ "rejected": 13,
+ "cases": [
+  {
+   "case": "row_logloss",
+   "exit": 1,
+   "rejected": true,
+   "tail": "FAIL primary.shared_vs_single_low (0.09496138541666665, 0.05332217005208334, 0.14766668671874997) vs [0.09070198958333332, 0.050082729947916675, 0.14324898124999996]"
+  },
+  {
+   "case": "row_auc",
+   "exit": 1,
+   "rejected": true,
+   "tail": "FAIL primary.mean_auc {'16': {'SCRATCH': 0.7536, 'SHARED': 0.8554, 'SINGLE': 0.7549, 'TRUST': 0.2292, 'ADVERSE': 0.1942}, '64': {'SCRATCH': 0.8168, 'SHARED': 0.8736, 'SINGLE': 0.79"
+  },
+  {
+   "case": "aggregate",
+   "exit": 1,
+   "rejected": true,
+   "tail": "FAIL primary.mean_logloss {'16': {'SCRATCH': 0.27582, 'SHARED': 0.15223, 'SINGLE': 0.28194, 'TRUST': 0.57946, 'ADVERSE': 0.59376}, '64': {'SCRATCH': 0.22176, 'SHARED': 0.13583, 'SI"
+  },
+  {
+   "case": "ci",
+   "exit": 1,
+   "rejected": true,
+   "tail": "FAIL primary.transfer_low (0.10475568750000001, 0.08507385182291667, 0.12786819427083335) vs [0.10475568750000001, -0.5, 0.12786819427083335]"
+  },
+  {
+   "case": "wins",
+   "exit": 1,
+   "rejected": true,
+   "tail": "FAIL primary.transfer_wins_n64 8 vs 1"
+  },
+  {
+   "case": "hypothesis",
+   "exit": 1,
+   "rejected": true,
+   "tail": "FAIL hypotheses_reproduced {'H1_transfer': 'SUPPORTED', 'H2_shared_beats_single': 'SUPPORTED', 'H3_negative_transfer_real': 'SUPPORTED', 'H4_poison_rejected': 'SUPPORTED', 'H5_gove"
+  },
+  {
+   "case": "verdict",
+   "exit": 1,
+   "rejected": true,
+   "tail": "FAIL verdict_reproduced GOVERNED_TRANSFER_SUPPORTED vs NOT_SUPPORTED"
+  },
+  {
+   "case": "poison_admitted",
+   "exit": 1,
+   "rejected": true,
+   "tail": "FAIL primary.poison_refused_exactly_one"
+  },
+  {
+   "case": "worker_pids",
+   "exit": 1,
+   "rejected": true,
+   "tail": "FAIL primary.worker_pids_distinct_ge2 [1]"
+  },
+  {
+   "case": "memory_body",
+   "exit": 1,
+   "rejected": true,
+   "tail": "FAIL primary.memory_chain_and_signatures first bad seq 2"
+  },
+  {
+   "case": "memory_sig",
+   "exit": 1,
+   "rejected": true,
+   "tail": "FAIL primary.memory_chain_and_signatures first bad seq 3"
+  },
+  {
+   "case": "memory_drop",
+   "exit": 1,
+   "rejected": true,
+   "tail": "FAIL primary.memory_chain_and_signatures first bad seq 5"
+  },
+  {
+   "case": "salt_commitment",
+   "exit": 1,
+   "rejected": true,
+   "tail": "FAIL salt_commitments"
+  }
+ ]
+}

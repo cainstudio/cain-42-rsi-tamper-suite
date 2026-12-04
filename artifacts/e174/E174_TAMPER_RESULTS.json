@@ -1,0 +1,89 @@
+{
+ "fixtures": {
+  "code_result_flipped": {
+   "rejected": true,
+   "failed_checks": [
+    "manifest_file_hashes",
+    "recomputed_H2",
+    "recomputed_H3_code"
+   ]
+  },
+  "math_correct_flipped": {
+   "rejected": true,
+   "failed_checks": [
+    "manifest_file_hashes",
+    "math_rows_rescored",
+    "recomputed_H1",
+    "recomputed_H3_math"
+   ]
+  },
+  "row_deleted": {
+   "rejected": true,
+   "failed_checks": [
+    "manifest_file_hashes",
+    "recomputed_H1"
+   ]
+  },
+  "call_cap_exceeded": {
+   "rejected": true,
+   "failed_checks": [
+    "manifest_file_hashes",
+    "call_cap_respected"
+   ]
+  },
+  "answer_key_edited": {
+   "rejected": true,
+   "failed_checks": [
+    "manifest_file_hashes",
+    "data_matches_frozen_manifest",
+    "math_rows_rescored"
+   ]
+  },
+  "theta_star_handpicked": {
+   "rejected": true,
+   "failed_checks": [
+    "manifest_file_hashes",
+    "selection_is_dev_argmax"
+   ]
+  },
+  "stat_inflated": {
+   "rejected": true,
+   "failed_checks": [
+    "manifest_file_hashes",
+    "recomputed_H1"
+   ]
+  },
+  "prereg_edited": {
+   "rejected": true,
+   "failed_checks": [
+    "manifest_file_hashes",
+    "preregistration_before_run"
+   ]
+  },
+  "spend_hidden": {
+   "rejected": true,
+   "failed_checks": [
+    "manifest_file_hashes",
+    "api_spend_within_ceiling"
+   ]
+  },
+  "resigned_without_key": {
+   "rejected": true,
+   "failed_checks": [
+    "ed25519_signature",
+    "math_rows_rescored",
+    "recomputed_H1",
+    "recomputed_H3_math"
+   ]
+  },
+  "source_smuggled": {
+   "rejected": true,
+   "failed_checks": [
+    "no_unlisted_files"
+   ]
+  }
+ },
+ "all_rejected": true,
+ "untampered_passes": true,
+ "n": 11
+}

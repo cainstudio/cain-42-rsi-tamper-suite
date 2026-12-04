@@ -1,0 +1,62 @@
+{
+ "schema": "cain42.xfr.tamper.v1",
+ "count": 11,
+ "rejected": 11,
+ "results": [
+  {
+   "mutation": "verdict",
+   "rejected": true,
+   "tail": "FAIL verdict"
+  },
+  {
+   "mutation": "h1",
+   "rejected": true,
+   "tail": "FAIL hyp:H1_identity_transfer_hurts"
+  },
+  {
+   "mutation": "h2_detail",
+   "rejected": true,
+   "tail": "FAIL hyp_detail:H2_abstraction_beats_identity_map"
+  },
+  {
+   "mutation": "solved",
+   "rejected": true,
+   "tail": "FAIL salt1:TYPE:meas_all"
+  },
+  {
+   "mutation": "oracle",
+   "rejected": true,
+   "tail": "FAIL salt2:ORACLE:meas_all"
+  },
+  {
+   "mutation": "row",
+   "rejected": true,
+   "tail": "FAIL salt1:TYPE:rows"
+  },
+  {
+   "mutation": "row_drop",
+   "rejected": true,
+   "tail": "FAIL salt1:TYPE:rows"
+  },
+  {
+   "mutation": "memory_head",
+   "rejected": true,
+   "tail": "FAIL salt1:TYPE:m3:mem"
+  },
+  {
+   "mutation": "probe",
+   "rejected": true,
+   "tail": "FAIL salt1:FLAT:probe"
+  },
+  {
+   "mutation": "salt",
+   "rejected": true,
+   "tail": "FAIL salt1:COLD:m3:misalloc"
+  },
+  {
+   "mutation": "mapping",
+   "rejected": true,
+   "tail": "FAIL salt2:TYPE:m1:mapping"
+  }
+ ]
+}

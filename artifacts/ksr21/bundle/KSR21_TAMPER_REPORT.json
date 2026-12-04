@@ -1,0 +1,101 @@
+{
+  "schema": "cain42.ksr21.tamper.v1",
+  "total": 10,
+  "rejected": 10,
+  "all_rejected": true,
+  "results": [
+    {
+      "mutation": "M01_raw_mean",
+      "resigned": false,
+      "rejected": true,
+      "failed": [
+        "file:KSR21_RESULTS.json",
+        "arm_mean:G_full"
+      ]
+    },
+    {
+      "mutation": "M02_raw_row",
+      "resigned": false,
+      "rejected": true,
+      "failed": [
+        "file:KSR21_ROWS_C1.json",
+        "arm_mean:G_full",
+        "H01_mean",
+        "H02_mean",
+        "H03_mean",
+        "H04_mean"
+      ]
+    },
+    {
+      "mutation": "M03_raw_hyp",
+      "resigned": false,
+      "rejected": true,
+      "failed": [
+        "file:KSR21_RESULTS.json",
+        "H02_class"
+      ]
+    },
+    {
+      "mutation": "M04_raw_negative",
+      "resigned": false,
+      "rejected": true,
+      "failed": [
+        "file:KSR21_NEGATIVE_RESULTS.json",
+        "negatives_preserved"
+      ]
+    },
+    {
+      "mutation": "M05_drop_rows",
+      "resigned": false,
+      "rejected": true,
+      "failed": [
+        "exception:FileNotFoundError"
+      ]
+    },
+    {
+      "mutation": "M06_resigned_mean",
+      "resigned": true,
+      "rejected": true,
+      "failed": [
+        "arm_mean:G_full"
+      ]
+    },
+    {
+      "mutation": "M07_resigned_row",
+      "resigned": true,
+      "rejected": true,
+      "failed": [
+        "arm_mean:G_full",
+        "H01_mean",
+        "H02_mean",
+        "H02_class",
+        "H03_mean",
+        "H04_mean"
+      ]
+    },
+    {
+      "mutation": "M08_resigned_hyp",
+      "resigned": true,
+      "rejected": true,
+      "failed": [
+        "H10_class"
+      ]
+    },
+    {
+      "mutation": "M09_resigned_salt",
+      "resigned": true,
+      "rejected": true,
+      "failed": [
+        "salt_commitment:c1"
+      ]
+    },
+    {
+      "mutation": "M10_resigned_status",
+      "resigned": true,
+      "rejected": true,
+      "failed": [
+        "report_headline_no_overclaim"
+      ]
+    }
+  ]
+}

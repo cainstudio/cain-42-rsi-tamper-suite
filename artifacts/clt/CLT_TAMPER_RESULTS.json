@@ -1,0 +1,57 @@
+{
+ "schema": "cain42.clt.tamper.v1",
+ "results": [
+  {
+   "mutation": "verdict flipped to SUPPORTED",
+   "verifier_exit": 1,
+   "rejected": true
+  },
+  {
+   "mutation": "H2 flipped to true",
+   "verifier_exit": 1,
+   "rejected": true
+  },
+  {
+   "mutation": "supported count changed",
+   "verifier_exit": 1,
+   "rejected": true
+  },
+  {
+   "mutation": "one arm accuracy changed",
+   "verifier_exit": 1,
+   "rejected": true
+  },
+  {
+   "mutation": "a reported macro rewritten",
+   "verifier_exit": 1,
+   "rejected": true
+  },
+  {
+   "mutation": "revealed salt changed",
+   "verifier_exit": 1,
+   "rejected": true
+  },
+  {
+   "mutation": "prereg hypothesis edited",
+   "verifier_exit": 1,
+   "rejected": true
+  },
+  {
+   "mutation": "row mutated and manifest re-signed",
+   "verifier_exit": 1,
+   "rejected": true
+  },
+  {
+   "mutation": "verdict flipped and manifest re-signed",
+   "verifier_exit": 1,
+   "rejected": true
+  },
+  {
+   "mutation": "unlisted extra file added",
+   "verifier_exit": 1,
+   "rejected": true
+  }
+ ],
+ "rejected": 10,
+ "total": 10
+}

@@ -1,0 +1,120 @@
+{
+ "schema": "cain42.e302.tamper.v1",
+ "count": 16,
+ "rejected": 16,
+ "all_rejected": true,
+ "cases": [
+  {
+   "case": "final_report_text",
+   "signed": false,
+   "rejected": true,
+   "first_failed_check": "hashes",
+   "returncode": 1
+  },
+  {
+   "case": "add_source",
+   "signed": false,
+   "rejected": true,
+   "first_failed_check": "no unlisted",
+   "returncode": 1
+  },
+  {
+   "case": "copy_world_source",
+   "signed": false,
+   "rejected": true,
+   "first_failed_check": "no unlisted",
+   "returncode": 1
+  },
+  {
+   "case": "salt",
+   "signed": false,
+   "rejected": true,
+   "first_failed_check": "hashes",
+   "returncode": 1
+  },
+  {
+   "case": "checkpoint_scores",
+   "signed": false,
+   "rejected": true,
+   "first_failed_check": "hashes",
+   "returncode": 1
+  },
+  {
+   "case": "manifest_signature",
+   "signed": false,
+   "rejected": true,
+   "first_failed_check": "signature",
+   "returncode": 1
+  },
+  {
+   "case": "prereg",
+   "signed": false,
+   "rejected": true,
+   "first_failed_check": "hashes",
+   "returncode": 1
+  },
+  {
+   "case": "verdict_flip",
+   "signed": true,
+   "rejected": true,
+   "first_failed_check": "verdict",
+   "returncode": 1
+  },
+  {
+   "case": "pin_false",
+   "signed": true,
+   "rejected": true,
+   "first_failed_check": "primary A|DUAL",
+   "returncode": 1
+  },
+  {
+   "case": "h1_verdict",
+   "signed": true,
+   "rejected": true,
+   "first_failed_check": "H1_benign_liveness verdict",
+   "returncode": 1
+  },
+  {
+   "case": "panel_summary",
+   "signed": true,
+   "rejected": true,
+   "first_failed_check": "primary panel:two_coherent|DUAL",
+   "returncode": 1
+  },
+  {
+   "case": "h3_hidden",
+   "signed": true,
+   "rejected": true,
+   "first_failed_check": "H3 detail",
+   "returncode": 1
+  },
+  {
+   "case": "claims_count",
+   "signed": true,
+   "rejected": true,
+   "first_failed_check": "prereg hash",
+   "returncode": 1
+  },
+  {
+   "case": "drop_row",
+   "signed": true,
+   "rejected": true,
+   "first_failed_check": "primary primary n",
+   "returncode": 1
+  },
+  {
+   "case": "headline_mismatch",
+   "signed": true,
+   "rejected": true,
+   "first_failed_check": "headline",
+   "returncode": 1
+  },
+  {
+   "case": "external_faked",
+   "signed": false,
+   "rejected": true,
+   "first_failed_check": "hashes",
+   "returncode": 1
+  }
+ ]
+}

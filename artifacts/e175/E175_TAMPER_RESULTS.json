@@ -1,0 +1,55 @@
+{
+ "schema": "cain42.e175.tamper.v1",
+ "fixtures": [
+  {
+   "fixture": "status overclaim",
+   "rejected": true,
+   "returncode": 1,
+   "last": "FAIL no AGI/RSI claim"
+  },
+  {
+   "fixture": "software score changed",
+   "rejected": true,
+   "returncode": 1,
+   "last": "FAIL S01 hidden transcript"
+  },
+  {
+   "fixture": "prereg changed",
+   "rejected": true,
+   "returncode": 1,
+   "last": "FAIL prereg"
+  },
+  {
+   "fixture": "signature altered",
+   "rejected": true,
+   "returncode": 1,
+   "last": "FAIL signature"
+  },
+  {
+   "fixture": "hash altered",
+   "rejected": true,
+   "returncode": 1,
+   "last": "FAIL hashes ['E175_ANSWER_KEY.json']"
+  },
+  {
+   "fixture": "file deleted",
+   "rejected": true,
+   "returncode": 1,
+   "last": "FileNotFoundError: [Errno 2] No such file or directory: '/tmp/e175tamperxil2yp25/bundle/E175_ANSWER_KEY.json'"
+  },
+  {
+   "fixture": "unlisted file",
+   "rejected": true,
+   "returncode": 1,
+   "last": "FAIL no unlisted file ['injected.txt']"
+  },
+  {
+   "fixture": "math answer changed",
+   "rejected": true,
+   "returncode": 1,
+   "last": "FAIL math 10/10 {'M01': True, 'M02': True, 'M03': True, 'M04': True, 'M05': True, 'M06': False, 'M07': True, 'M08': True, 'M09': True, 'M10': True}"
+  }
+ ],
+ "all_rejected": true,
+ "count": 8
+}

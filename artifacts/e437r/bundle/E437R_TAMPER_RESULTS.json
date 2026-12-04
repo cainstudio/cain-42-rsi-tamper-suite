@@ -1,0 +1,49 @@
+{
+ "schema": "cain42.e437r.tamper.v1",
+ "count": 7,
+ "rejected": 7,
+ "cases": [
+  {
+   "case": "verdict",
+   "returncode": 1,
+   "rejected": true,
+   "last": "FAILED: ['file hashes', 'merkle root', 'verdict']"
+  },
+  {
+   "case": "headline",
+   "returncode": 1,
+   "rejected": true,
+   "last": "FAILED: ['file hashes', 'merkle root', 'headline rebuild']"
+  },
+  {
+   "case": "hypothesis",
+   "returncode": 1,
+   "rejected": true,
+   "last": "FAILED: ['file hashes', 'merkle root', 'hypothesis H4']"
+  },
+  {
+   "case": "summary",
+   "returncode": 1,
+   "rejected": true,
+   "last": "FAILED: ['file hashes', 'merkle root', 'match primary/affected/REBUILD/solved_rate']"
+  },
+  {
+   "case": "salts",
+   "returncode": 1,
+   "rejected": true,
+   "last": "FAILED: ['salt commitment', 'file hashes', 'merkle root', 'match primary/clean/NONE/mean_false_usable', 'match primary/clean/NONE/mean_false_records', 'match pr"
+  },
+  {
+   "case": "manifest",
+   "returncode": 1,
+   "rejected": true,
+   "last": "FAILED: ['signature']"
+  },
+  {
+   "case": "delete_verifier",
+   "returncode": 2,
+   "rejected": true,
+   "last": "/usr/bin/python3: can't open file '/tmp/e437r-tamper-tthp944u/bundle/verify_e437r_offline.py': [Errno 2] No such file or directory"
+  }
+ ]
+}

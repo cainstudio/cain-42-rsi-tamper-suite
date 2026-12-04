@@ -1,0 +1,50 @@
+{
+ "schema": "cain42.smrb.tamper.v1",
+ "count": 7,
+ "rejected": 7,
+ "all_rejected": true,
+ "cases": [
+  {
+   "case": "verdict",
+   "file": "SMRB_RUN_REPORT.json",
+   "verifier_returncode": 1,
+   "rejected": true
+  },
+  {
+   "case": "rows_worlds",
+   "file": "SMRB_ROWS.json",
+   "verifier_returncode": 1,
+   "rejected": true
+  },
+  {
+   "case": "sealed",
+   "file": "SMRB_SEALED.json",
+   "verifier_returncode": 1,
+   "rejected": true
+  },
+  {
+   "case": "memory",
+   "file": "SMRB_MEMORY.json",
+   "verifier_returncode": 1,
+   "rejected": true
+  },
+  {
+   "case": "poison_key",
+   "file": "SMRB_MEMORY.json",
+   "verifier_returncode": 1,
+   "rejected": true
+  },
+  {
+   "case": "manifest_hash",
+   "file": "SMRB_MANIFEST.json",
+   "verifier_returncode": 1,
+   "rejected": true
+  },
+  {
+   "case": "manifest_signature",
+   "file": "SMRB_MANIFEST.json",
+   "verifier_returncode": 1,
+   "rejected": true
+  }
+ ]
+}

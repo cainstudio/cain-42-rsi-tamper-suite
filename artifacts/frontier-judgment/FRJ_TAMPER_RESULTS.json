@@ -1,0 +1,17 @@
+{
+ "rejected": 11,
+ "total": 11,
+ "cases": {
+  "regret of the winning arm lowered": "REJECTED",
+  "competitor regret raised": "REJECTED",
+  "bootstrap CI shifted": "REJECTED",
+  "hypothesis flipped": "REJECTED",
+  "hypothesis text rewritten": "REJECTED",
+  "G4 claimed": "REJECTED",
+  "salt swapped": "REJECTED",
+  "memory decision altered": "REJECTED",
+  "evaluator record dropped": "REJECTED",
+  "model calls declared nonzero": "REJECTED",
+  "file edited without re-signing": "REJECTED"
+ }
+}

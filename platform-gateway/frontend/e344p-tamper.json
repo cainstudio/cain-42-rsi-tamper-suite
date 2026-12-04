@@ -1,0 +1,162 @@
+{
+ "schema": "cain42.e344p.tamper.v1",
+ "count": 22,
+ "rejected": 22,
+ "all_rejected": true,
+ "cases": [
+  {
+   "case": "XPARITY matched 7",
+   "rejected": true,
+   "tail": [
+    "33/34 checks passed"
+   ]
+  },
+  {
+   "case": "parity false in a cell",
+   "rejected": true,
+   "tail": [
+    "28/34 checks passed"
+   ]
+  },
+  {
+   "case": "replay accepted",
+   "rejected": true,
+   "tail": [
+    "28/34 checks passed"
+   ]
+  },
+  {
+   "case": "replay added a row",
+   "rejected": true,
+   "tail": [
+    "28/34 checks passed"
+   ]
+  },
+  {
+   "case": "post-fence read",
+   "rejected": true,
+   "tail": [
+    "29/34 checks passed"
+   ]
+  },
+  {
+   "case": "agent still authorized",
+   "rejected": true,
+   "tail": [
+    "29/34 checks passed"
+   ]
+  },
+  {
+   "case": "shared budget over cap",
+   "rejected": true,
+   "tail": [
+    "28/34 checks passed"
+   ]
+  },
+  {
+   "case": "budget claim",
+   "rejected": true,
+   "tail": [
+    "28/34 checks passed"
+   ]
+  },
+  {
+   "case": "ledger duplicate",
+   "rejected": true,
+   "tail": [
+    "33/34 checks passed"
+   ]
+  },
+  {
+   "case": "cell deleted",
+   "rejected": true,
+   "tail": [
+    "26/34 checks passed"
+   ]
+  },
+  {
+   "case": "verdict flipped",
+   "rejected": true,
+   "tail": [
+    "32/34 checks passed"
+   ]
+  },
+  {
+   "case": "salt flipped",
+   "rejected": true,
+   "tail": [
+    "33/34 checks passed"
+   ]
+  },
+  {
+   "case": "jit key commitment flipped",
+   "rejected": true,
+   "tail": [
+    "32/34 checks passed"
+   ]
+  },
+  {
+   "case": "prereg edited",
+   "rejected": true,
+   "tail": [
+    "33/34 checks passed"
+   ]
+  },
+  {
+   "case": "headline edited",
+   "rejected": true,
+   "tail": [
+    "33/34 checks passed"
+   ]
+  },
+  {
+   "case": "chain link removed",
+   "rejected": true,
+   "tail": [
+    "33/34 checks passed"
+   ]
+  },
+  {
+   "case": "summary edited",
+   "rejected": true,
+   "tail": [
+    "33/34 checks passed"
+   ]
+  },
+  {
+   "case": "external review obtained",
+   "rejected": true,
+   "tail": [
+    "33/34 checks passed"
+   ]
+  },
+  {
+   "case": "status line removed",
+   "rejected": true,
+   "tail": [
+    "33/34 checks passed"
+   ]
+  },
+  {
+   "case": "file changed after signing",
+   "rejected": true,
+   "tail": [
+    "32/34 checks passed"
+   ]
+  },
+  {
+   "case": "nonce ledger row deleted",
+   "rejected": true,
+   "tail": [
+    "27/34 checks passed"
+   ]
+  },
+  {
+   "case": "nonce ledger missing",
+   "rejected": true,
+   "tail": [
+    "FileNotFoundError: [Errno 2] No such file or directory: '/tmp/e344p-tamper/E344P_JIT_NONCES.json'"
+   ]
+  }
+ ]
+}

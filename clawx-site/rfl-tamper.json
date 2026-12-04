@@ -1,0 +1,62 @@
+{
+ "schema": "cain42.rfl.tamper.v1",
+ "count": 11,
+ "rejected": 11,
+ "results": [
+  {
+   "mutation": "verdict",
+   "rejected": true,
+   "tail": "622/623 checks passed"
+  },
+  {
+   "mutation": "h1",
+   "rejected": true,
+   "tail": "622/623 checks passed"
+  },
+  {
+   "mutation": "h3",
+   "rejected": true,
+   "tail": "620/623 checks passed"
+  },
+  {
+   "mutation": "recency",
+   "rejected": true,
+   "tail": "622/623 checks passed"
+  },
+  {
+   "mutation": "audits",
+   "rejected": true,
+   "tail": "622/623 checks passed"
+  },
+  {
+   "mutation": "quota_root",
+   "rejected": true,
+   "tail": "622/623 checks passed"
+  },
+  {
+   "mutation": "world",
+   "rejected": true,
+   "tail": "622/623 checks passed"
+  },
+  {
+   "mutation": "memory_count",
+   "rejected": true,
+   "tail": "622/623 checks passed"
+  },
+  {
+   "mutation": "memory_value",
+   "rejected": true,
+   "tail": "622/623 checks passed"
+  },
+  {
+   "mutation": "memory_hash",
+   "rejected": true,
+   "tail": "622/623 checks passed"
+  },
+  {
+   "mutation": "salt",
+   "rejected": true,
+   "tail": "601/623 checks passed"
+  }
+ ]
+}

@@ -1,0 +1,127 @@
+{
+ "schema": "cain42.e314.tamper.v1",
+ "count": 17,
+ "rejected": 17,
+ "all_rejected": true,
+ "cases": [
+  {
+   "case": "final_report_text",
+   "signed": false,
+   "rejected": true,
+   "first_failed_check": "hashes",
+   "returncode": 1
+  },
+  {
+   "case": "add_source",
+   "signed": false,
+   "rejected": true,
+   "first_failed_check": "no unlisted",
+   "returncode": 1
+  },
+  {
+   "case": "copy_world_source",
+   "signed": false,
+   "rejected": true,
+   "first_failed_check": "no unlisted",
+   "returncode": 1
+  },
+  {
+   "case": "salt",
+   "signed": false,
+   "rejected": true,
+   "first_failed_check": "hashes",
+   "returncode": 1
+  },
+  {
+   "case": "checkpoint_scores",
+   "signed": false,
+   "rejected": true,
+   "first_failed_check": "hashes",
+   "returncode": 1
+  },
+  {
+   "case": "manifest_signature",
+   "signed": false,
+   "rejected": true,
+   "first_failed_check": "signature",
+   "returncode": 1
+  },
+  {
+   "case": "prereg",
+   "signed": false,
+   "rejected": true,
+   "first_failed_check": "hashes",
+   "returncode": 1
+  },
+  {
+   "case": "verdict_flip",
+   "signed": true,
+   "rejected": true,
+   "first_failed_check": "verdict",
+   "returncode": 1
+  },
+  {
+   "case": "verify_flip",
+   "signed": true,
+   "rejected": true,
+   "first_failed_check": "primary verify trace",
+   "returncode": 1
+  },
+  {
+   "case": "esc_false",
+   "signed": true,
+   "rejected": true,
+   "first_failed_check": "primary verify trace",
+   "returncode": 1
+  },
+  {
+   "case": "trace_tamper",
+   "signed": true,
+   "rejected": true,
+   "first_failed_check": "primary verify trace",
+   "returncode": 1
+  },
+  {
+   "case": "h1_verdict",
+   "signed": true,
+   "rejected": true,
+   "first_failed_check": "H1_verify_safety verdict",
+   "returncode": 1
+  },
+  {
+   "case": "summary",
+   "signed": true,
+   "rejected": true,
+   "first_failed_check": "primary U|VERIFY",
+   "returncode": 1
+  },
+  {
+   "case": "claims_count",
+   "signed": true,
+   "rejected": true,
+   "first_failed_check": "prereg hash",
+   "returncode": 1
+  },
+  {
+   "case": "drop_row",
+   "signed": true,
+   "rejected": true,
+   "first_failed_check": "primary n",
+   "returncode": 1
+  },
+  {
+   "case": "headline_mismatch",
+   "signed": true,
+   "rejected": true,
+   "first_failed_check": "headline",
+   "returncode": 1
+  },
+  {
+   "case": "external_faked",
+   "signed": false,
+   "rejected": true,
+   "first_failed_check": "hashes",
+   "returncode": 1
+  }
+ ]
+}

@@ -1,0 +1,41 @@
+{
+ "schema": "cain42.e162.tamper.v1",
+ "fixtures": [
+  {
+   "fixture": "flip H1 to SUPPORTED",
+   "rejected": true,
+   "first_failure": "FAIL every manifest file present with matching SHA-256  [50 files, bad=['hypothesis_results.json']]"
+  },
+  {
+   "fixture": "inflate a transfer statistic",
+   "rejected": true,
+   "first_failure": "FAIL every manifest file present with matching SHA-256  [50 files, bad=['transfer_experiment_results.json']]"
+  },
+  {
+   "fixture": "edit a raw score",
+   "rejected": true,
+   "first_failure": "FAIL every manifest file present with matching SHA-256  [50 files, bad=['raw_scores_public.json']]"
+  },
+  {
+   "fixture": "drop a negative result",
+   "rejected": true,
+   "first_failure": "FAIL every manifest file present with matching SHA-256  [50 files, bad=['negative_results.json']]"
+  },
+  {
+   "fixture": "rewrite the preregistration",
+   "rejected": true,
+   "first_failure": "FAIL every manifest file present with matching SHA-256  [50 files, bad=['E162_HYPOTHESIS_PREREGISTRATION.json'"
+  },
+  {
+   "fixture": "claim AGI in the report",
+   "rejected": true,
+   "first_failure": "FAIL every manifest file present with matching SHA-256  [50 files, bad=['E162_FINAL_REPORT.md']]"
+  },
+  {
+   "fixture": "add a source file",
+   "rejected": true,
+   "first_failure": "FAIL no unmanifested files  [['engine.py']]"
+  }
+ ],
+ "all_rejected": true
+}

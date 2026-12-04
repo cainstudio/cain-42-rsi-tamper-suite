@@ -1,0 +1,17 @@
+{
+ "verdict": {
+  "rejected": true
+ },
+ "H2_flip": {
+  "rejected": true
+ },
+ "depth3": {
+  "rejected": true
+ },
+ "library": {
+  "rejected": true
+ },
+ "negctrl": {
+  "rejected": true
+ }
+}

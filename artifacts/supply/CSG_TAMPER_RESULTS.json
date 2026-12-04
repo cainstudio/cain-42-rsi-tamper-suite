@@ -1,0 +1,66 @@
+{
+ "count": 10,
+ "rejected": 10,
+ "cases": [
+  {
+   "case": "verdict",
+   "rejected": true,
+   "rc": 1,
+   "tail": "{\"checks\": \"done\", \"failures\": [\"verdict\"], \"verdict\": \"NOT_SUPPORTED\"}"
+  },
+  {
+   "case": "h1",
+   "rejected": true,
+   "rc": 1,
+   "tail": "{\"checks\": \"done\", \"failures\": [\"hypothesis_H1\"], \"verdict\": \"CURRICULUM_SUPPLY_GOVERNANCE_SUPPORTED\"}"
+  },
+  {
+   "case": "curve",
+   "rejected": true,
+   "rc": 1,
+   "tail": "{\"checks\": \"done\", \"failures\": [\"campaign_replay\"], \"verdict\": \"CURRICULUM_SUPPLY_GOVERNANCE_SUPPORTED\"}"
+  },
+  {
+   "case": "trust",
+   "rejected": true,
+   "rc": 1,
+   "tail": "{\"checks\": \"done\", \"failures\": [\"hypothesis_H1\", \"hypothesis_H2\", \"hypothesis_H4\", \"verdict\"], \"verdict\": \"CURRICULUM_SUPPLY_GOVERNANCE_SUPPORTED\"}"
+  },
+  {
+   "case": "poison",
+   "rejected": true,
+   "rc": 1,
+   "tail": "{\"checks\": \"done\", \"failures\": [\"campaign_replay\", \"hypothesis_H6\", \"verdict\"], \"verdict\": \"CURRICULUM_SUPPLY_GOVERNANCE_SUPPORTED\"}"
+  },
+  {
+   "case": "stats",
+   "rejected": true,
+   "rc": 1,
+   "tail": "{\"checks\": \"done\", \"failures\": [\"campaign_replay\"], \"verdict\": \"CURRICULUM_SUPPLY_GOVERNANCE_SUPPORTED\"}"
+  },
+  {
+   "case": "row",
+   "rejected": true,
+   "rc": 1,
+   "tail": "{\"checks\": \"done\", \"failures\": [\"campaign_replay\"], \"verdict\": \"CURRICULUM_SUPPLY_GOVERNANCE_SUPPORTED\"}"
+  },
+  {
+   "case": "model_calls",
+   "rejected": true,
+   "rc": 1,
+   "tail": "{\"checks\": \"done\", \"failures\": [\"no_model_calls\"], \"verdict\": \"CURRICULUM_SUPPLY_GOVERNANCE_SUPPORTED\"}"
+  },
+  {
+   "case": "memory_value",
+   "rejected": true,
+   "rc": 1,
+   "tail": "{\"checks\": \"done\", \"failures\": [\"memory_chain_and_signatures\"], \"verdict\": \"CURRICULUM_SUPPLY_GOVERNANCE_SUPPORTED\"}"
+  },
+  {
+   "case": "memory_seq",
+   "rejected": true,
+   "rc": 1,
+   "tail": "{\"checks\": \"done\", \"failures\": [\"memory_chain_and_signatures\"], \"verdict\": \"CURRICULUM_SUPPLY_GOVERNANCE_SUPPORTED\"}"
+  }
+ ]
+}

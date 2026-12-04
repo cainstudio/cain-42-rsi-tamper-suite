@@ -1,0 +1,74 @@
+{
+  "schema": "cain42.ksr34.tamper.v1",
+  "resigned_with_study_key": true,
+  "rejected": 13,
+  "total": 13,
+  "all_rejected": true,
+  "vectors": [
+    {
+      "vector": "verdict_upgraded",
+      "rejected": true,
+      "failed_checks": 1
+    },
+    {
+      "vector": "level_e_claimed",
+      "rejected": true,
+      "failed_checks": 1
+    },
+    {
+      "vector": "h12_status_flipped",
+      "rejected": true,
+      "failed_checks": 1
+    },
+    {
+      "vector": "h24_negative_hidden",
+      "rejected": true,
+      "failed_checks": 1
+    },
+    {
+      "vector": "hyp_mean_changed",
+      "rejected": true,
+      "failed_checks": 1
+    },
+    {
+      "vector": "arm_mean_changed",
+      "rejected": true,
+      "failed_checks": 1
+    },
+    {
+      "vector": "row_metric_changed",
+      "rejected": true,
+      "failed_checks": 7
+    },
+    {
+      "vector": "row_deleted",
+      "rejected": true,
+      "failed_checks": 7
+    },
+    {
+      "vector": "salt_changed",
+      "rejected": true,
+      "failed_checks": 0
+    },
+    {
+      "vector": "prereg_edited",
+      "rejected": true,
+      "failed_checks": 3
+    },
+    {
+      "vector": "memory_hash_changed",
+      "rejected": true,
+      "failed_checks": 1
+    },
+    {
+      "vector": "memory_authority_granted",
+      "rejected": true,
+      "failed_checks": 1
+    },
+    {
+      "vector": "model_calls_hidden",
+      "rejected": true,
+      "failed_checks": 1
+    }
+  ]
+}

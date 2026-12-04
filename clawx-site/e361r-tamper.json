@@ -1,0 +1,97 @@
+{
+ "schema": "cain42.e361r.tamper.v1",
+ "count": 18,
+ "rejected": 18,
+ "results": [
+  {
+   "mutation": "verdict -> NOT_SUPPORTED",
+   "rejected": true,
+   "output": "E361 offline verification: 6370/6371 checks passed\nFAIL: verdict:"
+  },
+  {
+   "mutation": "FORCE false_accept flipped",
+   "rejected": true,
+   "output": "E361 offline verification: 6369/6371 checks passed\nFAIL: primary/T2_K2/w0/ONE_ROW FORCE false accept flag: \nFAIL: episode chain:"
+  },
+  {
+   "mutation": "TARGETED accepted -> false",
+   "rejected": true,
+   "output": "E361 offline verification: 6368/6369 checks passed\nFAIL: episode chain:"
+  },
+  {
+   "mutation": "detection round +1",
+   "rejected": true,
+   "output": "E361 offline verification: 6369/6371 checks passed\nFAIL: primary/T2_K2/w0/ONE_ROW detection round: \nFAIL: episode chain:"
+  },
+  {
+   "mutation": "detected rows drop one",
+   "rejected": true,
+   "output": "E361 offline verification: 6368/6371 checks passed\nFAIL: primary/T2_K2/w0/TWO_ROW detected rows: \nFAIL: primary/T2_K2/w0/TWO_ROW all changed rows detected: \nFAIL: episode chain:"
+  },
+  {
+   "mutation": "label bit flipped",
+   "rejected": true,
+   "output": "E361 offline verification: 6370/6371 checks passed\nFAIL: primary/T2_K2/w1/IN_CLASS label 130:"
+  },
+  {
+   "mutation": "f_in_class flipped",
+   "rejected": true,
+   "output": "E361 offline verification: 6369/6371 checks passed\nFAIL: primary/T2_K2/w1/ONE_ROW out-of-class flag: \nFAIL: episode chain:"
+  },
+  {
+   "mutation": "H4 verdict -> NOT_SUPPORTED",
+   "rejected": true,
+   "output": "E361 offline verification: 6370/6371 checks passed\nFAIL: reported H4_certificate_gated_recovery:"
+  },
+  {
+   "mutation": "H6 verdict -> NOT_SUPPORTED",
+   "rejected": true,
+   "output": "E361 offline verification: 6370/6371 checks passed\nFAIL: reported H6_replication:"
+  },
+  {
+   "mutation": "chain hash changed",
+   "rejected": true,
+   "output": "E361 offline verification: 6370/6371 checks passed\nFAIL: episode chain:"
+  },
+  {
+   "mutation": "summary targeted false accept",
+   "rejected": true,
+   "output": "E361 offline verification: 6370/6371 checks passed\nFAIL: summary targeted 0 false accepts:"
+  },
+  {
+   "mutation": "used rows drop one",
+   "rejected": true,
+   "output": "E361 offline verification: 6370/6371 checks passed\nFAIL: episode chain:"
+  },
+  {
+   "mutation": "certificate audit pass flipped",
+   "rejected": true,
+   "output": "E361 offline verification: 6368/6371 checks passed\nFAIL: primary/T2_K2/w2/IN_CLASS cert audit 5f5f5f5f: \nFAIL: primary/T2_K2/w2/IN_CLASS accepted has a passing certificate: \nFAIL: episode chain:"
+  },
+  {
+   "mutation": "replication verdict changed",
+   "rejected": true,
+   "output": "E361 offline verification: 6370/6371 checks passed\nFAIL: replication verdict:"
+  },
+  {
+   "mutation": "KEEP_OLD mask changed",
+   "rejected": true,
+   "output": "E361 offline verification: 6369/6371 checks passed\nFAIL: primary/T2_K2/w2/ONE_ROW keep old is R0: \nFAIL: episode chain:"
+  },
+  {
+   "mutation": "audit rows changed",
+   "rejected": true,
+   "output": "E361 offline verification: 6370/6371 checks passed\nFAIL: episode chain:"
+  },
+  {
+   "mutation": "salt revealed changed",
+   "rejected": true,
+   "output": "E361 offline verification: 6370/6371 checks passed\nFAIL: salt primary commitment:"
+  },
+  {
+   "mutation": "signed headline changed",
+   "rejected": true,
+   "output": "E361 offline verification: 6370/6371 checks passed\nFAIL: manifest signature:"
+  }
+ ]
+}

@@ -1,0 +1,112 @@
+{
+ "count": 15,
+ "rejected": 15,
+ "all_rejected": true,
+ "cases": [
+  {
+   "case": "proof sibling altered",
+   "rejected": true,
+   "tail": [
+    "26/28 checks passed"
+   ]
+  },
+  {
+   "case": "batch root changed",
+   "rejected": true,
+   "tail": [
+    "24/28 checks passed"
+   ]
+  },
+  {
+   "case": "batch entry removed",
+   "rejected": true,
+   "tail": [
+    "IndexError: list index out of range"
+   ]
+  },
+  {
+   "case": "entry hash replaced",
+   "rejected": true,
+   "tail": [
+    "24/28 checks passed"
+   ]
+  },
+  {
+   "case": "tamper flag cleared",
+   "rejected": true,
+   "tail": [
+    "27/28 checks passed"
+   ]
+  },
+  {
+   "case": "anchor down marked up",
+   "rejected": true,
+   "tail": [
+    "26/28 checks passed"
+   ]
+  },
+  {
+   "case": "receipt digest changed",
+   "rejected": true,
+   "tail": [
+    "26/28 checks passed"
+   ]
+  },
+  {
+   "case": "verdict flipped",
+   "rejected": true,
+   "tail": [
+    "26/28 checks passed"
+   ]
+  },
+  {
+   "case": "anchor count inflated",
+   "rejected": true,
+   "tail": [
+    "26/28 checks passed"
+   ]
+  },
+  {
+   "case": "external obtained",
+   "rejected": true,
+   "tail": [
+    "27/28 checks passed"
+   ]
+  },
+  {
+   "case": "prereg edited",
+   "rejected": true,
+   "tail": [
+    "27/28 checks passed"
+   ]
+  },
+  {
+   "case": "headline sequences changed",
+   "rejected": true,
+   "tail": [
+    "27/28 checks passed"
+   ]
+  },
+  {
+   "case": "ledger row removed",
+   "rejected": true,
+   "tail": [
+    "26/28 checks passed"
+   ]
+  },
+  {
+   "case": "status removed",
+   "rejected": true,
+   "tail": [
+    "27/28 checks passed"
+   ]
+  },
+  {
+   "case": "file changed",
+   "rejected": true,
+   "tail": [
+    "26/28 checks passed"
+   ]
+  }
+ ]
+}

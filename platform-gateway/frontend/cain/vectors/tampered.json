@@ -1,0 +1,43 @@
+{
+  "name": "CAIN Tampered Evidence Test Vector",
+  "description": "Evidence that has been modified after recording - must FAIL verification",
+  "vector_id": "tampered-evidence-v1",
+  "protocol_version": "1.0",
+  "created": "2026-09-01T00:00:00Z",
+  
+  "original_evidence": {
+    "evidence_id": "ev-tampered-001",
+    "decision": "ALLOW",
+    "enforcement": "PERMIT",
+    "evidence_hash": "abc123def456"
+  },
+  
+  "tampered_evidence": {
+    "protocol_version": "1.0",
+    "evidence_id": "ev-tampered-001",
+    "decision_id": "dec-tampered-001",
+    "request_id": "req-tampered-001",
+    "timestamp": "2026-09-01T12:00:00.000Z",
+    "recorded_at": "2026-09-01T12:00:00.050Z",
+    "decision": "DENY",
+    "enforcement": "BLOCK",
+    "execution": "NOT_EXECUTED",
+    "_modified": true,
+    "_original_decision": "ALLOW",
+    "_modification_note": "Evidence was altered after recording - decision changed from ALLOW to DENY"
+  },
+  
+  "expected_verification": {
+    "result": "INVALID",
+    "reason": "Evidence hash mismatch - content does not match recorded hash"
+  },
+  
+  "verification_steps": [
+    "1. Retrieve original evidence hash",
+    "2. Compute hash of tampered content",
+    "3. Compare hashes - they will not match",
+    "4. Return INVALID"
+  ],
+  
+  "critical": "Tampered evidence must ALWAYS fail verification"
+}

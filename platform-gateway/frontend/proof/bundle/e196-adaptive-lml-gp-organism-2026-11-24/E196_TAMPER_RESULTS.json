@@ -1,0 +1,53 @@
+{
+ "schema": "cain42.e196.tamper_results.v1",
+ "generated_at": "2026-11-24T18:00:42Z",
+ "untampered_passes": true,
+ "untampered_output": "E196 OFFLINE VERIFIER: 25/25 checks PASS",
+ "count": 6,
+ "resigned_semantic_fixtures": 2,
+ "all_rejected": true,
+ "fixtures": [
+  {
+   "fixture": "1_inflated_e195_diff",
+   "resigned": false,
+   "rejected": true,
+   "exit_code": 1,
+   "output": "E196 OFFLINE VERIFIER: 22/25 checks FAIL ['manifest_file_hashes', 'merkle_root_match', 'main_H3_G4_vs_E195_G4_recompute']"
+  },
+  {
+   "fixture": "2_forged_agi_status_resigned",
+   "resigned": true,
+   "rejected": true,
+   "exit_code": 1,
+   "output": "E196 OFFLINE VERIFIER: 24/25 checks FAIL ['honest_status_and_entity']"
+  },
+  {
+   "fixture": "3_deleted_negative_results",
+   "resigned": false,
+   "rejected": true,
+   "exit_code": 1,
+   "output": "E196 OFFLINE VERIFIER: FAIL missing=['E196_NEGATIVE_RESULTS.md']"
+  },
+  {
+   "fixture": "4_forged_ed25519_signature",
+   "resigned": false,
+   "rejected": true,
+   "exit_code": 1,
+   "output": "E196 OFFLINE VERIFIER: 24/25 checks FAIL ['ed25519_signature']"
+  },
+  {
+   "fixture": "5_leaked_python_source",
+   "resigned": false,
+   "rejected": true,
+   "exit_code": 1,
+   "output": "E196 OFFLINE VERIFIER: 24/25 checks FAIL ['zero_source_or_key_leaks']"
+  },
+  {
+   "fixture": "6_resigned_semantic_curve_inflation",
+   "resigned": true,
+   "rejected": true,
+   "exit_code": 1,
+   "output": "E196 OFFLINE VERIFIER: 24/25 checks FAIL ['rep_curve_recompute']"
+  }
+ ]
+}

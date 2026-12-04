@@ -1,0 +1,46 @@
+{
+  "recorded_status": "VALID",
+  "replay_digest": "dbfe03dcfab5789072ad9864f26654973fde8a83112a5904c0977b645ab297d7",
+  "schema": "cain.govverify.replay.v1",
+  "status": "REPLAY_MISMATCH",
+  "verification": {
+    "checks": {
+      "authorization": {
+        "authz_id": "authz-1",
+        "reason": "AUTHORIZATION_VALID",
+        "status": "VALID"
+      },
+      "certificate": {
+        "certificate_id": "cert-1",
+        "reason": "CERTIFICATE_VALID",
+        "status": "VALID"
+      },
+      "claim": {
+        "claim_id": "6d1a478f8bbd76601d45987ebf6bd3e1",
+        "reason": "CLAIM_VALID",
+        "status": "VALID"
+      },
+      "evidence": {
+        "index": 0,
+        "reason": "BAD_EVIDENCE_SIGNATURE",
+        "status": "INVALID"
+      },
+      "execution": {
+        "reason": "EXECUTION_VALID",
+        "receipt_id": "rcpt-1",
+        "status": "VALID"
+      },
+      "proof": {
+        "proof_id": "proof-1",
+        "reason": "PROOF_VALID",
+        "status": "VALID"
+      }
+    },
+    "now_ms": 1000000,
+    "reasons": [
+      "BAD_EVIDENCE_SIGNATURE"
+    ],
+    "status": "INVALID",
+    "verifier": "e22-cain-verifier/1.0.0"
+  }
+}

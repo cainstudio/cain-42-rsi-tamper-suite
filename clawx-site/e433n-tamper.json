@@ -1,0 +1,54 @@
+{
+ "schema": "cain42.e433n.tamper.v1",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "post_seal": true,
+ "count": 10,
+ "rejected": 10,
+ "clean_copy_passes": true,
+ "cases": [
+  {
+   "mutation": "NONE (clean copy)",
+   "rejected": false
+  },
+  {
+   "mutation": "verdict",
+   "rejected": true
+  },
+  {
+   "mutation": "raw row",
+   "rejected": true
+  },
+  {
+   "mutation": "frontier cell",
+   "rejected": true
+  },
+  {
+   "mutation": "cell rate",
+   "rejected": true
+  },
+  {
+   "mutation": "cell work",
+   "rejected": true
+  },
+  {
+   "mutation": "H4 verdict",
+   "rejected": true
+  },
+  {
+   "mutation": "manifest hash",
+   "rejected": true
+  },
+  {
+   "mutation": "merkle",
+   "rejected": true
+  },
+  {
+   "mutation": "deviations dropped",
+   "rejected": true
+  },
+  {
+   "mutation": "missing file",
+   "rejected": true
+  }
+ ]
+}

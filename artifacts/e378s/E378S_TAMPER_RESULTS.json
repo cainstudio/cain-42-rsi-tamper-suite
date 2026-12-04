@@ -1,0 +1,39 @@
+{
+ "schema": "cain42.e378s.tamper.v1",
+ "count": 8,
+ "rejected": 8,
+ "results": [
+  {
+   "mutation": "verdict",
+   "rejected": true
+  },
+  {
+   "mutation": "H3",
+   "rejected": true
+  },
+  {
+   "mutation": "dual exact",
+   "rejected": true
+  },
+  {
+   "mutation": "escalate false",
+   "rejected": true
+  },
+  {
+   "mutation": "chain",
+   "rejected": true
+  },
+  {
+   "mutation": "replication",
+   "rejected": true
+  },
+  {
+   "mutation": "salt",
+   "rejected": true
+  },
+  {
+   "mutation": "signed headline",
+   "rejected": true
+  }
+ ]
+}

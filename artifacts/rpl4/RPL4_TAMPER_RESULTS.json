@@ -1,0 +1,22 @@
+{
+ "schema": "cain42.rpl4.tamper.v1",
+ "count": 3,
+ "rejected": 3,
+ "cases": [
+  {
+   "case": "verdict",
+   "rejected": true,
+   "last": "FAILED: ['file hashes', 'merkle', 'verdict']"
+  },
+  {
+   "case": "case",
+   "rejected": true,
+   "last": "FAILED: ['file hashes', 'merkle', 'E437-R pass']"
+  },
+  {
+   "case": "manifest",
+   "rejected": true,
+   "last": "FAILED: ['signature']"
+  }
+ ]
+}

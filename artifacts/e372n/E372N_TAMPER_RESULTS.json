@@ -1,0 +1,59 @@
+{
+ "schema": "cain42.e372n.tamper.v1",
+ "count": 13,
+ "rejected": 13,
+ "results": [
+  {
+   "mutation": "verdict",
+   "rejected": true
+  },
+  {
+   "mutation": "tol",
+   "rejected": true
+  },
+  {
+   "mutation": "single noise",
+   "rejected": true
+  },
+  {
+   "mutation": "R3 final",
+   "rejected": true
+  },
+  {
+   "mutation": "SEL cost",
+   "rejected": true
+  },
+  {
+   "mutation": "H2",
+   "rejected": true
+  },
+  {
+   "mutation": "H6",
+   "rejected": true
+  },
+  {
+   "mutation": "chain",
+   "rejected": true
+  },
+  {
+   "mutation": "summary tol",
+   "rejected": true
+  },
+  {
+   "mutation": "E change",
+   "rejected": true
+  },
+  {
+   "mutation": "replication",
+   "rejected": true
+  },
+  {
+   "mutation": "salt",
+   "rejected": true
+  },
+  {
+   "mutation": "signed headline",
+   "rejected": true
+  }
+ ]
+}

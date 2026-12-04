@@ -1,0 +1,30 @@
+import json,shutil,subprocess,sys,tempfile,hashlib
+from pathlib import Path
+ROOT=Path(__file__).resolve().parents[2]; A=ROOT/"artifacts/e398q"; B=A/"bundle"; VER="verify_e398q_offline.py"
+def sha(b): return hashlib.sha256(b).hexdigest()
+def canon(o): return json.dumps(o,sort_keys=True,separators=(",",":"),ensure_ascii=False).encode()
+def resign(d):
+    from cryptography.hazmat.primitives import serialization
+    k=serialization.load_pem_private_key((Path("/root/.cain-e398q")/"e398q_signing_key.pem").read_bytes(),password=None)
+    m=json.loads((d/"E398Q_MANIFEST.json").read_text()); m.pop("signature",None)
+    files=sorted(x for x in d.rglob("*") if x.is_file() and x.name not in {"E398Q_MANIFEST.json","E398Q_SIGNED_BODY.json","E398Q_VERIFICATION_RESULTS.json","E398Q_TAMPER_RESULTS.json","MANIFEST.json","MERKLE_ROOT.txt","PUBLICATION.json","E398Q_OMEGA_SEAL.json"} and "__pycache__" not in x.parts)
+    m["files"]={str(x.relative_to(d)):sha(x.read_bytes()) for x in files}
+    leaves=sorted(sha(x.read_bytes()) for x in files)
+    while len(leaves)>1:
+        if len(leaves)%2: leaves.append(leaves[-1])
+        leaves=[sha((leaves[i]+leaves[i+1]).encode()) for i in range(0,len(leaves),2)]
+    m["merkle_root"]=leaves[0]; (d/"MERKLE_ROOT.txt").write_text(m["merkle_root"]+"\n"); m["signature"]=k.sign(canon(m)).hex(); (d/"E398Q_MANIFEST.json").write_text(json.dumps(m,indent=1))
+def run(d): return subprocess.run([sys.executable,"-I",str(d/VER),str(d)],capture_output=True,text=True)
+muts=[("verdict",lambda r:r.__setitem__("verdict","NOT_SUPPORTED")),
+("stale",lambda r:r.__setitem__("stale_key_surfaces",["clawx-site/index.html"])),
+("changed",lambda r:r.__setitem__("files_changed",17)),
+("evidence",lambda r:r.__setitem__("evidence_paths_untouched",False)),
+("missing",lambda r:r.__setitem__("key_surfaces_missing",["clawx-site/labs.html"])),
+("chain",lambda r:r["chain"][0].__setitem__("hash","0"*64))]
+out=[]
+for name,fn in muts:
+    with tempfile.TemporaryDirectory() as td:
+        d=Path(td)/"b"; shutil.copytree(B,d); rep=json.loads((d/"E398Q_RUN_REPORT.json").read_text()); fn(rep); (d/"E398Q_RUN_REPORT.json").write_text(json.dumps(rep,indent=1)); resign(d); rr=run(d); out.append({"mutation":name,"rejected":rr.returncode!=0})
+with tempfile.TemporaryDirectory() as td:
+    d=Path(td)/"b"; shutil.copytree(B,d); m=json.loads((d/"E398Q_MANIFEST.json").read_text()); m["headline"]["verdict"]="X"; (d/"E398Q_MANIFEST.json").write_text(json.dumps(m,indent=1)); rr=run(d); out.append({"mutation":"signed headline","rejected":rr.returncode!=0})
+res={"schema":"cain42.e398q.tamper.v1","count":len(out),"rejected":sum(x["rejected"] for x in out),"results":out}; (A/"E398Q_TAMPER_RESULTS.json").write_text(json.dumps(res,indent=1)); print(json.dumps({"rejected":res["rejected"],"count":res["count"],"accepted":[x["mutation"] for x in out if not x["rejected"]]},indent=1)); sys.exit(0 if res["rejected"]==res["count"] else 1)

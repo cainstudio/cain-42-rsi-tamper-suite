@@ -1,0 +1,106 @@
+{
+ "schema": "cain42.e323.tamper.v1",
+ "count": 14,
+ "rejected": 14,
+ "all_rejected": true,
+ "cases": [
+  {
+   "case": "final_report_text",
+   "signed": false,
+   "rejected": true,
+   "first_failed_check": "hashes",
+   "returncode": 1
+  },
+  {
+   "case": "add_source",
+   "signed": false,
+   "rejected": true,
+   "first_failed_check": "no unlisted",
+   "returncode": 1
+  },
+  {
+   "case": "manifest_signature",
+   "signed": false,
+   "rejected": true,
+   "first_failed_check": "signature",
+   "returncode": 1
+  },
+  {
+   "case": "prereg",
+   "signed": false,
+   "rejected": true,
+   "first_failed_check": "hashes",
+   "returncode": 1
+  },
+  {
+   "case": "drop_page",
+   "signed": true,
+   "rejected": true,
+   "first_failed_check": "H1 recompute",
+   "returncode": 1
+  },
+  {
+   "case": "bad_seal",
+   "signed": true,
+   "rejected": true,
+   "first_failed_check": "H2 recompute",
+   "returncode": 1
+  },
+  {
+   "case": "swap_order",
+   "signed": true,
+   "rejected": true,
+   "first_failed_check": "H3 recompute",
+   "returncode": 1
+  },
+  {
+   "case": "meta_index",
+   "signed": true,
+   "rejected": true,
+   "first_failed_check": "H4 recompute",
+   "returncode": 1
+  },
+  {
+   "case": "inj_false",
+   "signed": true,
+   "rejected": true,
+   "first_failed_check": "H7 recompute",
+   "returncode": 1
+  },
+  {
+   "case": "counts",
+   "signed": true,
+   "rejected": true,
+   "first_failed_check": "counts",
+   "returncode": 1
+  },
+  {
+   "case": "drop_row",
+   "signed": true,
+   "rejected": true,
+   "first_failed_check": "claim set",
+   "returncode": 1
+  },
+  {
+   "case": "verdict_flip",
+   "signed": true,
+   "rejected": true,
+   "first_failed_check": "verdict",
+   "returncode": 1
+  },
+  {
+   "case": "headline",
+   "signed": true,
+   "rejected": true,
+   "first_failed_check": "headline",
+   "returncode": 1
+  },
+  {
+   "case": "external_faked",
+   "signed": false,
+   "rejected": true,
+   "first_failed_check": "hashes",
+   "returncode": 1
+  }
+ ]
+}

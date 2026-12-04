@@ -1,0 +1,41 @@
+{
+ "cases": [
+  {
+   "case": "verdict",
+   "rejected": true,
+   "exit": 1
+  },
+  {
+   "case": "hypothesis",
+   "rejected": true,
+   "exit": 1
+  },
+  {
+   "case": "cell",
+   "rejected": true,
+   "exit": 1
+  },
+  {
+   "case": "row",
+   "rejected": true,
+   "exit": 1
+  },
+  {
+   "case": "salt",
+   "rejected": true,
+   "exit": 1
+  },
+  {
+   "case": "skip",
+   "rejected": true,
+   "exit": 1
+  },
+  {
+   "case": "drop",
+   "rejected": true,
+   "exit": 1
+  }
+ ],
+ "rejected": 7,
+ "total": 7
+}

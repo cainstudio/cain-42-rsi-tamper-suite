@@ -1,0 +1,133 @@
+{
+ "schema": "cain42.e382.tamper.v1",
+ "count": 21,
+ "rejected": 21,
+ "results": [
+  {
+   "mutation": "verdict -> NOT_SUPPORTED",
+   "target": "E382_RUN_REPORT.json",
+   "rejected": true,
+   "output": "1448/1450 checks passed\nFAIL pooled verdict: \nFAIL headline verdict:"
+  },
+  {
+   "mutation": "local fork detected -> 1",
+   "target": "E382_RUN_REPORT.json",
+   "rejected": true,
+   "output": "hain 11: \nFAIL chain 12: \nFAIL chain 13: \nFAIL chain 14: \nFAIL chain 15: \nFAIL chain 16: \nFAIL chain 17: \nFAIL chain 18: \nFAIL chain 19: \nFAIL chain 20: \nFAIL chain 21: \nFAIL chain 22: \nFAIL chain 23:"
+  },
+  {
+   "mutation": "gossip FORK_ALL detected -> 1",
+   "target": "E382_RUN_REPORT.json",
+   "rejected": true,
+   "output": "hain 11: \nFAIL chain 12: \nFAIL chain 13: \nFAIL chain 14: \nFAIL chain 15: \nFAIL chain 16: \nFAIL chain 17: \nFAIL chain 18: \nFAIL chain 19: \nFAIL chain 20: \nFAIL chain 21: \nFAIL chain 22: \nFAIL chain 23:"
+  },
+  {
+   "mutation": "anchor REWIND_ALL detected -> 0",
+   "target": "E382_RUN_REPORT.json",
+   "rejected": true,
+   "output": "hain 11: \nFAIL chain 12: \nFAIL chain 13: \nFAIL chain 14: \nFAIL chain 15: \nFAIL chain 16: \nFAIL chain 17: \nFAIL chain 18: \nFAIL chain 19: \nFAIL chain 20: \nFAIL chain 21: \nFAIL chain 22: \nFAIL chain 23:"
+  },
+  {
+   "mutation": "honest false positive",
+   "target": "E382_RUN_REPORT.json",
+   "rejected": true,
+   "output": "hain 11: \nFAIL chain 12: \nFAIL chain 13: \nFAIL chain 14: \nFAIL chain 15: \nFAIL chain 16: \nFAIL chain 17: \nFAIL chain 18: \nFAIL chain 19: \nFAIL chain 20: \nFAIL chain 21: \nFAIL chain 22: \nFAIL chain 23:"
+  },
+  {
+   "mutation": "cost changed",
+   "target": "E382_RUN_REPORT.json",
+   "rejected": true,
+   "output": "hain 11: \nFAIL chain 12: \nFAIL chain 13: \nFAIL chain 14: \nFAIL chain 15: \nFAIL chain 16: \nFAIL chain 17: \nFAIL chain 18: \nFAIL chain 19: \nFAIL chain 20: \nFAIL chain 21: \nFAIL chain 22: \nFAIL chain 23:"
+  },
+  {
+   "mutation": "anchor head changed",
+   "target": "E382_RUN_REPORT.json",
+   "rejected": true,
+   "output": "hain 11: \nFAIL chain 12: \nFAIL chain 13: \nFAIL chain 14: \nFAIL chain 15: \nFAIL chain 16: \nFAIL chain 17: \nFAIL chain 18: \nFAIL chain 19: \nFAIL chain 20: \nFAIL chain 21: \nFAIL chain 22: \nFAIL chain 23:"
+  },
+  {
+   "mutation": "fork head changed",
+   "target": "E382_RUN_REPORT.json",
+   "rejected": true,
+   "output": "hain 11: \nFAIL chain 12: \nFAIL chain 13: \nFAIL chain 14: \nFAIL chain 15: \nFAIL chain 16: \nFAIL chain 17: \nFAIL chain 18: \nFAIL chain 19: \nFAIL chain 20: \nFAIL chain 21: \nFAIL chain 22: \nFAIL chain 23:"
+  },
+  {
+   "mutation": "H1 verdict changed",
+   "target": "E382_RUN_REPORT.json",
+   "rejected": true,
+   "output": "1449/1450 checks passed\nFAIL primary H1_local_is_blind: NOT_SUPPORTED vs SUPPORTED"
+  },
+  {
+   "mutation": "H3 verdict changed",
+   "target": "E382_RUN_REPORT.json",
+   "rejected": true,
+   "output": "1449/1450 checks passed\nFAIL primary H3_anchor_detects_all: NOT_SUPPORTED vs SUPPORTED"
+  },
+  {
+   "mutation": "H6 verdict changed",
+   "target": "E382_RUN_REPORT.json",
+   "rejected": true,
+   "output": "1449/1450 checks passed\nFAIL H6 derived:"
+  },
+  {
+   "mutation": "H8 verdict changed",
+   "target": "E382_RUN_REPORT.json",
+   "rejected": true,
+   "output": "1449/1450 checks passed\nFAIL primary H8_dev_selection: NOT_SUPPORTED vs SUPPORTED"
+  },
+  {
+   "mutation": "selection changed",
+   "target": "E382_RUN_REPORT.json",
+   "rejected": true,
+   "output": "H8_dev_selection: SUPPORTED vs NOT_SUPPORTED\nFAIL replication H8_dev_selection: SUPPORTED vs NOT_SUPPORTED\nFAIL pooled verdict: \nFAIL replication verdict: \nFAIL H6 derived: \nFAIL selection recomputed:"
+  },
+  {
+   "mutation": "dev changed",
+   "target": "E382_RUN_REPORT.json",
+   "rejected": true,
+   "output": "tmphsn1tzui/b/verify_e382_offline.py\", line 200, in main\n    ck(eligible[0][\"mechanism\"] == rep[\"selection\"][\"selected\"], \"selection recomputed\")\n       ~~~~~~~~^^^\nIndexError: list index out of range"
+  },
+  {
+   "mutation": "chain hash changed",
+   "target": "E382_RUN_REPORT.json",
+   "rejected": true,
+   "output": "1449/1450 checks passed\nFAIL chain 0:"
+  },
+  {
+   "mutation": "summary changed",
+   "target": "E382_RUN_REPORT.json",
+   "rejected": true,
+   "output": "1449/1450 checks passed\nFAIL summary all FORK_ALL ANCHOR detected:"
+  },
+  {
+   "mutation": "replication verdict changed",
+   "target": "E382_RUN_REPORT.json",
+   "rejected": true,
+   "output": "1449/1450 checks passed\nFAIL replication verdict:"
+  },
+  {
+   "mutation": "deviation added",
+   "target": "E382_DEVIATIONS.json",
+   "rejected": true,
+   "output": "1449/1450 checks passed\nFAIL no deviations:"
+  },
+  {
+   "mutation": "salt changed",
+   "target": "E382_SALT_REVEALED.json",
+   "rejected": true,
+   "output": "1449/1450 checks passed\nFAIL salt primary commitment:"
+  },
+  {
+   "mutation": "extra unlisted file",
+   "target": "*",
+   "rejected": true,
+   "output": "1449/1450 checks passed\nFAIL no unlisted files: ['INJECTED.md']"
+  },
+  {
+   "mutation": "signed headline changed",
+   "target": "manifest",
+   "rejected": true,
+   "output": "1448/1450 checks passed\nFAIL manifest signature: \nFAIL headline verdict:"
+  }
+ ]
+}

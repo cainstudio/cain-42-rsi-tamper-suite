@@ -1,0 +1,127 @@
+{
+ "schema": "cain42.e401.tamper.v1",
+ "count": 20,
+ "rejected": 20,
+ "results": [
+  {
+   "mutation": "verdict -> NOT_SUPPORTED",
+   "target": "E401_RUN_REPORT.json",
+   "rejected": true,
+   "output": "257/259 checks passed\nFAIL pooled: \nFAIL headline:"
+  },
+  {
+   "mutation": "NO_ROTATION full -> False",
+   "target": "E401_RUN_REPORT.json",
+   "rejected": true,
+   "output": "hain 11: \nFAIL chain 12: \nFAIL chain 13: \nFAIL chain 14: \nFAIL chain 15: \nFAIL chain 16: \nFAIL chain 17: \nFAIL chain 18: \nFAIL chain 19: \nFAIL chain 20: \nFAIL chain 21: \nFAIL chain 22: \nFAIL chain 23:"
+  },
+  {
+   "mutation": "NO_LINK breaks -> []",
+   "target": "E401_RUN_REPORT.json",
+   "rejected": true,
+   "output": "hain 11: \nFAIL chain 12: \nFAIL chain 13: \nFAIL chain 14: \nFAIL chain 15: \nFAIL chain 16: \nFAIL chain 17: \nFAIL chain 18: \nFAIL chain 19: \nFAIL chain 20: \nFAIL chain 21: \nFAIL chain 22: \nFAIL chain 23:"
+  },
+  {
+   "mutation": "LINKED full -> False",
+   "target": "E401_RUN_REPORT.json",
+   "rejected": true,
+   "output": "hain 11: \nFAIL chain 12: \nFAIL chain 13: \nFAIL chain 14: \nFAIL chain 15: \nFAIL chain 16: \nFAIL chain 17: \nFAIL chain 18: \nFAIL chain 19: \nFAIL chain 20: \nFAIL chain 21: \nFAIL chain 22: \nFAIL chain 23:"
+  },
+  {
+   "mutation": "REVOKE old-key rejected -> False",
+   "target": "E401_RUN_REPORT.json",
+   "rejected": true,
+   "output": "hain 11: \nFAIL chain 12: \nFAIL chain 13: \nFAIL chain 14: \nFAIL chain 15: \nFAIL chain 16: \nFAIL chain 17: \nFAIL chain 18: \nFAIL chain 19: \nFAIL chain 20: \nFAIL chain 21: \nFAIL chain 22: \nFAIL chain 23:"
+  },
+  {
+   "mutation": "LINKED one-sig rejected -> False",
+   "target": "E401_RUN_REPORT.json",
+   "rejected": true,
+   "output": "hain 11: \nFAIL chain 12: \nFAIL chain 13: \nFAIL chain 14: \nFAIL chain 15: \nFAIL chain 16: \nFAIL chain 17: \nFAIL chain 18: \nFAIL chain 19: \nFAIL chain 20: \nFAIL chain 21: \nFAIL chain 22: \nFAIL chain 23:"
+  },
+  {
+   "mutation": "H1 verdict changed",
+   "target": "E401_RUN_REPORT.json",
+   "rejected": true,
+   "output": "258/259 checks passed\nFAIL primary H1_no_rotation_is_forgeable: NOT_SUPPORTED vs SUPPORTED"
+  },
+  {
+   "mutation": "H3 verdict changed",
+   "target": "E401_RUN_REPORT.json",
+   "rejected": true,
+   "output": "258/259 checks passed\nFAIL primary H3_linked_rotation_verifies: NOT_SUPPORTED vs SUPPORTED"
+  },
+  {
+   "mutation": "H4 verdict changed",
+   "target": "E401_RUN_REPORT.json",
+   "rejected": true,
+   "output": "258/259 checks passed\nFAIL primary H4_revocation_stops_the_old_key: NOT_SUPPORTED vs SUPPORTED"
+  },
+  {
+   "mutation": "H6 verdict changed",
+   "target": "E401_RUN_REPORT.json",
+   "rejected": true,
+   "output": "258/259 checks passed\nFAIL H6:"
+  },
+  {
+   "mutation": "H8 verdict changed",
+   "target": "E401_RUN_REPORT.json",
+   "rejected": true,
+   "output": "258/259 checks passed\nFAIL primary H8_dev_selection: NOT_SUPPORTED vs SUPPORTED"
+  },
+  {
+   "mutation": "selection changed",
+   "target": "E401_RUN_REPORT.json",
+   "rejected": true,
+   "output": "253/259 checks passed\nFAIL primary H8_dev_selection: SUPPORTED vs NOT_SUPPORTED\nFAIL replication H8_dev_selection: SUPPORTED vs NOT_SUPPORTED\nFAIL pooled: \nFAIL replication: \nFAIL H6: \nFAIL selection:"
+  },
+  {
+   "mutation": "dev changed",
+   "target": "E401_RUN_REPORT.json",
+   "rejected": true,
+   "output": "^^^^^^^^^^^^\n  File \"/tmp/tmpu_65a3z6/b/verify_e401_offline.py\", line 76, in main\n    ck(elig[0][\"policy\"]==rep[\"selection\"][\"selected\"],\"selection\")\n       ~~~~^^^\nIndexError: list index out of range"
+  },
+  {
+   "mutation": "chain hash changed",
+   "target": "E401_RUN_REPORT.json",
+   "rejected": true,
+   "output": "258/259 checks passed\nFAIL chain 0:"
+  },
+  {
+   "mutation": "summary changed",
+   "target": "E401_RUN_REPORT.json",
+   "rejected": true,
+   "output": "258/259 checks passed\nFAIL summary LINKED_REVOKE FORGE_EPOCH_OLD:"
+  },
+  {
+   "mutation": "replication verdict changed",
+   "target": "E401_RUN_REPORT.json",
+   "rejected": true,
+   "output": "258/259 checks passed\nFAIL replication:"
+  },
+  {
+   "mutation": "deviation added",
+   "target": "E401_DEVIATIONS.json",
+   "rejected": true,
+   "output": "258/259 checks passed\nFAIL no deviations:"
+  },
+  {
+   "mutation": "salt changed",
+   "target": "E401_SALT_REVEALED.json",
+   "rejected": true,
+   "output": "258/259 checks passed\nFAIL salt primary:"
+  },
+  {
+   "mutation": "extra unlisted file",
+   "target": "*",
+   "rejected": true,
+   "output": "258/259 checks passed\nFAIL unlisted:"
+  },
+  {
+   "mutation": "signed headline changed",
+   "target": "manifest",
+   "rejected": true,
+   "output": "257/259 checks passed\nFAIL signature: \nFAIL headline:"
+  }
+ ]
+}

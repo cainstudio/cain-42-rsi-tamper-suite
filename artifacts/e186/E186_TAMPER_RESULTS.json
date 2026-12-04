@@ -1,0 +1,14 @@
+{
+ "fixtures": {
+  "row_flipped": true,
+  "row_flipped_rehashed": true,
+  "verdict_changed": true,
+  "stat_inflated": true,
+  "salt_swapped": true,
+  "prereg_edited": true,
+  "file_deleted": true,
+  "source_smuggled": true
+ },
+ "all_rejected": true,
+ "untampered_passes": true
+}

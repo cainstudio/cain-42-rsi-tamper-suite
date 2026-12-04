@@ -1,0 +1,13 @@
+{
+  "log": "xMCGybDsKdwwZ6/tSZUistZUGIKVCtemXL38PdluJmY=",
+  "policy": {
+    "minimum_independence_level": 1,
+    "required_distinct_operators": 2,
+    "threshold": 2
+  },
+  "producer": "xCBEA57YJQBgqMybM3z+I+4uhHqRv+vGQskWLj04lIw=",
+  "witnesses": {
+    "w-local-a": "G7X9Xoz0szRmDb8NUf0xRFtz079G5Omx2LxFxyg4quM=",
+    "w-local-b": "25TuywRJcZeZ5yJ4DiG7m0ZRHRjv8kQKlj2WFXRWpZ4="
+  }
+}

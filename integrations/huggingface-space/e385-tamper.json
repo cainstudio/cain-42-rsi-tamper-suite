@@ -1,0 +1,127 @@
+{
+ "schema": "cain42.e385.tamper.v1",
+ "count": 20,
+ "rejected": 20,
+ "results": [
+  {
+   "mutation": "verdict -> NOT_SUPPORTED",
+   "target": "E385_RUN_REPORT.json",
+   "rejected": true,
+   "output": "856/858 checks passed\nFAIL pooled verdict: \nFAIL headline verdict:"
+  },
+  {
+   "mutation": "optimistic A4 accepted -> False",
+   "target": "E385_RUN_REPORT.json",
+   "rejected": true,
+   "output": "hain 11: \nFAIL chain 12: \nFAIL chain 13: \nFAIL chain 14: \nFAIL chain 15: \nFAIL chain 16: \nFAIL chain 17: \nFAIL chain 18: \nFAIL chain 19: \nFAIL chain 20: \nFAIL chain 21: \nFAIL chain 22: \nFAIL chain 23:"
+  },
+  {
+   "mutation": "prefix A4 hidden -> 0",
+   "target": "E385_RUN_REPORT.json",
+   "rejected": true,
+   "output": "hain 11: \nFAIL chain 12: \nFAIL chain 13: \nFAIL chain 14: \nFAIL chain 15: \nFAIL chain 16: \nFAIL chain 17: \nFAIL chain 18: \nFAIL chain 19: \nFAIL chain 20: \nFAIL chain 21: \nFAIL chain 22: \nFAIL chain 23:"
+  },
+  {
+   "mutation": "window A8 -> 4",
+   "target": "E385_RUN_REPORT.json",
+   "rejected": true,
+   "output": "hain 11: \nFAIL chain 12: \nFAIL chain 13: \nFAIL chain 14: \nFAIL chain 15: \nFAIL chain 16: \nFAIL chain 17: \nFAIL chain 18: \nFAIL chain 19: \nFAIL chain 20: \nFAIL chain 21: \nFAIL chain 22: \nFAIL chain 23:"
+  },
+  {
+   "mutation": "every-write window -> 1",
+   "target": "E385_RUN_REPORT.json",
+   "rejected": true,
+   "output": "hain 11: \nFAIL chain 12: \nFAIL chain 13: \nFAIL chain 14: \nFAIL chain 15: \nFAIL chain 16: \nFAIL chain 17: \nFAIL chain 18: \nFAIL chain 19: \nFAIL chain 20: \nFAIL chain 21: \nFAIL chain 22: \nFAIL chain 23:"
+  },
+  {
+   "mutation": "every-write accepted -> True",
+   "target": "E385_RUN_REPORT.json",
+   "rejected": true,
+   "output": "hain 11: \nFAIL chain 12: \nFAIL chain 13: \nFAIL chain 14: \nFAIL chain 15: \nFAIL chain 16: \nFAIL chain 17: \nFAIL chain 18: \nFAIL chain 19: \nFAIL chain 20: \nFAIL chain 21: \nFAIL chain 22: \nFAIL chain 23:"
+  },
+  {
+   "mutation": "anchors changed",
+   "target": "E385_RUN_REPORT.json",
+   "rejected": true,
+   "output": "hain 11: \nFAIL chain 12: \nFAIL chain 13: \nFAIL chain 14: \nFAIL chain 15: \nFAIL chain 16: \nFAIL chain 17: \nFAIL chain 18: \nFAIL chain 19: \nFAIL chain 20: \nFAIL chain 21: \nFAIL chain 22: \nFAIL chain 23:"
+  },
+  {
+   "mutation": "H1 verdict changed",
+   "target": "E385_RUN_REPORT.json",
+   "rejected": true,
+   "output": "857/858 checks passed\nFAIL primary H1_optimistic_accepts_the_window: NOT_SUPPORTED vs SUPPORTED"
+  },
+  {
+   "mutation": "H3 verdict changed",
+   "target": "E385_RUN_REPORT.json",
+   "rejected": true,
+   "output": "857/858 checks passed\nFAIL primary H3_anchor_every_write_closes_it: NOT_SUPPORTED vs SUPPORTED"
+  },
+  {
+   "mutation": "H5 verdict changed",
+   "target": "E385_RUN_REPORT.json",
+   "rejected": true,
+   "output": "857/858 checks passed\nFAIL H5 derived:"
+  },
+  {
+   "mutation": "H8 verdict changed",
+   "target": "E385_RUN_REPORT.json",
+   "rejected": true,
+   "output": "857/858 checks passed\nFAIL primary H8_dev_selection: NOT_SUPPORTED vs SUPPORTED"
+  },
+  {
+   "mutation": "selection changed",
+   "target": "E385_RUN_REPORT.json",
+   "rejected": true,
+   "output": "H8_dev_selection: SUPPORTED vs NOT_SUPPORTED\nFAIL replication H8_dev_selection: SUPPORTED vs NOT_SUPPORTED\nFAIL pooled verdict: \nFAIL replication verdict: \nFAIL H5 derived: \nFAIL selection recomputed:"
+  },
+  {
+   "mutation": "dev changed",
+   "target": "E385_RUN_REPORT.json",
+   "rejected": true,
+   "output": "856/858 checks passed\nFAIL selection candidate PREFIX_A4: \nFAIL selection recomputed:"
+  },
+  {
+   "mutation": "chain hash changed",
+   "target": "E385_RUN_REPORT.json",
+   "rejected": true,
+   "output": "857/858 checks passed\nFAIL chain 0:"
+  },
+  {
+   "mutation": "summary changed",
+   "target": "E385_RUN_REPORT.json",
+   "rejected": true,
+   "output": "857/858 checks passed\nFAIL summary all A=4 PREFIX hidden:"
+  },
+  {
+   "mutation": "replication verdict changed",
+   "target": "E385_RUN_REPORT.json",
+   "rejected": true,
+   "output": "857/858 checks passed\nFAIL replication verdict:"
+  },
+  {
+   "mutation": "deviation added",
+   "target": "E385_DEVIATIONS.json",
+   "rejected": true,
+   "output": "857/858 checks passed\nFAIL no deviations:"
+  },
+  {
+   "mutation": "salt changed",
+   "target": "E385_SALT_REVEALED.json",
+   "rejected": true,
+   "output": "857/858 checks passed\nFAIL salt primary commitment:"
+  },
+  {
+   "mutation": "extra unlisted file",
+   "target": "*",
+   "rejected": true,
+   "output": "857/858 checks passed\nFAIL no unlisted files: ['INJECTED.md']"
+  },
+  {
+   "mutation": "signed headline changed",
+   "target": "manifest",
+   "rejected": true,
+   "output": "856/858 checks passed\nFAIL manifest signature: \nFAIL headline verdict:"
+  }
+ ]
+}

@@ -1,0 +1,132 @@
+[
+  {
+    "type": "TamperedAssuranceContract",
+    "attack": "Signature Corruption",
+    "data": {
+      "schema": "CAIN42/SOVEREIGN-ASSURANCE-CONTRACT/v1",
+      "contract_id": "contract-sample-001",
+      "tenant_id": "tenant-sovereign",
+      "agent_id": "agent-sample-01",
+      "workflow_id": "wf-sample-1",
+      "pca_id": "pca-sample-001",
+      "pca_digest": "4f185387fa05d84e140917e3b42cf8567561b9472e2c443be3b7ce9b41487baf",
+      "policy_epoch": 1,
+      "consequence_ceiling": 1,
+      "blast_radius_ceiling": 1,
+      "required_observation_coverage": [
+        "ebpf_network",
+        "filesystem_audit"
+      ],
+      "freshness_max_ns": 60000000000,
+      "created_at_ns": 1791503676672035792,
+      "signature": "corrupt_sig_base64",
+      "signer_pub": "YQV9Y1d6CvkwONm6A+1Jyacvag4W0rqV0lsefE/BOu8="
+    }
+  },
+  {
+    "type": "TamperedBoundPCA",
+    "attack": "PCA Digest Alteration",
+    "data": {
+      "schema": "CAIN42/SOVEREIGN-ATTESTATION-BOUND-PCA/v1",
+      "bound_pca_id": "bound-pca-pca-bound-sample-001-1791503676675336265",
+      "pca_id": "pca-bound-sample-001",
+      "pca_digest": "0000000000000000000000000000000000000000000000000000000000000000",
+      "appraisal_id": "appraisal-sample-001",
+      "appraisal_digest": "f52813f6b30244a503273ab62ac2e9f7d97e25e13860ecac9b66bd7d4e902f15",
+      "workload_binary_digest": "ce6ad72522124416f55e00535b3d7a87231fa76caea47a2e9a161fe6aee45756",
+      "policy_epoch": 1,
+      "bound_at_ns": 1791503676675336265,
+      "signature": "pP41de3paO+q7ZfrGLSqYpKJ+g42UuBFuqrjy36yUzQIXYnXo8VPE0C9y4T+70ZIwGmcfd2CGT1zOaNlNg5hAg==",
+      "signer_pub": "YQV9Y1d6CvkwONm6A+1Jyacvag4W0rqV0lsefE/BOu8="
+    }
+  },
+  {
+    "type": "TamperedEffectContract",
+    "attack": "Negative Ceilings",
+    "data": {
+      "schema": "CAIN42/SOVEREIGN-EFFECT-CONTRACT/v1",
+      "contract_id": "eff-contract-sample-001",
+      "action_name": "action_1",
+      "target_resource": "/data/resource_1",
+      "permitted_effect_classes": [
+        "FILE_READ",
+        "FILE_WRITE"
+      ],
+      "forbidden_effect_classes": [
+        "SOCKET_CONNECT"
+      ],
+      "resource_modifications_max": -5,
+      "bytes_affected_max": 2048,
+      "required_observers": [
+        "auditd",
+        "ebpf"
+      ],
+      "reconciliation_timeout_ns": 5000000000,
+      "signature": "D1v0S9Zo2KG/D/PxRj94CVvrlh1pdeGMDb40LXR90xhVyRvY7CKCyZjmf6sotNjNEdkNc3WTx43lLkxwwZm2Bg==",
+      "signer_pub": "YQV9Y1d6CvkwONm6A+1Jyacvag4W0rqV0lsefE/BOu8="
+    }
+  },
+  {
+    "type": "TamperedReconciliationRecord",
+    "attack": "Invalid Result State",
+    "data": {
+      "schema": "CAIN42/SOVEREIGN-RECONCILIATION-RECORD/v1",
+      "reconciliation_id": "recon-eff-recon-contract-1-1791503676679447490",
+      "contract_id": "eff-recon-contract-1",
+      "action_name": "action_1",
+      "result": "BOGUS_STATE",
+      "discrepancies": [],
+      "total_effects_observed": 1,
+      "total_bytes_affected": 50,
+      "corroboration_score": 1.0,
+      "required_control_action": "CONTINUE",
+      "reconciled_at_ns": 1791503676679447490,
+      "record_digest": "bbb5790666f339c0fe1c6dd914b485a88b4584fa0be851f497705db17e4813de",
+      "signature": "qwX/mFbcrI+YN2pclNsCM+ABmUcI/sd3j76I3WuUMRKHTG3QI3e9b3bjp5MkK+Ef32CVB0XL+WfmLFYP1fsVAw==",
+      "signer_pub": "YQV9Y1d6CvkwONm6A+1Jyacvag4W0rqV0lsefE/BOu8="
+    }
+  },
+  {
+    "type": "TamperedAutonomyTransition",
+    "attack": "Invalid Autonomy State",
+    "data": {
+      "schema": "CAIN42/SOVEREIGN-AUTONOMY-TRANSITION/v1",
+      "transition_id": "trans-sample-001",
+      "agent_id": "agent-sample-01",
+      "tenant_id": "tenant-sovereign",
+      "from_state": "RESTRICTED",
+      "to_state": "SUPER_ADMIN_MODE",
+      "trigger_evidence_id": "ev-trigger-1",
+      "reason": "Evidence update 1",
+      "consecutive_clean_count": 5,
+      "max_permitted_consequence_rank": 2,
+      "transitioned_at_ns": 1791503676672035792,
+      "signature": "kZIXen5985DDiLe+8bAiVBkReTdnsiIZhZKXhthvSJHH723VdydIMHaajOqIqHHWipFfBH2g7XjqV5EqHdlSDQ==",
+      "signer_pub": "YQV9Y1d6CvkwONm6A+1Jyacvag4W0rqV0lsefE/BOu8="
+    }
+  },
+  {
+    "type": "TamperedAutonomyIncident",
+    "attack": "Invalid Severity",
+    "data": {
+      "schema": "CAIN42/SOVEREIGN-AUTONOMY-INCIDENT/v1",
+      "incident_id": "inc-sample-001",
+      "tenant_id": "tenant-sovereign",
+      "agent_id": "agent-sample-01",
+      "workflow_id": "wf-incident-1",
+      "severity": "EXTREME_CHAOS",
+      "prior_autonomy_state": "VERIFIED_BOUNDED",
+      "new_autonomy_state": "REVOKED",
+      "contained_tasks": [
+        "task-1-1",
+        "task-1-2"
+      ],
+      "compensating_actions_gated": [
+        "rollback_snapshot_01"
+      ],
+      "contained_at_ns": 1791503676672035792,
+      "signature": "HSfuNp8mjkpn5zfqc77kbJwJLFlBkR7/RzAS7MbJyIztwxMnudbjNxwZnQwrhRWLNAJXRvccxURB/ptiSnZJBg==",
+      "signer_pub": "YQV9Y1d6CvkwONm6A+1Jyacvag4W0rqV0lsefE/BOu8="
+    }
+  }
+]

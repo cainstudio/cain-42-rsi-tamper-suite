@@ -1,0 +1,22 @@
+[
+ {
+  "case": "verdict",
+  "rejected": true
+ },
+ {
+  "case": "r_value",
+  "rejected": true
+ },
+ {
+  "case": "false_promote",
+  "rejected": true
+ },
+ {
+  "case": "regret",
+  "rejected": true
+ },
+ {
+  "case": "salt",
+  "rejected": true
+ }
+]

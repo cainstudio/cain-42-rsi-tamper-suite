@@ -1,0 +1,63 @@
+{
+ "count": 8,
+ "rejected": 8,
+ "all_rejected": true,
+ "cases": [
+  {
+   "case": "identity flipped",
+   "rejected": true,
+   "tail": [
+    "VERIFY FAILED: reported H1_remote_identity"
+   ]
+  },
+  {
+   "case": "reader result altered",
+   "rejected": true,
+   "tail": [
+    "VERIFY FAILED: reported H2_remote_loss"
+   ]
+  },
+  {
+   "case": "truncation detection flipped",
+   "rejected": true,
+   "tail": [
+    "VERIFY FAILED: reported H3_remote_truncation"
+   ]
+  },
+  {
+   "case": "H3 verdict flipped",
+   "rejected": true,
+   "tail": [
+    "VERIFY FAILED: reported H3_remote_truncation"
+   ]
+  },
+  {
+   "case": "remote log altered",
+   "rejected": true,
+   "tail": [
+    "VERIFY FAILED: chain 1"
+   ]
+  },
+  {
+   "case": "verdict flipped",
+   "rejected": true,
+   "tail": [
+    "VERIFY FAILED: verdict"
+   ]
+  },
+  {
+   "case": "preregistration edited",
+   "rejected": true,
+   "tail": [
+    "VERIFY FAILED: preregistration hash"
+   ]
+  },
+  {
+   "case": "unlisted extra file",
+   "rejected": true,
+   "tail": [
+    "VERIFY FAILED: file hashes"
+   ]
+  }
+ ]
+}

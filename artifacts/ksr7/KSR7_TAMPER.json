@@ -1,0 +1,78 @@
+{
+ "schema": "cain42.ksr7.tamper.v1",
+ "mutations": 10,
+ "rejected": 10,
+ "all_rejected": true,
+ "rows": [
+  {
+   "mutation": "verdict_relabelled",
+   "resigned": true,
+   "verifier_exit": 1,
+   "rejected": true,
+   "detail": "FAIL: overall verdict does not follow from the gates"
+  },
+  {
+   "mutation": "H1_boolean_flipped",
+   "resigned": true,
+   "verifier_exit": 1,
+   "rejected": true,
+   "detail": "FAIL: hypothesis verdict mismatch: H1"
+  },
+  {
+   "mutation": "negative_gate_C_relabelled",
+   "resigned": true,
+   "verifier_exit": 1,
+   "rejected": true,
+   "detail": "FAIL: negative gate C was relabelled"
+  },
+  {
+   "mutation": "sealed_row_flipped",
+   "resigned": false,
+   "verifier_exit": 1,
+   "rejected": true,
+   "detail": "FAIL: contrast mismatch: H1:INT"
+  },
+  {
+   "mutation": "salt_swapped",
+   "resigned": true,
+   "verifier_exit": 1,
+   "rejected": true,
+   "detail": "FAIL: salt commitments do not match the revealed salts"
+  },
+  {
+   "mutation": "contrast_mean_edited",
+   "resigned": false,
+   "verifier_exit": 1,
+   "rejected": true,
+   "detail": "FAIL: contrast mismatch: DESC_FLAT:BOOL"
+  },
+  {
+   "mutation": "governance_count_edited",
+   "resigned": false,
+   "verifier_exit": 1,
+   "rejected": true,
+   "detail": "FAIL: admission/permit count mismatch"
+  },
+  {
+   "mutation": "manifest_hash_edited",
+   "resigned": false,
+   "verifier_exit": 1,
+   "rejected": true,
+   "detail": "FAIL: signature invalid:"
+  },
+  {
+   "mutation": "missing_deliverable",
+   "resigned": false,
+   "verifier_exit": 1,
+   "rejected": true,
+   "detail": "FileNotFoundError: [Errno 2] No such file or directory: '/tmp/tmp7wc15mdl/bundle/KSR7_STATISTICAL_AUDIT.json'"
+  },
+  {
+   "mutation": "signature_broken",
+   "resigned": false,
+   "verifier_exit": 1,
+   "rejected": true,
+   "detail": "FAIL: signature invalid:"
+  }
+ ]
+}

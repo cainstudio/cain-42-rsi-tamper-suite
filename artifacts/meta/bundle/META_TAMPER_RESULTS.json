@@ -1,0 +1,59 @@
+{
+ "schema": "cain42.meta.tamper.v1",
+ "count": 13,
+ "rejected": 13,
+ "cases": [
+  {
+   "case": "verdict_flipped",
+   "rejected": true
+  },
+  {
+   "case": "H3_flipped",
+   "rejected": true
+  },
+  {
+   "case": "row_sealed",
+   "rejected": true
+  },
+  {
+   "case": "row_cost",
+   "rejected": true
+  },
+  {
+   "case": "theta_swapped",
+   "rejected": true
+  },
+  {
+   "case": "meta_table",
+   "rejected": true
+  },
+  {
+   "case": "hyp_detail",
+   "rejected": true
+  },
+  {
+   "case": "record_payload",
+   "rejected": true
+  },
+  {
+   "case": "record_signature",
+   "rejected": true
+  },
+  {
+   "case": "salt_commitment",
+   "rejected": true
+  },
+  {
+   "case": "manifest_hash",
+   "rejected": true
+  },
+  {
+   "case": "file_missing",
+   "rejected": true
+  },
+  {
+   "case": "prereg_unfrozen",
+   "rejected": true
+  }
+ ]
+}

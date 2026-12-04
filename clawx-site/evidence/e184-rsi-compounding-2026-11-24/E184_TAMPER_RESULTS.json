@@ -1,0 +1,113 @@
+{
+ "schema": "cain42.e184.tamper.v1",
+ "fixtures": [
+  {
+   "fixture": "status overclaim (re-signed)",
+   "rejected": true,
+   "resigned": true,
+   "returncode": 1,
+   "last": "FAIL no AGI claim"
+  },
+  {
+   "fixture": "curve changed (re-signed)",
+   "rejected": true,
+   "resigned": true,
+   "returncode": 1,
+   "last": "FAIL rep1 curve [0.333333, 0.583333, 1.0, 0.916667, 0.958333]"
+  },
+  {
+   "fixture": "per-step p changed (re-signed)",
+   "rejected": true,
+   "resigned": true,
+   "returncode": 1,
+   "last": "FAIL pooled G2-G1 {'step': 'G2 vs G1', 'child_only': 23, 'parent_only': 0, 'n': 23, 'p_one_sided': 1.1920928955078125e-07}"
+  },
+  {
+   "fixture": "salt changed (re-signed)",
+   "rejected": true,
+   "resigned": true,
+   "returncode": 1,
+   "last": "FAIL salt master"
+  },
+  {
+   "fixture": "sealed uid changed (re-signed)",
+   "rejected": true,
+   "resigned": true,
+   "returncode": 1,
+   "last": "FAIL rep1 task manifest"
+  },
+  {
+   "fixture": "capability count changed (re-signed)",
+   "rejected": true,
+   "resigned": true,
+   "returncode": 1,
+   "last": "FAIL rep1 capability count 12/12"
+  },
+  {
+   "fixture": "verdict changed (re-signed)",
+   "rejected": true,
+   "resigned": true,
+   "returncode": 1,
+   "last": "FAIL H1 decision consistent"
+  },
+  {
+   "fixture": "E183 relabelled confirmatory (re-signed)",
+   "rejected": true,
+   "resigned": true,
+   "returncode": 1,
+   "last": "FAIL E183 context exploratory"
+  },
+  {
+   "fixture": "prereg changed",
+   "rejected": true,
+   "resigned": false,
+   "returncode": 1,
+   "last": "FAIL prereg hash"
+  },
+  {
+   "fixture": "signature altered",
+   "rejected": true,
+   "resigned": false,
+   "returncode": 1,
+   "last": "FAIL signature"
+  },
+  {
+   "fixture": "hash altered",
+   "rejected": true,
+   "resigned": false,
+   "returncode": 1,
+   "last": "FAIL hashes ['E183_ERRATA.md']"
+  },
+  {
+   "fixture": "file deleted",
+   "rejected": true,
+   "resigned": false,
+   "returncode": 1,
+   "last": "FAIL merkle"
+  },
+  {
+   "fixture": "unlisted file",
+   "rejected": true,
+   "resigned": false,
+   "returncode": 1,
+   "last": "FAIL no unlisted file ['injected.txt']"
+  },
+  {
+   "fixture": "engine source injected",
+   "rejected": true,
+   "resigned": false,
+   "returncode": 1,
+   "last": "FAIL engine source withheld ['engine_domain.py']"
+  },
+  {
+   "fixture": "H6 partial flipped (re-signed)",
+   "rejected": true,
+   "resigned": true,
+   "returncode": 1,
+   "last": "FAIL H6 disclosed partial SUPPORTED"
+  }
+ ],
+ "all_rejected": true,
+ "count": 15,
+ "resigned_semantic_fixtures": 9
+}

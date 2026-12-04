@@ -1,0 +1,72 @@
+{
+ "schema": "cain42.rcp.tamper.v1",
+ "count": 13,
+ "rejected": 13,
+ "results": [
+  {
+   "mutation": "verdict",
+   "rejected": true,
+   "tail": "FAIL verdict"
+  },
+  {
+   "mutation": "h1",
+   "rejected": true,
+   "tail": "FAIL hypothesis H1_an_unbound_receipt_is_a_passport"
+  },
+  {
+   "mutation": "h2",
+   "rejected": true,
+   "tail": "FAIL hypothesis H2_the_passport_divides_the_price_by_roots"
+  },
+  {
+   "mutation": "id_only",
+   "rejected": true,
+   "tail": "FAIL verdict"
+  },
+  {
+   "mutation": "unbound32",
+   "rejected": true,
+   "tail": "FAIL verdict"
+  },
+  {
+   "mutation": "bound_runs",
+   "rejected": true,
+   "tail": "FAIL verdict"
+  },
+  {
+   "mutation": "votes",
+   "rejected": true,
+   "tail": "FAIL verdict"
+  },
+  {
+   "mutation": "honest",
+   "rejected": true,
+   "tail": "FAIL verdict"
+  },
+  {
+   "mutation": "row",
+   "rejected": true,
+   "tail": "FAIL rows salt1:ID_ONLY_R1"
+  },
+  {
+   "mutation": "row_drop",
+   "rejected": true,
+   "tail": "FAIL rows salt2:BOUND_R128"
+  },
+  {
+   "mutation": "memory_value",
+   "rejected": true,
+   "tail": "FAIL memory chain salt1:UNBOUND"
+  },
+  {
+   "mutation": "memory_hash",
+   "rejected": true,
+   "tail": "FAIL memory chain salt2:BOUND"
+  },
+  {
+   "mutation": "salt",
+   "rejected": true,
+   "tail": "FAIL agg salt1:BOUND_R32"
+  }
+ ]
+}

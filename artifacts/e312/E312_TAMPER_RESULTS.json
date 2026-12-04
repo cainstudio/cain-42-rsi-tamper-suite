@@ -1,0 +1,148 @@
+{
+ "schema": "cain42.e312.tamper.v1",
+ "count": 20,
+ "rejected": 20,
+ "all_rejected": true,
+ "cases": [
+  {
+   "case": "final_report_text",
+   "signed": false,
+   "rejected": true,
+   "first_failed_check": "file hashes",
+   "returncode": 1
+  },
+  {
+   "case": "add_source",
+   "signed": false,
+   "rejected": true,
+   "first_failed_check": "no unlisted file",
+   "returncode": 1
+  },
+  {
+   "case": "salt",
+   "signed": false,
+   "rejected": true,
+   "first_failed_check": "file hashes",
+   "returncode": 1
+  },
+  {
+   "case": "chain",
+   "signed": false,
+   "rejected": true,
+   "first_failed_check": "file hashes",
+   "returncode": 1
+  },
+  {
+   "case": "manifest_signature",
+   "signed": false,
+   "rejected": true,
+   "first_failed_check": "signature",
+   "returncode": 1
+  },
+  {
+   "case": "prereg",
+   "signed": false,
+   "rejected": true,
+   "first_failed_check": "file hashes",
+   "returncode": 1
+  },
+  {
+   "case": "deviation",
+   "signed": true,
+   "rejected": true,
+   "first_failed_check": "deviation recorded",
+   "returncode": 1
+  },
+  {
+   "case": "verdict_flip",
+   "signed": true,
+   "rejected": true,
+   "first_failed_check": "verdict",
+   "returncode": 1
+  },
+  {
+   "case": "h1_verdict",
+   "signed": true,
+   "rejected": true,
+   "first_failed_check": "H1_strategic_price_is_contamination verdict",
+   "returncode": 1
+  },
+  {
+   "case": "strategic",
+   "signed": true,
+   "rejected": true,
+   "first_failed_check": "H3_strategy_beats_luck verdict",
+   "returncode": 1
+  },
+  {
+   "case": "random_count",
+   "signed": true,
+   "rejected": true,
+   "first_failed_check": "H3 counts",
+   "returncode": 1
+  },
+  {
+   "case": "quorum_one",
+   "signed": true,
+   "rejected": true,
+   "first_failed_check": "H4_quorum_doubles_the_price verdict",
+   "returncode": 1
+  },
+  {
+   "case": "denial",
+   "signed": true,
+   "rejected": true,
+   "first_failed_check": "H5_denial_costs_one verdict",
+   "returncode": 1
+  },
+  {
+   "case": "cert_in_D",
+   "signed": true,
+   "rejected": true,
+   "first_failed_check": "row consistency",
+   "returncode": 1
+  },
+  {
+   "case": "min_budget",
+   "signed": true,
+   "rejected": true,
+   "first_failed_check": "row consistency",
+   "returncode": 1
+  },
+  {
+   "case": "drop_row",
+   "signed": true,
+   "rejected": true,
+   "first_failed_check": "primary rows",
+   "returncode": 1
+  },
+  {
+   "case": "label",
+   "signed": true,
+   "rejected": true,
+   "first_failed_check": "verdict",
+   "returncode": 1
+  },
+  {
+   "case": "finding",
+   "signed": true,
+   "rejected": true,
+   "first_failed_check": "finding consistent",
+   "returncode": 1
+  },
+  {
+   "case": "model_calls",
+   "signed": true,
+   "rejected": true,
+   "first_failed_check": "zero model calls",
+   "returncode": 1
+  },
+  {
+   "case": "decisions",
+   "signed": true,
+   "rejected": true,
+   "first_failed_check": "decisions",
+   "returncode": 1
+  }
+ ]
+}

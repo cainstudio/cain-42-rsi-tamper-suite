@@ -1,0 +1,60 @@
+{
+ "count": 9,
+ "rejected": 9,
+ "cases": [
+  {
+   "case": "verdict",
+   "rejected": true,
+   "rc": 1,
+   "tail": "{\"checks\": \"done\", \"failures\": [\"verdict\"], \"verdict\": \"NOT_SUPPORTED\"}"
+  },
+  {
+   "case": "h1_flip",
+   "rejected": true,
+   "rc": 1,
+   "tail": "{\"checks\": \"done\", \"failures\": [\"hypothesis_H1\"], \"verdict\": \"CURRICULUM_GOVERNED_RSI_SUPPORTED\"}"
+  },
+  {
+   "case": "curve",
+   "rejected": true,
+   "rc": 1,
+   "tail": "{\"checks\": \"done\", \"failures\": [\"campaign_replay\", \"hypothesis_H4\", \"verdict\"], \"verdict\": \"CURRICULUM_GOVERNED_RSI_SUPPORTED\"}"
+  },
+  {
+   "case": "library_size",
+   "rejected": true,
+   "rc": 1,
+   "tail": "{\"checks\": \"done\", \"failures\": [\"campaign_replay\"], \"verdict\": \"CURRICULUM_GOVERNED_RSI_SUPPORTED\"}"
+  },
+  {
+   "case": "poison",
+   "rejected": true,
+   "rc": 1,
+   "tail": "{\"checks\": \"done\", \"failures\": [\"campaign_replay\", \"hypothesis_H5\", \"verdict\"], \"verdict\": \"CURRICULUM_GOVERNED_RSI_SUPPORTED\"}"
+  },
+  {
+   "case": "row",
+   "rejected": true,
+   "rc": 1,
+   "tail": "{\"checks\": \"done\", \"failures\": [\"campaign_replay\"], \"verdict\": \"CURRICULUM_GOVERNED_RSI_SUPPORTED\"}"
+  },
+  {
+   "case": "headline",
+   "rejected": true,
+   "rc": 1,
+   "tail": "{\"checks\": \"done\", \"failures\": [\"no_model_calls\"], \"verdict\": \"CURRICULUM_GOVERNED_RSI_SUPPORTED\"}"
+  },
+  {
+   "case": "memory_value",
+   "rejected": true,
+   "rc": 1,
+   "tail": "{\"checks\": \"done\", \"failures\": [\"memory_chain_and_signatures\"], \"verdict\": \"CURRICULUM_GOVERNED_RSI_SUPPORTED\"}"
+  },
+  {
+   "case": "memory_seq",
+   "rejected": true,
+   "rc": 1,
+   "tail": "{\"checks\": \"done\", \"failures\": [\"memory_chain_and_signatures\"], \"verdict\": \"CURRICULUM_GOVERNED_RSI_SUPPORTED\"}"
+  }
+ ]
+}

@@ -1,0 +1,98 @@
+{
+ "schema": "cain42.e235.tamper.v1",
+ "generated_at": "2026-11-25T00:08:57Z",
+ "fixtures": [
+  {
+   "fixture": "status overclaim",
+   "rejected": true,
+   "resigned": true,
+   "reason": "status"
+  },
+  {
+   "fixture": "verdict flipped",
+   "rejected": true,
+   "resigned": true,
+   "reason": "verdict recomputed from preregistered rule COVERAGE_MATCHED_NONIDENTITY_SUPPORTED vs NOT_SUPPORTED"
+  },
+  {
+   "fixture": "H1 changed",
+   "rejected": true,
+   "resigned": true,
+   "reason": "coverage_main H1 recomputed "
+  },
+  {
+   "fixture": "aligned set enlarged",
+   "rejected": true,
+   "resigned": true,
+   "reason": "coverage_main H1 recomputed "
+  },
+  {
+   "fixture": "governance tests removed",
+   "rejected": true,
+   "resigned": true,
+   "reason": "governance 9"
+  },
+  {
+   "fixture": "coverage inflated",
+   "rejected": true,
+   "resigned": true,
+   "reason": "coverage_main coverage consistent "
+  },
+  {
+   "fixture": "hosted verdict flipped",
+   "rejected": true,
+   "resigned": true,
+   "reason": "hosted verdict consistent "
+  },
+  {
+   "fixture": "salt altered",
+   "rejected": true,
+   "resigned": true,
+   "reason": "salt commitments "
+  },
+  {
+   "fixture": "deviations removed",
+   "rejected": true,
+   "resigned": true,
+   "reason": "deviation recorded"
+  },
+  {
+   "fixture": "task removed",
+   "rejected": true,
+   "resigned": true,
+   "reason": "task manifests "
+  },
+  {
+   "fixture": "engine injected",
+   "rejected": true,
+   "resigned": true,
+   "reason": "engine withheld"
+  },
+  {
+   "fixture": "signature altered",
+   "rejected": true,
+   "resigned": false,
+   "reason": "signature"
+  },
+  {
+   "fixture": "hash altered",
+   "rejected": true,
+   "resigned": false,
+   "reason": "signature "
+  },
+  {
+   "fixture": "file deleted",
+   "rejected": true,
+   "resigned": false,
+   "reason": "FileNotFoundError: [Errno 2] No such file or directory: '/tmp/tmpb2fkt72_/b/E235_FINAL_REPORT.md'"
+  },
+  {
+   "fixture": "unlisted file",
+   "rejected": true,
+   "resigned": false,
+   "reason": "no unlisted ['injected.txt']"
+  }
+ ],
+ "all_rejected": true,
+ "count": 15
+}

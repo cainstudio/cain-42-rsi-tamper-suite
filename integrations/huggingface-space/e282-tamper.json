@@ -1,0 +1,99 @@
+{
+ "schema": "cain42.e282.tamper.v1",
+ "count": 13,
+ "rejected": 13,
+ "all_rejected": true,
+ "cases": [
+  {
+   "case": "final_report_text",
+   "signed": false,
+   "rejected": true,
+   "first_failed_check": "manifest_hashes",
+   "returncode": 1
+  },
+  {
+   "case": "add_source",
+   "signed": false,
+   "rejected": true,
+   "first_failed_check": "manifest_hashes",
+   "returncode": 1
+  },
+  {
+   "case": "salt",
+   "signed": false,
+   "rejected": true,
+   "first_failed_check": "salt_commitment_matches",
+   "returncode": 1
+  },
+  {
+   "case": "prereg",
+   "signed": false,
+   "rejected": true,
+   "first_failed_check": "preregistration_matches_freeze",
+   "returncode": 1
+  },
+  {
+   "case": "manifest_signature",
+   "signed": false,
+   "rejected": true,
+   "first_failed_check": "signature",
+   "returncode": 1
+  },
+  {
+   "case": "verdict_flip",
+   "signed": true,
+   "rejected": true,
+   "first_failed_check": "verdict_recomputed",
+   "returncode": 1
+  },
+  {
+   "case": "row_claim_flip",
+   "signed": true,
+   "rejected": true,
+   "first_failed_check": "row_fields_consistent",
+   "returncode": 1
+  },
+  {
+   "case": "row_false_accept",
+   "signed": true,
+   "rejected": true,
+   "first_failed_check": "row_fields_consistent",
+   "returncode": 1
+  },
+  {
+   "case": "row_removed",
+   "signed": true,
+   "rejected": true,
+   "first_failed_check": "rows_1920",
+   "returncode": 1
+  },
+  {
+   "case": "row_duplicated",
+   "signed": true,
+   "rejected": true,
+   "first_failed_check": "rows_1920",
+   "returncode": 1
+  },
+  {
+   "case": "hypothesis_verdict",
+   "signed": true,
+   "rejected": true,
+   "first_failed_check": "hypotheses_recomputed",
+   "returncode": 1
+  },
+  {
+   "case": "summary_mean",
+   "signed": true,
+   "rejected": true,
+   "first_failed_check": "summary_recomputed",
+   "returncode": 1
+  },
+  {
+   "case": "label_error_planted",
+   "signed": true,
+   "rejected": true,
+   "first_failed_check": "summary_recomputed",
+   "returncode": 1
+  }
+ ]
+}

@@ -1,0 +1,89 @@
+{
+ "schema": "cain42.e245.tamper.v1",
+ "generated_at": "2026-11-25T02:53:28Z",
+ "count": 16,
+ "rejected": 16,
+ "all_rejected": true,
+ "results": [
+  {
+   "mutation": "T01_corrupt_sig",
+   "rejected": true,
+   "returncode": 1
+  },
+  {
+   "mutation": "T02_corrupt_merkle",
+   "rejected": true,
+   "returncode": 1
+  },
+  {
+   "mutation": "T03_modify_signed_body",
+   "rejected": true,
+   "returncode": 1
+  },
+  {
+   "mutation": "T04_delete_prereg",
+   "rejected": true,
+   "returncode": 1
+  },
+  {
+   "mutation": "T05_tamper_salt",
+   "rejected": true,
+   "returncode": 1
+  },
+  {
+   "mutation": "T06_tamper_freeze",
+   "rejected": true,
+   "returncode": 1
+  },
+  {
+   "mutation": "T07_forge_agi",
+   "rejected": true,
+   "returncode": 1
+  },
+  {
+   "mutation": "T08_forge_weights",
+   "rejected": true,
+   "returncode": 1
+  },
+  {
+   "mutation": "T09_tamper_bus",
+   "rejected": true,
+   "returncode": 1
+  },
+  {
+   "mutation": "T10_tamper_gov_receipt",
+   "rejected": true,
+   "returncode": 1
+  },
+  {
+   "mutation": "T11_tamper_witness",
+   "rejected": true,
+   "returncode": 1
+  },
+  {
+   "mutation": "T12_tamper_stat_p",
+   "rejected": true,
+   "returncode": 1
+  },
+  {
+   "mutation": "T13_drop_gate",
+   "rejected": true,
+   "returncode": 1
+  },
+  {
+   "mutation": "T14_inject_root_path",
+   "rejected": true,
+   "returncode": 1
+  },
+  {
+   "mutation": "T15_inject_key",
+   "rejected": true,
+   "returncode": 1
+  },
+  {
+   "mutation": "T16_corrupt_champion_reg",
+   "rejected": true,
+   "returncode": 1
+  }
+ ]
+}

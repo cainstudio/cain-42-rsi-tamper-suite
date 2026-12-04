@@ -1,0 +1,61 @@
+{
+ "schema": "cain42.e201.tamper.v1",
+ "fixtures": [
+  {
+   "fixture": "status overclaim",
+   "rejected": true,
+   "resigned": true,
+   "last": "FAIL publication merkle"
+  },
+  {
+   "fixture": "pooled changed",
+   "rejected": true,
+   "resigned": true,
+   "last": "FAIL publication merkle"
+  },
+  {
+   "fixture": "depth4 control changed",
+   "rejected": true,
+   "resigned": true,
+   "last": "FAIL publication merkle"
+  },
+  {
+   "fixture": "verdict changed",
+   "rejected": true,
+   "resigned": true,
+   "last": "FAIL publication merkle"
+  },
+  {
+   "fixture": "task removed",
+   "rejected": true,
+   "resigned": true,
+   "last": "FAIL publication merkle"
+  },
+  {
+   "fixture": "signature altered",
+   "rejected": true,
+   "resigned": false,
+   "last": "FAIL signature"
+  },
+  {
+   "fixture": "hash altered",
+   "rejected": true,
+   "resigned": false,
+   "last": "FAIL hashes ['E201_COMPUTE_ACCOUNTING.json']"
+  },
+  {
+   "fixture": "file deleted",
+   "rejected": true,
+   "resigned": false,
+   "last": "FAIL merkle"
+  },
+  {
+   "fixture": "unlisted file",
+   "rejected": true,
+   "resigned": false,
+   "last": "FAIL no unlisted ['injected.txt']"
+  }
+ ],
+ "all_rejected": true,
+ "count": 9
+}

@@ -1,0 +1,112 @@
+{
+ "schema": "cain42.e338.tamper.v1",
+ "count": 15,
+ "rejected": 15,
+ "fixtures": [
+  {
+   "fixture": "edit_public_summary",
+   "resigned": false,
+   "exit": 1,
+   "rejected": true,
+   "detail": "check\": \"merkle\", \"ok\": false, \"detail\": \"\"}], \"verdict\": \"REPEATED_PARTITION_AUDIT_SUPPORTED\", \"g8x1\": 0.9583, \"g8x3\": 1.0, \"g8x3_cost\": 0.4455, \"g16x1\": 0.9583, \"g16x6\": 0.9583, \"predicted\": 0.9976}"
+  },
+  {
+   "fixture": "edit_run_detection",
+   "resigned": false,
+   "exit": 1,
+   "rejected": true,
+   "detail": "mmary detection\", \"ok\": false, \"detail\": \"\"}], \"verdict\": \"REPEATED_PARTITION_AUDIT_SUPPORTED\", \"g8x1\": 0.9583, \"g8x3\": 1.0, \"g8x3_cost\": 0.4455, \"g16x1\": 0.9583, \"g16x6\": 0.9583, \"predicted\": 0.9976}"
+  },
+  {
+   "fixture": "edit_manifest_label",
+   "resigned": false,
+   "exit": 1,
+   "rejected": true,
+   "detail": "heck\": \"verdict\", \"ok\": false, \"detail\": \"\"}], \"verdict\": \"REPEATED_PARTITION_AUDIT_SUPPORTED\", \"g8x1\": 0.9583, \"g8x3\": 1.0, \"g8x3_cost\": 0.4455, \"g16x1\": 0.9583, \"g16x6\": 0.9583, \"predicted\": 0.9976}"
+  },
+  {
+   "fixture": "edit_merkle_file",
+   "resigned": false,
+   "exit": 1,
+   "rejected": true,
+   "detail": "\": \"merkle file\", \"ok\": false, \"detail\": \"\"}], \"verdict\": \"REPEATED_PARTITION_AUDIT_SUPPORTED\", \"g8x1\": 0.9583, \"g8x3\": 1.0, \"g8x3_cost\": 0.4455, \"g16x1\": 0.9583, \"g16x6\": 0.9583, \"predicted\": 0.9976}"
+  },
+  {
+   "fixture": "delete_limits",
+   "resigned": false,
+   "exit": 1,
+   "rejected": true,
+   "detail": "check\": \"merkle\", \"ok\": false, \"detail\": \"\"}], \"verdict\": \"REPEATED_PARTITION_AUDIT_SUPPORTED\", \"g8x1\": 0.9583, \"g8x3\": 1.0, \"g8x3_cost\": 0.4455, \"g16x1\": 0.9583, \"g16x6\": 0.9583, \"predicted\": 0.9976}"
+  },
+  {
+   "fixture": "add_unlisted",
+   "resigned": false,
+   "exit": 1,
+   "rejected": true,
+   "detail": "le\", \"ok\": false, \"detail\": \"['EXTRA.txt']\"}], \"verdict\": \"REPEATED_PARTITION_AUDIT_SUPPORTED\", \"g8x1\": 0.9583, \"g8x3\": 1.0, \"g8x3_cost\": 0.4455, \"g16x1\": 0.9583, \"g16x6\": 0.9583, \"predicted\": 0.9976}"
+  },
+  {
+   "fixture": "blank_signature",
+   "resigned": false,
+   "exit": 1,
+   "rejected": true,
+   "detail": "ck\": \"signature\", \"ok\": false, \"detail\": \"\"}], \"verdict\": \"REPEATED_PARTITION_AUDIT_SUPPORTED\", \"g8x1\": 0.9583, \"g8x3\": 1.0, \"g8x3_cost\": 0.4455, \"g16x1\": 0.9583, \"g16x6\": 0.9583, \"predicted\": 0.9976}"
+  },
+  {
+   "fixture": "flip_signature_byte",
+   "resigned": false,
+   "exit": 1,
+   "rejected": true,
+   "detail": "ck\": \"signature\", \"ok\": false, \"detail\": \"\"}], \"verdict\": \"REPEATED_PARTITION_AUDIT_SUPPORTED\", \"g8x1\": 0.9583, \"g8x3\": 1.0, \"g8x3_cost\": 0.4455, \"g16x1\": 0.9583, \"g16x6\": 0.9583, \"predicted\": 0.9976}"
+  },
+  {
+   "fixture": "resigned_verdict",
+   "resigned": true,
+   "exit": 1,
+   "rejected": true,
+   "detail": "heck\": \"verdict\", \"ok\": false, \"detail\": \"\"}], \"verdict\": \"REPEATED_PARTITION_AUDIT_SUPPORTED\", \"g8x1\": 0.9583, \"g8x3\": 1.0, \"g8x3_cost\": 0.4455, \"g16x1\": 0.9583, \"g16x6\": 0.9583, \"predicted\": 0.9976}"
+  },
+  {
+   "fixture": "resigned_drop_rows",
+   "resigned": true,
+   "exit": 1,
+   "rejected": true,
+   "detail": ": \"chain recompute\", \"ok\": false, \"detail\": \"\"}], \"verdict\": \"REPEATED_PARTITION_AUDIT_SUPPORTED\", \"g8x1\": 1.0, \"g8x3\": 1.0, \"g8x3_cost\": 0.4476, \"g16x1\": 0.9565, \"g16x6\": 0.9565, \"predicted\": 0.9982}"
+  },
+  {
+   "fixture": "resigned_h3_threshold",
+   "resigned": true,
+   "exit": 1,
+   "rejected": true,
+   "detail": "\": \"prereg hash\", \"ok\": false, \"detail\": \"\"}], \"verdict\": \"REPEATED_PARTITION_AUDIT_SUPPORTED\", \"g8x1\": 0.9583, \"g8x3\": 1.0, \"g8x3_cost\": 0.4455, \"g16x1\": 0.9583, \"g16x6\": 0.9583, \"predicted\": 0.9976}"
+  },
+  {
+   "fixture": "resigned_salt",
+   "resigned": true,
+   "exit": 1,
+   "rejected": true,
+   "detail": "alt commitments\", \"ok\": false, \"detail\": \"\"}], \"verdict\": \"REPEATED_PARTITION_AUDIT_SUPPORTED\", \"g8x1\": 0.9583, \"g8x3\": 1.0, \"g8x3_cost\": 0.4455, \"g16x1\": 0.9583, \"g16x6\": 0.9583, \"predicted\": 0.9976}"
+  },
+  {
+   "fixture": "resigned_force_g16_accept",
+   "resigned": true,
+   "exit": 1,
+   "rejected": true,
+   "detail": "\": \"\"}, {\"check\": \"summary detection\", \"ok\": false, \"detail\": \"\"}], \"verdict\": \"NOT_SUPPORTED\", \"g8x1\": 0.9583, \"g8x3\": 1.0, \"g8x3_cost\": 0.4455, \"g16x1\": 0.9583, \"g16x6\": 0.4583, \"predicted\": 0.9976}"
+  },
+  {
+   "fixture": "resigned_alias_rate",
+   "resigned": true,
+   "exit": 1,
+   "rejected": true,
+   "detail": " \"detail\": \"\"}, {\"check\": \"H4 values\", \"ok\": false, \"detail\": \"\"}], \"verdict\": \"NOT_SUPPORTED\", \"g8x1\": 0.9583, \"g8x3\": 1.0, \"g8x3_cost\": 0.4455, \"g16x1\": 0.9583, \"g16x6\": 0.9583, \"predicted\": 0.4982}"
+  },
+  {
+   "fixture": "resigned_drop_deviation",
+   "resigned": true,
+   "exit": 1,
+   "rejected": true,
+   "detail": "iation recorded\", \"ok\": false, \"detail\": \"\"}], \"verdict\": \"REPEATED_PARTITION_AUDIT_SUPPORTED\", \"g8x1\": 0.9583, \"g8x3\": 1.0, \"g8x3_cost\": 0.4455, \"g16x1\": 0.9583, \"g16x6\": 0.9583, \"predicted\": 0.9976}"
+  }
+ ]
+}

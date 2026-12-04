@@ -1,0 +1,62 @@
+{
+ "schema": "cain42.vwt.tamper.v1",
+ "count": 11,
+ "rejected": 11,
+ "results": [
+  {
+   "mutation": "verdict",
+   "rejected": true,
+   "tail": "412/413 checks passed"
+  },
+  {
+   "mutation": "h1",
+   "rejected": true,
+   "tail": "412/413 checks passed"
+  },
+  {
+   "mutation": "h2",
+   "rejected": true,
+   "tail": "410/413 checks passed"
+  },
+  {
+   "mutation": "max_acc",
+   "rejected": true,
+   "tail": "412/413 checks passed"
+  },
+  {
+   "mutation": "elicit",
+   "rejected": true,
+   "tail": "412/413 checks passed"
+  },
+  {
+   "mutation": "estimate",
+   "rejected": true,
+   "tail": "412/413 checks passed"
+  },
+  {
+   "mutation": "world",
+   "rejected": true,
+   "tail": "412/413 checks passed"
+  },
+  {
+   "mutation": "memory_count",
+   "rejected": true,
+   "tail": "412/413 checks passed"
+  },
+  {
+   "mutation": "memory_value",
+   "rejected": true,
+   "tail": ""
+  },
+  {
+   "mutation": "memory_hash",
+   "rejected": true,
+   "tail": "412/413 checks passed"
+  },
+  {
+   "mutation": "salt",
+   "rejected": true,
+   "tail": "372/413 checks passed"
+  }
+ ]
+}

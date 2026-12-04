@@ -1,0 +1,98 @@
+{
+ "count": 13,
+ "rejected": 13,
+ "all_rejected": true,
+ "cases": [
+  {
+   "case": "arm accepted lowered",
+   "rejected": true,
+   "tail": [
+    "26/28 checks passed"
+   ]
+  },
+  {
+   "case": "roots lowered",
+   "rejected": true,
+   "tail": [
+    "25/28 checks passed"
+   ]
+  },
+  {
+   "case": "reclaimed lowered",
+   "rejected": true,
+   "tail": [
+    "27/28 checks passed"
+   ]
+  },
+  {
+   "case": "inclusion proof altered",
+   "rejected": true,
+   "tail": [
+    "27/28 checks passed"
+   ]
+  },
+  {
+   "case": "ledger entry hash changed",
+   "rejected": true,
+   "tail": [
+    "27/28 checks passed"
+   ]
+  },
+  {
+   "case": "receipt digest changed",
+   "rejected": true,
+   "tail": [
+    "27/28 checks passed"
+   ]
+  },
+  {
+   "case": "queue attempts lowered",
+   "rejected": true,
+   "tail": [
+    "26/28 checks passed"
+   ]
+  },
+  {
+   "case": "queue row removed",
+   "rejected": true,
+   "tail": [
+    "26/28 checks passed"
+   ]
+  },
+  {
+   "case": "verdict flipped",
+   "rejected": true,
+   "tail": [
+    "26/28 checks passed"
+   ]
+  },
+  {
+   "case": "prereg edited",
+   "rejected": true,
+   "tail": [
+    "27/28 checks passed"
+   ]
+  },
+  {
+   "case": "deviation removed",
+   "rejected": true,
+   "tail": [
+    "27/28 checks passed"
+   ]
+  },
+  {
+   "case": "status removed",
+   "rejected": true,
+   "tail": [
+    "27/28 checks passed"
+   ]
+  },
+  {
+   "case": "file changed",
+   "rejected": true,
+   "tail": [
+    "26/28 checks passed"
+   ]
+  }
+ ]
+}

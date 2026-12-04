@@ -1,0 +1,13 @@
+{
+ "cases": 7,
+ "rejected": 7,
+ "results": {
+  "H2 flipped false": true,
+  "budget changed": true,
+  "extra file": true,
+  "improvement changed": true,
+  "policy rate changed in a row": true,
+  "prereg sesoi changed": true,
+  "verdict flipped to supported": true
+ }
+}

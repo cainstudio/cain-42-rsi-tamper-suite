@@ -1,0 +1,42 @@
+{
+ "schema": "cain42.gma.tamper.v1",
+ "count": 7,
+ "rejected": 7,
+ "results": [
+  {
+   "mutation": "row_merkle",
+   "rejected": true,
+   "detail": "\"failed\": ["
+  },
+  {
+   "mutation": "scope_root",
+   "rejected": true,
+   "detail": "\"failed\": ["
+  },
+  {
+   "mutation": "counts",
+   "rejected": true,
+   "detail": "\"failed\": ["
+  },
+  {
+   "mutation": "all_valid",
+   "rejected": true,
+   "detail": "\"failed\": ["
+  },
+  {
+   "mutation": "snapshot",
+   "rejected": true,
+   "detail": "\"failed\": ["
+  },
+  {
+   "mutation": "cert_signature",
+   "rejected": true,
+   "detail": "\"failed\": ["
+  },
+  {
+   "mutation": "missing_file",
+   "rejected": true,
+   "detail": "\"failed\": ["
+  }
+ ]
+}

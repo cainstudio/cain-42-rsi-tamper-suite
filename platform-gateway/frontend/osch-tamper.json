@@ -1,0 +1,62 @@
+{
+ "schema": "cain42.osch.tamper.v1",
+ "count": 11,
+ "rejected": 11,
+ "results": [
+  {
+   "mutation": "verdict",
+   "rejected": true,
+   "tail": "FAIL verdict"
+  },
+  {
+   "mutation": "h1_verdict",
+   "rejected": true,
+   "tail": "FAIL hyp:H1_scheduler_beats_uniform"
+  },
+  {
+   "mutation": "solved",
+   "rejected": true,
+   "tail": "FAIL salt1:COMMIT:meas_missions"
+  },
+  {
+   "mutation": "oracle",
+   "rejected": true,
+   "tail": "FAIL salt2:ORACLE:meas_missions"
+  },
+  {
+   "mutation": "row",
+   "rejected": true,
+   "tail": "FAIL salt1:COMMIT:rows_digest"
+  },
+  {
+   "mutation": "row_drop",
+   "rejected": true,
+   "tail": "FAIL salt1:COMMIT:rows_digest"
+  },
+  {
+   "mutation": "memory_head",
+   "rejected": true,
+   "tail": "FAIL salt1:COMMIT:m3:mem"
+  },
+  {
+   "mutation": "probe",
+   "rejected": true,
+   "tail": "FAIL salt1:TRUST:probe"
+  },
+  {
+   "mutation": "salt",
+   "rejected": true,
+   "tail": "FAIL salt1:ROUND_ROBIN:m1:solved"
+  },
+  {
+   "mutation": "hyp_detail",
+   "rejected": true,
+   "tail": "FAIL hyp_detail:H2_oracle_recovery"
+  },
+  {
+   "mutation": "meas_entries",
+   "rejected": true,
+   "tail": "FAIL salt2:AUDITED:meas_entries"
+  }
+ ]
+}

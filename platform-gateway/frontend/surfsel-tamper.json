@@ -1,0 +1,51 @@
+{
+ "schema": "cain42.surfsel.tamper.v1",
+ "count": 6,
+ "rejected": 6,
+ "rows": [
+  {
+   "mutation": "summary_passed",
+   "rejected": true,
+   "failed": [
+    "summary_recomputed"
+   ]
+  },
+  {
+   "mutation": "row_ok",
+   "rejected": true,
+   "failed": [
+    "summary_recomputed",
+    "row_chain"
+   ]
+  },
+  {
+   "mutation": "converged",
+   "rejected": true,
+   "failed": [
+    "summary_recomputed"
+   ]
+  },
+  {
+   "mutation": "row_hash",
+   "rejected": true,
+   "failed": [
+    "row_chain"
+   ]
+  },
+  {
+   "mutation": "label",
+   "rejected": true,
+   "failed": [
+    "label"
+   ]
+  },
+  {
+   "mutation": "model_calls",
+   "rejected": true,
+   "failed": [
+    "no_models_no_spend"
+   ]
+  }
+ ],
+ "all_rejected": true
+}

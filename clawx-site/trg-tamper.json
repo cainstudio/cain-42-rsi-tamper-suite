@@ -1,0 +1,67 @@
+{
+ "schema": "cain42.trg.tamper.v1",
+ "count": 12,
+ "rejected": 12,
+ "results": [
+  {
+   "mutation": "verdict",
+   "rejected": true,
+   "tail": "240/241 checks passed"
+  },
+  {
+   "mutation": "h1",
+   "rejected": true,
+   "tail": "240/241 checks passed"
+  },
+  {
+   "mutation": "h2",
+   "rejected": true,
+   "tail": "238/241 checks passed"
+  },
+  {
+   "mutation": "triage_null",
+   "rejected": true,
+   "tail": "240/241 checks passed"
+  },
+  {
+   "mutation": "human_reviews",
+   "rejected": true,
+   "tail": "240/241 checks passed"
+  },
+  {
+   "mutation": "gate_true",
+   "rejected": true,
+   "tail": "240/241 checks passed"
+  },
+  {
+   "mutation": "reverse",
+   "rejected": true,
+   "tail": "240/241 checks passed"
+  },
+  {
+   "mutation": "world",
+   "rejected": true,
+   "tail": "240/241 checks passed"
+  },
+  {
+   "mutation": "memory_count",
+   "rejected": true,
+   "tail": "240/241 checks passed"
+  },
+  {
+   "mutation": "memory_value",
+   "rejected": true,
+   "tail": "240/241 checks passed"
+  },
+  {
+   "mutation": "memory_hash",
+   "rejected": true,
+   "tail": "240/241 checks passed"
+  },
+  {
+   "mutation": "salt",
+   "rejected": true,
+   "tail": "169/241 checks passed"
+  }
+ ]
+}

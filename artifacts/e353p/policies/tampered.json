@@ -1,0 +1,21 @@
+{
+ "statement": {
+  "schema": "cain42.jit.lift_policy.v1",
+  "lifts_per_epoch": 1,
+  "lifetime_cap": 5,
+  "window_cap": 0,
+  "window_s": 86400.0,
+  "max_window_s": 300.0,
+  "min_approvers": 2,
+  "approvers": [
+   "alice",
+   "bob"
+  ],
+  "issued_at": 1795694673.1885614,
+  "not_after": 1795698273.188563
+ },
+ "signatures": {
+  "alice": "83ec7f552c181ce471dfea1d1a7351011c2c94eb685e9d500ea0830ed320c234762ac350f2502984f228c1b094570390f97d288f2d3a7eb9a2ed268c0b83dd02",
+  "bob": "bd4913982167237f821511031bfa7182c1a15c0398363109381f2aea7c21c50410a02ec8eb249a1decae2e3cf6147a24fb56391e559f4fc9c964523f4e5ef702"
+ }
+}

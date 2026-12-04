@@ -1,0 +1,36 @@
+{
+ "schema": "cain42.ksr11s.tamper.v1",
+ "total": 7,
+ "rejected": 7,
+ "all_rejected": true,
+ "cases": [
+  {
+   "mutation": "1_row_acc_unsigned",
+   "rejected": true
+  },
+  {
+   "mutation": "2_flip_H1_resigned",
+   "rejected": true
+  },
+  {
+   "mutation": "3_verdict_resigned",
+   "rejected": true
+  },
+  {
+   "mutation": "4_salt_resigned",
+   "rejected": true
+  },
+  {
+   "mutation": "5_mean_resigned",
+   "rejected": true
+  },
+  {
+   "mutation": "6_delete_verifier",
+   "rejected": true
+  },
+  {
+   "mutation": "7_forge_external_resigned",
+   "rejected": true
+  }
+ ]
+}

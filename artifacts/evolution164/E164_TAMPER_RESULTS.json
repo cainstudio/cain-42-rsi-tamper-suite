@@ -1,0 +1,55 @@
+{
+ "schema": "cain42.e164.tamper.v1",
+ "fixtures": [
+  {
+   "fixture": "status overclaim",
+   "rejected": true,
+   "returncode": 1,
+   "last": "FAIL no AGI/RSI establishment claim"
+  },
+  {
+   "fixture": "sealed score changed",
+   "rejected": true,
+   "returncode": 1,
+   "last": "FAIL Merkle root matches 19e5304c9e4caea7d8cb9c881c9b8c7fb009be00900f0c795c8ec2811fb47236"
+  },
+  {
+   "fixture": "preregistration changed",
+   "rejected": true,
+   "returncode": 1,
+   "last": "FAIL preregistration commitment matches"
+  },
+  {
+   "fixture": "manifest signature altered",
+   "rejected": true,
+   "returncode": 1,
+   "last": "FAIL Ed25519 signature over canonical manifest"
+  },
+  {
+   "fixture": "manifest file hash altered",
+   "rejected": true,
+   "returncode": 1,
+   "last": "FAIL every listed file hash matches ['E164_COMPUTE_ACCOUNTING.json']"
+  },
+  {
+   "fixture": "manifested file deleted",
+   "rejected": true,
+   "returncode": 1,
+   "last": "FAIL Merkle root matches 19e5304c9e4caea7d8cb9c881c9b8c7fb009be00900f0c795c8ec2811fb47236"
+  },
+  {
+   "fixture": "unlisted file injected",
+   "rejected": true,
+   "returncode": 1,
+   "last": "FAIL no unlisted file in the bundle ['injected.txt']"
+  },
+  {
+   "fixture": "H1 verdict flipped",
+   "rejected": true,
+   "returncode": 1,
+   "last": "FAIL Merkle root matches 19e5304c9e4caea7d8cb9c881c9b8c7fb009be00900f0c795c8ec2811fb47236"
+  }
+ ],
+ "all_rejected": true,
+ "count": 8
+}

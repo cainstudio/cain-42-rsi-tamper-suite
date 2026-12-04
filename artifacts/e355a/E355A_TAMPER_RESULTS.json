@@ -1,0 +1,127 @@
+{
+ "schema": "cain42.e355a.tamper.v1",
+ "count": 17,
+ "rejected": 17,
+ "all_rejected": true,
+ "cases": [
+  {
+   "case": "A not notarized",
+   "rejected": true,
+   "tail": [
+    "33/35 checks passed"
+   ]
+  },
+  {
+   "case": "B not notarized",
+   "rejected": true,
+   "tail": [
+    "33/35 checks passed"
+   ]
+  },
+  {
+   "case": "offline A failed",
+   "rejected": true,
+   "tail": [
+    "34/35 checks passed"
+   ]
+  },
+  {
+   "case": "tampered accepted",
+   "rejected": true,
+   "tail": [
+    "34/35 checks passed"
+   ]
+  },
+  {
+   "case": "same sequence",
+   "rejected": true,
+   "tail": [
+    "33/35 checks passed"
+   ]
+  },
+  {
+   "case": "replay failed",
+   "rejected": true,
+   "tail": [
+    "34/35 checks passed"
+   ]
+  },
+  {
+   "case": "replay tampered accepted",
+   "rejected": true,
+   "tail": [
+    "34/35 checks passed"
+   ]
+  },
+  {
+   "case": "receipt digest tampered",
+   "rejected": true,
+   "tail": [
+    "32/35 checks passed"
+   ]
+  },
+  {
+   "case": "commit certificate tampered",
+   "rejected": true,
+   "tail": [
+    "31/35 checks passed"
+   ]
+  },
+  {
+   "case": "head A changed",
+   "rejected": true,
+   "tail": [
+    "33/35 checks passed"
+   ]
+  },
+  {
+   "case": "verdict flipped",
+   "rejected": true,
+   "tail": [
+    "33/35 checks passed"
+   ]
+  },
+  {
+   "case": "prereg edited",
+   "rejected": true,
+   "tail": [
+    "34/35 checks passed"
+   ]
+  },
+  {
+   "case": "headline edited",
+   "rejected": true,
+   "tail": [
+    "34/35 checks passed"
+   ]
+  },
+  {
+   "case": "summary edited",
+   "rejected": true,
+   "tail": [
+    "32/35 checks passed"
+   ]
+  },
+  {
+   "case": "external review obtained",
+   "rejected": true,
+   "tail": [
+    "34/35 checks passed"
+   ]
+  },
+  {
+   "case": "status line removed",
+   "rejected": true,
+   "tail": [
+    "34/35 checks passed"
+   ]
+  },
+  {
+   "case": "file changed after signing",
+   "rejected": true,
+   "tail": [
+    "33/35 checks passed"
+   ]
+  }
+ ]
+}

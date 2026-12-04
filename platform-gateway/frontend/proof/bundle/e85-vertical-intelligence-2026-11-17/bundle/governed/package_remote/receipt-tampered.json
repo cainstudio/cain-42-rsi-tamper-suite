@@ -1,0 +1,325 @@
+{
+ "body": {
+  "action": {
+   "action_type": "create_record",
+   "arguments_digest": "49d472b7b7c2f19209d32fbc335749545a97e0b65d9bb090444b09d2b5809dc9",
+   "capabilities": [
+    "record:create"
+   ],
+   "declared_side_effects": [
+    "row_created"
+   ],
+   "digest": "50b7ca51bdbeba7dad26f5c3a8797a137afacf4c214b6ec531b823966c5501db",
+   "environment": "local",
+   "normalized": {
+    "action_class": "record",
+    "agent_identity": "specialist",
+    "approval_required": [],
+    "causal_chain": [],
+    "data_classification": "INTERNAL",
+    "declared_purpose": "",
+    "evidence_requirements": [],
+    "expected_side_effects": [
+     "row_created"
+    ],
+    "nonce": "609879f8334d2ca89391a550a70b7cac",
+    "normalized_arguments": {
+     "id": "cust-remote-1",
+     "value": "active"
+    },
+    "operation": "create_record",
+    "policy_ref": "",
+    "policy_version": "",
+    "predecessors": [],
+    "principal": "owner@example.org",
+    "requested_capabilities": [
+     "record:create"
+    ],
+    "required_env": "local",
+    "risk_class": "LOW",
+    "schema_version": "cain.action.v1",
+    "session_id": "",
+    "target_resource": "sqlite://e85-replica/records",
+    "target_system": "sqlite",
+    "tenant": "tenant-a",
+    "valid_until": 1794883651.4122071,
+    "workload_identity": ""
+   },
+   "target": {
+    "resource": "sqlite://e85-replica/records",
+    "system": "sqlite"
+   }
+  },
+  "agent": {
+   "build": "e85",
+   "id": "specialist",
+   "pub": "TdHmtvJjrp0aTL078bxndIOIPam2ZTOqvSAAKYS2wu4=",
+   "role": "specialist",
+   "tenant": "tenant-a"
+  },
+  "authorization": {
+   "body": {
+    "action_digest": "50b7ca51bdbeba7dad26f5c3a8797a137afacf4c214b6ec531b823966c5501db",
+    "decided_at": 1794883051.4122071,
+    "decision": "ALLOW",
+    "expires_at": 1794883111.4122071,
+    "grant": {
+     "body": {
+      "action_digest": "50b7ca51bdbeba7dad26f5c3a8797a137afacf4c214b6ec531b823966c5501db",
+      "expires_at": 1794883111.4142869,
+      "grant_id": "grant-0731a86e6803162ae68bd280",
+      "max_uses": 1,
+      "nonce": "d91daabdb062788e7ebf1a6219973bfb",
+      "resource": "sqlite://e85-replica/records",
+      "tenant": "tenant-a"
+     },
+     "digest": "75b641877ec5cf866f2f8dcaca7c4a427e994b4b71f5d0c098a438a1a9202389",
+     "schema": "CAIN42/E84/SINGLE-USE-GRANT/v1",
+     "signature_b64": "e0JI5w7YoKbgYnxSslB4JW//bfkTLXfKMX2obmog4m6+nZgf1pqqM3P49Ga0EkCtwjyBNhb+K3QV5d4xx7u7Ag==",
+     "signer_pub": "9/gJmwQSCfx+06EZCqjpC31BZqnE923nkZlg+qwzPuA="
+    },
+    "nonce": "d91daabdb062788e7ebf1a6219973bfb",
+    "policy_body": {
+     "default": "DENY",
+     "rules": [
+      {
+       "action_class": "record",
+       "capabilities": [
+        "record:create"
+       ],
+       "data_classification": "*",
+       "effect": "ALLOW",
+       "max_delegation_depth": 2,
+       "max_risk": "CRITICAL",
+       "operation": "create_record",
+       "principal": "*",
+       "priority": 10,
+       "require_approval": false,
+       "require_env": "local",
+       "rule_id": "allow-create_record",
+       "target_resource": "sqlite://e85-replica/records",
+       "target_system": "sqlite",
+       "tenant": "tenant-a",
+       "valid_until": 0.0
+      }
+     ],
+     "version": "2026-11-17.e85"
+    },
+    "policy_digest": "ef9d5da630d00343fbf6f00f50c86b08e6ee6ebe1e778454229bf8fbc6c0e5da",
+    "policy_id": "policy-e85",
+    "policy_version": "2026-11-17.e85",
+    "reason": "ALLOW",
+    "tenant": "tenant-a"
+   },
+   "digest": "2c5e8e6985f6e1b7c72fa0b92c9756512cc843caf434eb71406fc3d5631d273d",
+   "signature_b64": "Kp0LxPCP3k6g/6UeVUocqUiJWAP28YVpBJI8cEt++zXv0ZrglmdTZnSUNnTq3exXbiBm1SLAhZMX3+v3PrD+Bg==",
+   "signer_pub": "9/gJmwQSCfx+06EZCqjpC31BZqnE923nkZlg+qwzPuA="
+  },
+  "consensus": {
+   "reason": "local authority path; no consensus certificate is claimed",
+   "used": false
+  },
+  "delegation": {
+   "chain": [
+    {
+     "audience": "tenant-a",
+     "child_agent": "specialist",
+     "depth": 1,
+     "expires_at": 1794886651.4115655,
+     "grant_id": "grant-8a36cac42a47af01c52cc632",
+     "issued_at": 1794883051.4115655,
+     "nonce": "47fd8092b62deef917f71191cd895e05",
+     "parent_agent": "commander",
+     "parent_credential_digest": "cred-commander",
+     "parent_grant_id": "",
+     "resources": [
+      "sqlite://e85-replica/records"
+     ],
+     "schema": "cain61.delegation.v1",
+     "scope": [
+      "record:create"
+     ],
+     "signature_b64": "CuXFF0dtosHii+r/1+pSMQBOnYajfTgJLLudiu2Sb49R8av34UM99ouUEuK+IeOFL7//M4ZiTDA4cA+p2AinCw==",
+     "signer_pub": "edEtqCKpF5pEZmWJZABesbgZrU/el9QVq1hHzuSTNm0="
+    }
+   ],
+   "revoked": [],
+   "root": {
+    "agent": "commander",
+    "credential_digest": "cred-commander",
+    "expires_at": 1794886711.4115574,
+    "pub": "edEtqCKpF5pEZmWJZABesbgZrU/el9QVq1hHzuSTNm0=",
+    "resources": [
+     "sqlite://e85-replica/records"
+    ],
+    "scope": [
+     "record:create"
+    ]
+   }
+  },
+  "effect": {
+   "body": {
+    "authoritative": true,
+    "detail": "authoritative read-back",
+    "duplicate": false,
+    "observation_digest": "0000000000000000000000000000000000000000000000000000000000000000",
+    "observed_at": 1794883051.4431822,
+    "record_id": "cust-remote-1",
+    "resource": "sqlite://e85-replica/records",
+    "state": "EFFECT_VERIFIED",
+    "tenant": "tenant-a"
+   },
+   "digest": "baf6bf09f71fd61d172fac8911449560aa87d517ca89403ae73c9e2a432909d0",
+   "signature_b64": "9/O5qI+QJqsw/+7IMqi7rm0GWLavupoEj3VwniruHYxs8+mysSSA891xZfaOvDVHw9UYH9n0owZWBBHj6VtYAw==",
+   "signer_pub": "/dzTV6APE+P931YaNYDKO6f6/8LqKEyd16KgYQoLIkI="
+  },
+  "enforcement": {
+   "body": {
+    "action_digest": "50b7ca51bdbeba7dad26f5c3a8797a137afacf4c214b6ec531b823966c5501db",
+    "attempt_id": "att-4b543ccc9c4d9357ff50",
+    "decision": "ALLOW",
+    "enforced_at": 1794883051.4153676,
+    "grant_id": "grant-0731a86e6803162ae68bd280",
+    "instance": "mcpgate-e85-dev",
+    "nonce": "d91daabdb062788e7ebf1a6219973bfb",
+    "reason": "EXACT_REQUEST_MATCHES_GRANT",
+    "resource": "sqlite://e85-replica/records",
+    "tenant": "tenant-a"
+   },
+   "digest": "d2f729316322a05e42272bfbd66a4c8c2e9f49b532c3046940c6973d8d6105a3",
+   "signature_b64": "dXLrv0jdMkmRteJnLV4eDu0neBkD4YN4S79tIPGmaOU2twaL0RQBiy30qpWW9wGrUUiDZlBnnLSJyD0fBLiABg==",
+   "signer_pub": "WpbWeOLAcvzmgMONoqGG0zHqbP5Qx5eW+XU4QoQjawY="
+  },
+  "execution": {
+   "body": {
+    "action_digest": "50b7ca51bdbeba7dad26f5c3a8797a137afacf4c214b6ec531b823966c5501db",
+    "attempts": 1,
+    "completed_at": 1794883051.47,
+    "environment": "REMOTE_HOST_SAME_ADMIN",
+    "execution_id": "exec-86750ebff8117a89",
+    "executor": "e85-executor",
+    "exit_code": 0,
+    "idempotency_key": "idem-f840b7844b25fa6c94a3a957",
+    "output_digest": "55823983449f134b91e4c807babd0ab907c1aa7fa69b7dcfcafb6acf684d3557",
+    "provider_ref": "sqlite://e85-replica/records",
+    "started_at": 1794883051.4164586,
+    "status": "SUCCESS",
+    "tenant": "tenant-a"
+   },
+   "digest": "030a730467280cab63660b4cb3aed59d7d5b14d515d688aefee13ac2c3028165",
+   "signature_b64": "Xg2uW64z8cYnd0qKIwwg6Jsu27lTVJywxcfDrcSj9g2LOThWaE8AN/nnnBafPqwESahqSLzgCJ345uSjKheRDg==",
+   "signer_pub": "7zMR56b/Rxw9LejtztkTTOXUL8Fth6FQNgKKopxhu1k="
+  },
+  "log": {
+   "checkpoint": {
+    "body": {
+     "at": 1794883051.4712727,
+     "origin": "cain.receipt.log/tenant-a",
+     "root_b64": "vWQO5GVf2aOR9cuSnR3S0WqgDuitPN7XbDmcVu7WNag=",
+     "size": 2
+    },
+    "cosignatures": [
+     {
+      "body": {
+       "at": 1794883051.4720235,
+       "classification": "SIMULATED_LOCAL",
+       "origin": "cain.receipt.log/tenant-a",
+       "root_b64": "vWQO5GVf2aOR9cuSnR3S0WqgDuitPN7XbDmcVu7WNag=",
+       "size": 2,
+       "witness": "operator-witness-e85"
+      },
+      "classification": "SIMULATED_LOCAL",
+      "digest": "fda1243d1104a8361361cd6288ac016b4534ba5ad292f44474ab288ba449a063",
+      "signature_b64": "Qc+o60ltIvqJPGLlwU09j3UB2ZPI4ACeikBugJ0oF1IVxgt6fpv0X/2mg7I5L7VefAN5uVb1P2IWbQdW5580Cw==",
+      "signer_pub": "Q5TNU+dJuAHIDyJS8l7UA0ndKuIppzS2Nb/KD1SvMWQ="
+     }
+    ],
+    "digest": "a0050c2af927f1f29f529fe5fbbebdb175000bc83c06bccb91ea6f2f0271d0f7",
+    "signature_b64": "PxYEqGAyFyfrCsqS6nKVgZdHkBUQNJRsmMSQpoWardQXiSgCPQ91YEi3D2z32L7jQVqU0L0Xm0P0q3dkfnblCg==",
+    "signer_pub": "/MgS/V+CpfgmDA6ub+PYuyaEA1qhp+E5v5TYpamLKDQ="
+   },
+   "checkpoints": [
+    {
+     "body": {
+      "at": 1794883051.4712727,
+      "origin": "cain.receipt.log/tenant-a",
+      "root_b64": "vWQO5GVf2aOR9cuSnR3S0WqgDuitPN7XbDmcVu7WNag=",
+      "size": 2
+     },
+     "cosignatures": [
+      {
+       "body": {
+        "at": 1794883051.4720235,
+        "classification": "SIMULATED_LOCAL",
+        "origin": "cain.receipt.log/tenant-a",
+        "root_b64": "vWQO5GVf2aOR9cuSnR3S0WqgDuitPN7XbDmcVu7WNag=",
+        "size": 2,
+        "witness": "operator-witness-e85"
+       },
+       "classification": "SIMULATED_LOCAL",
+       "digest": "fda1243d1104a8361361cd6288ac016b4534ba5ad292f44474ab288ba449a063",
+       "signature_b64": "Qc+o60ltIvqJPGLlwU09j3UB2ZPI4ACeikBugJ0oF1IVxgt6fpv0X/2mg7I5L7VefAN5uVb1P2IWbQdW5580Cw==",
+       "signer_pub": "Q5TNU+dJuAHIDyJS8l7UA0ndKuIppzS2Nb/KD1SvMWQ="
+      }
+     ],
+     "digest": "a0050c2af927f1f29f529fe5fbbebdb175000bc83c06bccb91ea6f2f0271d0f7",
+     "signature_b64": "PxYEqGAyFyfrCsqS6nKVgZdHkBUQNJRsmMSQpoWardQXiSgCPQ91YEi3D2z32L7jQVqU0L0Xm0P0q3dkfnblCg==",
+     "signer_pub": "/MgS/V+CpfgmDA6ub+PYuyaEA1qhp+E5v5TYpamLKDQ="
+    }
+   ],
+   "inclusion_proof": [
+    "EEOmTH9oZuUpY+neCwV1vgC1SbiKYqwEWp0mFrogsSw="
+   ],
+   "leaf_data_digest": "71c98dd43108ed82e9ca5a260473e713ebc2c9decc08dbcde608da8eb193ea46",
+   "leaf_hash": "dnkrRreh2KqTbjHiVf1JG4LMQFsLAVAstJT3LhmVg5g=",
+   "leaf_index": 1,
+   "origin": "cain.receipt.log/tenant-a",
+   "tree_root_b64": "vWQO5GVf2aOR9cuSnR3S0WqgDuitPN7XbDmcVu7WNag=",
+   "tree_size": 2
+  },
+  "principal": {
+   "auth_method": "dev",
+   "id": "owner@example.org",
+   "org": "org-dev",
+   "type": "human"
+  },
+  "receipt": {
+   "action_id": "act-50b7ca51bdbeba7dad26",
+   "completed_at": 1794883051.47,
+   "correlation_id": "m-dev",
+   "execution_at": 1794883051.4164586,
+   "idempotency_key": "idem-f840b7844b25fa6c94a3a957",
+   "issued_at": 1794883051.4704895,
+   "receipt_id": "rcpt-cd9bbdc7fffca9c8c08c4ada1b",
+   "status": "COMPLETED",
+   "tenant": "tenant-a"
+  },
+  "schema": "cain.receipt.v1",
+  "verification": {
+   "missing": [],
+   "profile": "E84/v1",
+   "required": [
+    "authorization",
+    "enforcement",
+    "execution",
+    "effect",
+    "log"
+   ],
+   "trust_assumptions": [
+    "pinned issuer/log/witness/enforcement/executor/resource keys",
+    "a local SQLite resource is authoritative for THIS test only",
+    "no independent organization has cosigned this receipt"
+   ],
+   "warnings": [
+    "resource_class=REMOTE_HOST_SAME_ADMIN"
+   ],
+   "witness_classification": "SIMULATED_LOCAL"
+  }
+ },
+ "core_digest": "71c98dd43108ed82e9ca5a260473e713ebc2c9decc08dbcde608da8eb193ea46",
+ "digest": "a64bd4f3ac541d9e219a4d6fad31fd25dd7ba6a8d11b9de73af3db509879d683",
+ "receipt_id": "rcpt-cd9bbdc7fffca9c8c08c4ada1b",
+ "schema": "cain.receipt.v1",
+ "signature_b64": "PlwVniIfAGyX5IH2XtGV22eCp1OKH3G7AfqSJpNguIEfcVHSh2qHb8wXpGcyehay16xX3xlrU8uePM7+sOR4CA==",
+ "signer_pub": "gSAX4E1xZF5czBHws+9tSoi3g6xf5iP4VEx03V4alX4="
+}

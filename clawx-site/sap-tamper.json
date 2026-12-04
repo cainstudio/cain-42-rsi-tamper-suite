@@ -1,0 +1,67 @@
+{
+ "schema": "cain42.sap.tamper.v1",
+ "count": 12,
+ "rejected": 12,
+ "results": [
+  {
+   "mutation": "verdict",
+   "rejected": true,
+   "tail": "332/333 checks passed"
+  },
+  {
+   "mutation": "h1",
+   "rejected": true,
+   "tail": "332/333 checks passed"
+  },
+  {
+   "mutation": "h2",
+   "rejected": true,
+   "tail": "330/333 checks passed"
+  },
+  {
+   "mutation": "trust_null",
+   "rejected": true,
+   "tail": "331/333 checks passed"
+  },
+  {
+   "mutation": "approvals",
+   "rejected": true,
+   "tail": "332/333 checks passed"
+  },
+  {
+   "mutation": "fresh_null",
+   "rejected": true,
+   "tail": "332/333 checks passed"
+  },
+  {
+   "mutation": "oracle",
+   "rejected": true,
+   "tail": "332/333 checks passed"
+  },
+  {
+   "mutation": "world",
+   "rejected": true,
+   "tail": "332/333 checks passed"
+  },
+  {
+   "mutation": "memory_count",
+   "rejected": true,
+   "tail": "332/333 checks passed"
+  },
+  {
+   "mutation": "memory_value",
+   "rejected": true,
+   "tail": ""
+  },
+  {
+   "mutation": "memory_hash",
+   "rejected": true,
+   "tail": "332/333 checks passed"
+  },
+  {
+   "mutation": "salt",
+   "rejected": true,
+   "tail": "242/333 checks passed"
+  }
+ ]
+}

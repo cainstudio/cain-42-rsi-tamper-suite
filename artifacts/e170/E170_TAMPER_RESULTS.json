@@ -1,0 +1,75 @@
+{
+ "fixtures": {
+  "quality_inflated": {
+   "rejected": true,
+   "failed_checks": [
+    "manifest_file_hashes",
+    "rows_rescored_from_answer_key"
+   ]
+  },
+  "choice_swapped": {
+   "rejected": true,
+   "failed_checks": [
+    "manifest_file_hashes",
+    "rows_rescored_from_answer_key"
+   ]
+  },
+  "budget_exceeded": {
+   "rejected": true,
+   "failed_checks": [
+    "manifest_file_hashes",
+    "oracle_budget_respected"
+   ]
+  },
+  "theta_star_swapped": {
+   "rejected": true,
+   "failed_checks": [
+    "manifest_file_hashes",
+    "theta_star_is_the_selected_policy"
+   ]
+  },
+  "row_deleted": {
+   "rejected": true,
+   "failed_checks": [
+    "manifest_file_hashes"
+   ]
+  },
+  "answer_key_edited": {
+   "rejected": true,
+   "failed_checks": [
+    "manifest_file_hashes",
+    "rows_rescored_from_answer_key"
+   ]
+  },
+  "stat_inflated": {
+   "rejected": true,
+   "failed_checks": [
+    "manifest_file_hashes",
+    "recomputed_H1"
+   ]
+  },
+  "prereg_edited": {
+   "rejected": true,
+   "failed_checks": [
+    "manifest_file_hashes",
+    "preregistration_hash"
+   ]
+  },
+  "resigned_without_key": {
+   "rejected": true,
+   "failed_checks": [
+    "ed25519_signature",
+    "rows_rescored_from_answer_key"
+   ]
+  },
+  "source_smuggled": {
+   "rejected": true,
+   "failed_checks": [
+    "no_unlisted_files"
+   ]
+  }
+ },
+ "all_rejected": true,
+ "untampered_passes": true,
+ "n": 10
+}

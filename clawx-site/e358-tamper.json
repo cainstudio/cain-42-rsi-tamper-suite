@@ -1,0 +1,97 @@
+{
+ "schema": "cain42.e358.tamper.v1",
+ "count": 18,
+ "rejected": 18,
+ "results": [
+  {
+   "mutation": "verdict -> NOT_SUPPORTED",
+   "rejected": true,
+   "output": "E358 offline verification: 617/618 checks passed\nFAIL: verdict:"
+  },
+  {
+   "mutation": "one latency row changed",
+   "rejected": true,
+   "output": "E358 offline verification: 616/618 checks passed\nFAIL: primary/T2_K2/w0 single mean: \nFAIL: instance chain:"
+  },
+  {
+   "mutation": "certificate size changed",
+   "rejected": true,
+   "output": "cert rows distinct: \nFAIL: primary/T2_K2/w1 R == 256 - m: \nFAIL: primary/T2_K2/w1 cert rows caught in round 1: \nFAIL: primary/T2_K2/w1 frontier cost at 8: \nFAIL: instance chain: \nFAIL: summary mean m:"
+  },
+  {
+   "mutation": "R changed",
+   "rejected": true,
+   "output": "E358 offline verification: 614/618 checks passed\nFAIL: primary/T2_K2/w2 R == 256 - m: \nFAIL: primary/T2_K2/w2 hidden mean: \nFAIL: primary/T2_K2/w2 lease probability: \nFAIL: instance chain:"
+  },
+  {
+   "mutation": "cycle changed",
+   "rejected": true,
+   "output": "E358 offline verification: 615/618 checks passed\nFAIL: primary/T2_K2/w3 cycle: \nFAIL: instance chain: \nFAIL: H2 primary:"
+  },
+  {
+   "mutation": "lease probability changed",
+   "rejected": true,
+   "output": "E358 offline verification: 616/618 checks passed\nFAIL: primary/T2_K2/w4 lease probability: \nFAIL: instance chain:"
+  },
+  {
+   "mutation": "hidden mean changed",
+   "rejected": true,
+   "output": "E358 offline verification: 616/618 checks passed\nFAIL: primary/T2_K2/w5 hidden mean: \nFAIL: instance chain:"
+  },
+  {
+   "mutation": "frontier ratio changed",
+   "rejected": true,
+   "output": "E358 offline verification: 616/618 checks passed\nFAIL: instance chain: \nFAIL: H5 primary:"
+  },
+  {
+   "mutation": "H1 verdict changed",
+   "rejected": true,
+   "output": "E358 offline verification: 617/618 checks passed\nFAIL: reported H1_in_class_round1:"
+  },
+  {
+   "mutation": "H6 verdict changed",
+   "rejected": true,
+   "output": "E358 offline verification: 617/618 checks passed\nFAIL: reported H6_replication:"
+  },
+  {
+   "mutation": "chain hash changed",
+   "rejected": true,
+   "output": "E358 offline verification: 617/618 checks passed\nFAIL: instance chain:"
+  },
+  {
+   "mutation": "class_sound changed",
+   "rejected": true,
+   "output": "E358 offline verification: 614/618 checks passed\nFAIL: primary/T3_K3/w1 class sound: \nFAIL: primary/T3_K3/w1 in class round 1: \nFAIL: instance chain: \nFAIL: H1 primary:"
+  },
+  {
+   "mutation": "pair histogram changed",
+   "rejected": true,
+   "output": "E358 offline verification: 615/618 checks passed\nFAIL: primary/T3_K3/w2 pair histogram total: \nFAIL: primary/T3_K3/w2 pair mean: \nFAIL: instance chain:"
+  },
+  {
+   "mutation": "summary mean_m changed",
+   "rejected": true,
+   "output": "E358 offline verification: 617/618 checks passed\nFAIL: summary mean m:"
+  },
+  {
+   "mutation": "summary guarantee changed",
+   "rejected": true,
+   "output": "E358 offline verification: 617/618 checks passed\nFAIL: summary single guarantee:"
+  },
+  {
+   "mutation": "replication verdict changed",
+   "rejected": true,
+   "output": "E358 offline verification: 617/618 checks passed\nFAIL: replication verdict:"
+  },
+  {
+   "mutation": "salt revealed changed",
+   "rejected": true,
+   "output": "E358 offline verification: 617/618 checks passed\nFAIL: salt primary commitment:"
+  },
+  {
+   "mutation": "signed headline changed",
+   "rejected": true,
+   "output": "E358 offline verification: 617/618 checks passed\nFAIL: manifest signature:"
+  }
+ ]
+}

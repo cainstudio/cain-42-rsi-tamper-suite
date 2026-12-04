@@ -1,0 +1,103 @@
+{
+ "schema": "cain42.e419s.tamper.v1",
+ "count": 12,
+ "rejected": 12,
+ "results": [
+  {
+   "case": "memory entry value altered",
+   "exit": 1,
+   "rejected": true,
+   "last": [
+    "35/37 checks passed"
+   ]
+  },
+  {
+   "case": "memory entry deleted",
+   "exit": 1,
+   "rejected": true,
+   "last": [
+    "35/37 checks passed"
+   ]
+  },
+  {
+   "case": "sealed solved count altered",
+   "exit": 1,
+   "rejected": true,
+   "last": [
+    "35/37 checks passed"
+   ]
+  },
+  {
+   "case": "stored library macro removed",
+   "exit": 1,
+   "rejected": true,
+   "last": [
+    "34/37 checks passed"
+   ]
+  },
+  {
+   "case": "verdict flipped",
+   "exit": 1,
+   "rejected": true,
+   "last": [
+    "35/37 checks passed"
+   ]
+  },
+  {
+   "case": "one hypothesis flipped",
+   "exit": 1,
+   "rejected": true,
+   "last": [
+    "35/37 checks passed"
+   ]
+  },
+  {
+   "case": "salt altered",
+   "exit": 1,
+   "rejected": true,
+   "last": [
+    "31/37 checks passed"
+   ]
+  },
+  {
+   "case": "prereg altered",
+   "exit": 1,
+   "rejected": true,
+   "last": [
+    "35/37 checks passed"
+   ]
+  },
+  {
+   "case": "unlisted file added",
+   "exit": 1,
+   "rejected": true,
+   "last": [
+    "36/37 checks passed"
+   ]
+  },
+  {
+   "case": "nodedup library claim altered",
+   "exit": 1,
+   "rejected": true,
+   "last": [
+    "34/37 checks passed"
+   ]
+  },
+  {
+   "case": "re-signed verdict flip",
+   "exit": 1,
+   "rejected": true,
+   "last": [
+    "36/37 checks passed"
+   ]
+  },
+  {
+   "case": "re-signed sealed count",
+   "exit": 1,
+   "rejected": true,
+   "last": [
+    "36/37 checks passed"
+   ]
+  }
+ ]
+}

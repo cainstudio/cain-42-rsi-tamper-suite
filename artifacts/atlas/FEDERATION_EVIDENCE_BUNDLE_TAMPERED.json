@@ -1,0 +1,554 @@
+{
+ "chain_problems": [],
+ "envelope_domain": "CAIN42/ATLAS-FEDERATION-ENVELOPE/v1",
+ "events": [
+  {
+   "body": {
+    "at": 1791460084.6246512,
+    "kind": "TRANSACTION_AUTHORIZED",
+    "payload": {
+     "assurance_level": "A5_CONTINUOUSLY_ASSURED",
+     "counterparty": "orgA",
+     "digest": "03ee0c4edf0433c1a4d82f0d25ff723d82854e7c219fb57573b105cfee2faf35",
+     "tampered": true,
+     "transaction_id": "tx-demo"
+    },
+    "prev": "GENESIS",
+    "subject": "agent:a",
+    "tenant": "tenantB"
+   },
+   "digest": "343352a84146fcf7de09deb11151e85c1f2c791100aba50cbb07bb1a9667736e",
+   "signature": "YEuwudA2EKHmx6CitxopNtVDt+qJ4CnKLMBplbvOYdUrLKiLd/gLcSciGDPYSpgDQbAMI37SwvAF9KCooxpFCQ=="
+  },
+  {
+   "body": {
+    "at": 1791460084.6246512,
+    "kind": "EFFECT_OBSERVED",
+    "payload": {
+     "observed": {
+      "arguments_digest": "03ee0c4edf0433c1a4d82f0d25ff723d82854e7c219fb57573b105cfee2faf35",
+      "post_state": "doc:1:written",
+      "target": "doc:1"
+     },
+     "transaction_id": "tx-demo"
+    },
+    "prev": "343352a84146fcf7de09deb11151e85c1f2c791100aba50cbb07bb1a9667736e",
+    "subject": "agent:a",
+    "tenant": "tenantB"
+   },
+   "digest": "ffd83ff68986fd0b896a757322144f9539b5fb640250db7ff69bbd777b8acc6d",
+   "signature": "PK38Tq6ZOh3gZG6YZMu+EsnsGWS3iNmdwnGHwbqUlw22FN90aztx0U73HIlYGchPbgXje3yHwIB+2qkhRmcaDQ=="
+  },
+  {
+   "body": {
+    "at": 1791460084.6246512,
+    "kind": "EFFECT_VERIFIED",
+    "payload": {
+     "receipt_digest": "78a3e8ca184e0fa8a75006d49e8676b4de899d9790156c1dd2e069617da0c8a7",
+     "transaction_id": "tx-demo",
+     "verdict": "EXACT_MATCH"
+    },
+    "prev": "ffd83ff68986fd0b896a757322144f9539b5fb640250db7ff69bbd777b8acc6d",
+    "subject": "agent:a",
+    "tenant": "tenantB"
+   },
+   "digest": "0e0f12d52e1f680658a8cd89b3c453b3a456e5a5dae3aae2916a5cca07929a2b",
+   "signature": "7JmVV74NAbvXOjmdWkF+QT29UZwi5A5h4GuiHEUcw6AfhSaQd8FD+X3mf1a9cif8/k4kJdsBqjG5wZdoANX8Aw=="
+  },
+  {
+   "body": {
+    "at": 1791460084.6246512,
+    "kind": "ASSURANCE_UPDATED",
+    "payload": {
+     "assurance_after": "A5_CONTINUOUSLY_ASSURED",
+     "assurance_before": "A5_CONTINUOUSLY_ASSURED"
+    },
+    "prev": "0e0f12d52e1f680658a8cd89b3c453b3a456e5a5dae3aae2916a5cca07929a2b",
+    "subject": "agent:a",
+    "tenant": "tenantB"
+   },
+   "digest": "e7b9a93f7436ab01e3389d5bbc81877c95b4ffc0382a269042ce392e9a603a6b",
+   "signature": "rZWjfLhDRfjg+HNlDGuPNYfuu+Du4dY3ZhK529STzlATxbo3ITyM2134/sxS8Mw97sPVyCrNEVAgCiukcbbMDQ=="
+  },
+  {
+   "body": {
+    "at": 1791460084.6246512,
+    "kind": "ASSURANCE_DECISION",
+    "payload": {
+     "assurance_level": "A5_CONTINUOUSLY_ASSURED",
+     "counterparty": "orgA",
+     "decision": "AUTHORIZE",
+     "transaction_id": "tx-demo"
+    },
+    "prev": "e7b9a93f7436ab01e3389d5bbc81877c95b4ffc0382a269042ce392e9a603a6b",
+    "subject": "agent:a",
+    "tenant": "tenantB"
+   },
+   "digest": "dba925b67370c09db4c2509f8fb5448066c577b8e00e7d6732c7f9db6e0822e5",
+   "signature": "zbdnV82IM43zYUltvCAT6x7j1fdq07Sl0tIa9DdHEWLst40FgprZYm0XQfJvJBZ8ziHC8NpUx+m05G33hzcVAQ=="
+  }
+ ],
+ "generated_at": 1791460084.6215014,
+ "grants_authority": false,
+ "ledger_domain": "CAIN42/LEGION-AUTHORITY-EVENT/v1",
+ "ledger_signer_pub": "PkmIIJcKshWwRn5/otvvQi7EY4N4Phfuv46pGtjTNvI=",
+ "objects": [],
+ "schema": "CAIN42/ATLAS-FEDERATION-EVIDENCE-BUNDLE/v1",
+ "session": {
+  "assurance_after": "A5_CONTINUOUSLY_ASSURED",
+  "assurance_before": "A5_CONTINUOUSLY_ASSURED",
+  "counterparty": "orgA",
+  "decision": "AUTHORIZE",
+  "effect": {
+   "executed": true,
+   "observed": {
+    "arguments_digest": "03ee0c4edf0433c1a4d82f0d25ff723d82854e7c219fb57573b105cfee2faf35",
+    "post_state": "doc:1:written",
+    "target": "doc:1"
+   },
+   "receipt": {
+    "body": {
+     "compensation": {},
+     "contract_body": {
+      "action": "write_document",
+      "agent": "agent:a",
+      "allowed_variance": {},
+      "arguments_digest": "03ee0c4edf0433c1a4d82f0d25ff723d82854e7c219fb57573b105cfee2faf35",
+      "authority_digest": "",
+      "compensation": "",
+      "consequence_envelope": "",
+      "decision": "ALLOW",
+      "delegation_chain": [],
+      "effect_id": "eff-demo",
+      "environment_digest": "",
+      "evidence_quorum": 1,
+      "expected_post_state": "doc:1:written",
+      "expected_pre_state": "",
+      "expiration": 0.0,
+      "idempotency_key": "tx-demo",
+      "intent": "write doc",
+      "lineage": "",
+      "model": "",
+      "nonce": "ec-demo",
+      "policy_version": "",
+      "principal": "human:rootA",
+      "required_evidence": [],
+      "resource_budget": {},
+      "reversibility": "R2",
+      "runtime": "",
+      "target": "doc:1",
+      "time_window": [
+       0.0,
+       0.0
+      ],
+      "world_state_version": ""
+     },
+     "contract_hash": "5a67860392c42ff71521f4596d7d2688d7ac7696061b37289b99007de5013b95",
+     "effect_id": "eff-demo",
+     "evidence": [
+      "fac3c53b07ddd5b544624bf110c9f32b0f77701b6e2971f8c4e3b2eea091529c"
+     ],
+     "finalization_state": "FINALIZED_STATE",
+     "incident": false,
+     "observed": {
+      "arguments_digest": "03ee0c4edf0433c1a4d82f0d25ff723d82854e7c219fb57573b105cfee2faf35",
+      "post_state": "doc:1:written",
+      "target": "doc:1"
+     },
+     "receipt_domain": "cain.ironclad.receipt.v1",
+     "timestamps": {
+      "observed_at": 1791460084.6246512
+     },
+     "verification": {
+      "grants_authority": false,
+      "verdict": "EXACT_MATCH"
+     }
+    },
+    "digest": "78a3e8ca184e0fa8a75006d49e8676b4de899d9790156c1dd2e069617da0c8a7",
+    "signature": "PX0mdbLyUTtdpj6jNushLps2WpBhfWrssEC71kCwdUKsr1+I+67/b47DsY9wlO3O/xb/H+JyYmBAWpFwFg10AA==",
+    "signer_pub": "PkmIIJcKshWwRn5/otvvQi7EY4N4Phfuv46pGtjTNvI="
+   },
+   "verdict": "EXACT_MATCH",
+   "verified": true
+  },
+  "grants_authority": false,
+  "ledger_events": 5,
+  "negotiation": {
+   "decision": "ALLOW",
+   "grants_authority": false,
+   "local_policy_authoritative": true,
+   "provided_level": "A5_CONTINUOUSLY_ASSURED",
+   "reasons": [],
+   "required_level": "A3_EXECUTION_PATH_VERIFIED"
+  },
+  "pipeline": {
+   "agent": "agent:a",
+   "decision": "ALLOW",
+   "denied_by": null,
+   "grants_authority": false,
+   "hash": "e07029efdb6af346fd215ac1cba98601972851514c16d9c6aeecda6069f9b420",
+   "prev_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+   "reason": "PIPELINE_ALLOW",
+   "schema": "CAIN42/CONTINUUM-HOSTED-PIPELINE/v1",
+   "stages": [
+    {
+     "decision": "ABSTAIN",
+     "reason": "NO_GOVERNED_CONTEXT",
+     "stage": "consequence_certificate"
+    },
+    {
+     "decision": "ABSTAIN",
+     "reason": "NO_NONCE",
+     "stage": "replay_envelope"
+    },
+    {
+     "decision": "ABSTAIN",
+     "reason": "NO_ENVELOPE",
+     "stage": "autonomy_envelope"
+    },
+    {
+     "decision": "ABSTAIN",
+     "reason": "NO_BUDGET",
+     "stage": "authority_budget"
+    },
+    {
+     "decision": "ABSTAIN",
+     "reason": "NO_DRIFT_BASELINE",
+     "stage": "authority_drift"
+    },
+    {
+     "decision": "ABSTAIN",
+     "reason": "NO_QUORUM_POLICY",
+     "stage": "threshold_authority"
+    },
+    {
+     "decision": "ABSTAIN",
+     "reason": "NO_PROVENANCE",
+     "stage": "supply_chain"
+    },
+    {
+     "decision": "ABSTAIN",
+     "reason": "NOT_SELF_MODIFICATION",
+     "stage": "source_evolution"
+    },
+    {
+     "decision": "ABSTAIN",
+     "reason": "NO_SIM_AUTHORITY_CLAIM",
+     "stage": "world_model_firewall"
+    },
+    {
+     "decision": "ABSTAIN",
+     "reason": "NOT_PHYSICAL",
+     "stage": "physical_gate"
+    },
+    {
+     "decision": "ABSTAIN",
+     "reason": "ATTESTATION_NOT_REQUIRED",
+     "stage": "attestation"
+    },
+    {
+     "decision": "ABSTAIN",
+     "reason": "NO_ECONOMIC_POLICY",
+     "stage": "economic_risk"
+    },
+    {
+     "decision": "ABSTAIN",
+     "reason": "NO_FORK_POLICY",
+     "stage": "fork_detector"
+    },
+    {
+     "decision": "ABSTAIN",
+     "reason": "NO_EVIDENCE_CLAIM",
+     "stage": "evidence_grade"
+    },
+    {
+     "decision": "ABSTAIN",
+     "reason": "NO_PASSPORT_POLICY",
+     "stage": "capability_passport"
+    },
+    {
+     "decision": "ABSTAIN",
+     "reason": "NO_PROVENANCE_CHAIN",
+     "stage": "provenance_continuity"
+    },
+    {
+     "decision": "ABSTAIN",
+     "reason": "NO_DELEGATION_CHAIN",
+     "stage": "cross_agent_continuity"
+    },
+    {
+     "decision": "ABSTAIN",
+     "reason": "NO_TRANSITION_RECEIPT",
+     "stage": "state_transition_receipt"
+    },
+    {
+     "decision": "ABSTAIN",
+     "reason": "NO_CAPABILITY_SET",
+     "stage": "emergent_authority"
+    },
+    {
+     "decision": "ABSTAIN",
+     "reason": "NO_ENVIRONMENT_IDENTITY",
+     "stage": "world_state_ledger"
+    },
+    {
+     "decision": "ABSTAIN",
+     "reason": "NO_AUTHORITY_LEDGER_POLICY",
+     "stage": "authority_ledger"
+    },
+    {
+     "decision": "ABSTAIN",
+     "reason": "NO_COUNTERFACTUAL_POLICY",
+     "stage": "counterfactual_authority"
+    },
+    {
+     "decision": "ABSTAIN",
+     "reason": "NO_POLICY_SOURCES",
+     "stage": "policy_compiler"
+    },
+    {
+     "decision": "ABSTAIN",
+     "reason": "NO_A2A_DELEGATION",
+     "stage": "a2a_handshake"
+    },
+    {
+     "decision": "ABSTAIN",
+     "reason": "NO_SKILL_RECORD",
+     "stage": "skill_trust"
+    },
+    {
+     "decision": "ABSTAIN",
+     "reason": "NO_MEMORY_CONTEXT",
+     "stage": "memory_continuity"
+    },
+    {
+     "decision": "ABSTAIN",
+     "reason": "NO_SKILL_RECEIPT",
+     "stage": "skill_continuity"
+    },
+    {
+     "decision": "ABSTAIN",
+     "reason": "NO_AUTHORITY_LINEAGE",
+     "stage": "authority_lineage"
+    },
+    {
+     "decision": "ABSTAIN",
+     "reason": "NO_AGENT_STATE_CHANGE",
+     "stage": "authority_continuity"
+    },
+    {
+     "decision": "ABSTAIN",
+     "reason": "NO_ACTION_RECORD",
+     "stage": "proof_graph"
+    },
+    {
+     "decision": "ABSTAIN",
+     "reason": "NO_RUNTIME_BUS_POLICY",
+     "stage": "runtime_bus"
+    },
+    {
+     "decision": "ABSTAIN",
+     "reason": "NO_TRANSACTION",
+     "stage": "transaction_envelope"
+    },
+    {
+     "decision": "ABSTAIN",
+     "reason": "NO_GOVERNED_TOOL_POLICY",
+     "stage": "governed_tool_adapter"
+    },
+    {
+     "decision": "ABSTAIN",
+     "reason": "NO_COMMIT_RECEIPT",
+     "stage": "commit_time_gate"
+    },
+    {
+     "decision": "ABSTAIN",
+     "reason": "NO_EVOLUTION",
+     "stage": "evolution_continuity"
+    },
+    {
+     "decision": "ABSTAIN",
+     "reason": "NO_CAPABILITY_DELTA",
+     "stage": "capability_authority"
+    },
+    {
+     "decision": "ABSTAIN",
+     "reason": "NO_POPULATION",
+     "stage": "population_authority"
+    },
+    {
+     "decision": "ABSTAIN",
+     "reason": "NO_COLLECTIVE_EVIDENCE",
+     "stage": "evidence_independence"
+    },
+    {
+     "decision": "ALLOW",
+     "reason": "EFFECT_BOUND",
+     "stage": "effect_contract"
+    },
+    {
+     "decision": "ABSTAIN",
+     "reason": "NO_EFFECT_FINALIZE",
+     "stage": "effect_verification"
+    },
+    {
+     "decision": "ABSTAIN",
+     "reason": "NO_ASSURANCE_LEASE",
+     "stage": "assurance_lease"
+    },
+    {
+     "decision": "ABSTAIN",
+     "reason": "NO_BEHAVIORAL_ENVELOPE",
+     "stage": "behavioral_envelope"
+    },
+    {
+     "decision": "ABSTAIN",
+     "reason": "NO_REAUTHORIZATION_SIGNAL",
+     "stage": "continuous_reauthorization"
+    },
+    {
+     "decision": "ABSTAIN",
+     "reason": "NO_ASSURANCE_CERTIFICATE",
+     "stage": "assurance_certificate"
+    },
+    {
+     "decision": "ABSTAIN",
+     "reason": "NO_MEMORY_AUTHORITY",
+     "stage": "memory_authority"
+    },
+    {
+     "decision": "ABSTAIN",
+     "reason": "NO_VERIFIER_VOTES",
+     "stage": "independent_verification"
+    },
+    {
+     "decision": "ABSTAIN",
+     "reason": "NO_EVOLUTION_DELTA",
+     "stage": "evolution_authority"
+    },
+    {
+     "decision": "ABSTAIN",
+     "reason": "NO_WORLD_STATE_CLASS",
+     "stage": "world_model_assurance"
+    },
+    {
+     "decision": "ABSTAIN",
+     "reason": "NO_PHYSICAL_REQUEST",
+     "stage": "physical_assurance"
+    },
+    {
+     "decision": "ALLOW",
+     "reason": "FEDERATION_ASSURANCE_OK",
+     "stage": "federation_assurance"
+    },
+    {
+     "decision": "ALLOW",
+     "reason": "TRANSACTION_AUTHORIZED",
+     "stage": "transaction_assurance"
+    },
+    {
+     "decision": "ALLOW",
+     "reason": "EVIDENCE_INDEPENDENT",
+     "stage": "evidence_independence"
+    },
+    {
+     "decision": "ABSTAIN",
+     "reason": "NO_FEDERATED_DELEGATION",
+     "stage": "federated_delegation"
+    },
+    {
+     "decision": "ALLOW",
+     "reason": "FEDERATION_NOT_REVOKED",
+     "stage": "federated_revocation"
+    },
+    {
+     "decision": "ALLOW",
+     "reason": "FEDERATED_CERTIFICATE_VALID",
+     "stage": "federated_certificate"
+    },
+    {
+     "decision": "ABSTAIN",
+     "reason": "NO_ECONOMY_ACTION",
+     "stage": "machine_economy"
+    },
+    {
+     "decision": "ABSTAIN",
+     "reason": "NO_PHYSICAL_FEDERATION",
+     "stage": "physical_federation"
+    }
+   ],
+   "tenant": "human:rootA",
+   "tool": "write_document",
+   "ts": 1791460084.7709246
+  },
+  "schema": "CAIN42/ATLAS-FEDERATION-SESSION/v1",
+  "steps": [
+   {
+    "detail": "orgA",
+    "ok": true,
+    "step": "ASSURANCE_REQUEST"
+   },
+   {
+    "detail": "signature+recipient+nonce",
+    "ok": true,
+    "step": "ENVELOPE_VERIFY"
+   },
+   {
+    "detail": "e00c1544a1cf35f234c3facaf31d4facff490b9e22202d183b58b6f59d05ccf6",
+    "ok": true,
+    "step": "CERTIFICATE_VERIFY"
+   },
+   {
+    "detail": "5 objects",
+    "ok": true,
+    "step": "EVIDENCE_VERIFY"
+   },
+   {
+    "detail": "roots=5",
+    "ok": true,
+    "step": "EVIDENCE_INDEPENDENCE"
+   },
+   {
+    "detail": "not revoked",
+    "ok": true,
+    "step": "REVOCATION"
+   },
+   {
+    "detail": "none",
+    "ok": true,
+    "step": "DELEGATION"
+   },
+   {
+    "detail": "ALLOW:",
+    "ok": true,
+    "step": "ASSURANCE_MATCH"
+   },
+   {
+    "detail": "AUTHORIZE:",
+    "ok": true,
+    "step": "TRANSACTION_SCOPE"
+   },
+   {
+    "detail": "ALLOW:PIPELINE_ALLOW",
+    "ok": true,
+    "step": "CAIN_DECISION"
+   },
+   {
+    "detail": "EXACT_MATCH",
+    "ok": true,
+    "step": "EFFECT"
+   }
+  ],
+  "transaction": {
+   "decision": "AUTHORIZE",
+   "grants_authority": false,
+   "problems": [],
+   "provided_level": "A5_CONTINUOUSLY_ASSURED",
+   "required_level": "A3_EXECUTION_PATH_VERIFIED",
+   "transaction_digest": "03ee0c4edf0433c1a4d82f0d25ff723d82854e7c219fb57573b105cfee2faf35",
+   "transaction_id": "tx-demo"
+  },
+  "transaction_id": "tx-demo"
+ },
+ "tenant": "tenantB"
+}

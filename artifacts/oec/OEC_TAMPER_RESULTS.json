@@ -1,0 +1,22 @@
+{
+ "verdict": {
+  "rejected": true,
+  "stdout": "{\n \"study\": \"OEC\",\n \"ok\": false,\n \"checks\": 20,\n \"passed\": 19,\n \"failures\": [\n  \"verdict_follows\"\n ],\n \"limit\": \"record-level: the engine is withheld; training is attested by hashes, not re-executed\",\n \"status\": \"AGI: NOT ESTABLISHED \\u00b7 RSI: EXPERIMENTAL\"\n}\n"
+ },
+ "H2_flip": {
+  "rejected": true,
+  "stdout": "{\n \"study\": \"OEC\",\n \"ok\": false,\n \"checks\": 20,\n \"passed\": 19,\n \"failures\": [\n  \"H2\"\n ],\n \"limit\": \"record-level: the engine is withheld; training is attested by hashes, not re-executed\",\n \"status\": \"AGI: NOT ESTABLISHED \\u00b7 RSI: EXPERIMENTAL\"\n}\n"
+ },
+ "depth3": {
+  "rejected": true,
+  "stdout": "{\n \"study\": \"OEC\",\n \"ok\": false,\n \"checks\": 20,\n \"passed\": 18,\n \"failures\": [\n  \"H1\",\n  \"H5\"\n ],\n \"limit\": \"record-level: the engine is withheld; training is attested by hashes, not re-executed\",\n \"status\": \"AGI: NOT ESTABLISHED \\u00b7 RSI: EXPERIMENTAL\"\n}\n"
+ },
+ "library": {
+  "rejected": true,
+  "stdout": "{\n \"study\": \"OEC\",\n \"ok\": false,\n \"checks\": 20,\n \"passed\": 19,\n \"failures\": [\n  \"libraries_declared\"\n ],\n \"limit\": \"record-level: the engine is withheld; training is attested by hashes, not re-executed\",\n \"status\": \"AGI: NOT ESTABLISHED \\u00b7 RSI: EXPERIMENTAL\"\n}\n"
+ },
+ "ancestor": {
+  "rejected": true,
+  "stdout": "{\n \"study\": \"OEC\",\n \"ok\": false,\n \"checks\": 20,\n \"passed\": 19,\n \"failures\": [\n  \"H3\"\n ],\n \"limit\": \"record-level: the engine is withheld; training is attested by hashes, not re-executed\",\n \"status\": \"AGI: NOT ESTABLISHED \\u00b7 RSI: EXPERIMENTAL\"\n}\n"
+ }
+}

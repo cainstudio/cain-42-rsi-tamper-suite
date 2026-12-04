@@ -1,0 +1,131 @@
+{
+ "count": 21,
+ "rejected": 21,
+ "results": [
+  {
+   "case": "row_sealed_accepted",
+   "resigned": false,
+   "rejected": true
+  },
+  {
+   "case": "verdict",
+   "resigned": false,
+   "rejected": true,
+   "result": null
+  },
+  {
+   "case": "drop_memory_row",
+   "resigned": false,
+   "rejected": true,
+   "result": null
+  },
+  {
+   "case": "memory_value",
+   "resigned": false,
+   "rejected": true,
+   "result": null
+  },
+  {
+   "case": "duplicate_nonce",
+   "resigned": false,
+   "rejected": true,
+   "result": null
+  },
+  {
+   "case": "delete_file",
+   "resigned": false,
+   "rejected": true,
+   "result": null
+  },
+  {
+   "case": "manifest_hash",
+   "resigned": false,
+   "rejected": true,
+   "result": null
+  },
+  {
+   "case": "merkle_root",
+   "resigned": false,
+   "rejected": true,
+   "result": null
+  },
+  {
+   "case": "signature",
+   "resigned": false,
+   "rejected": true,
+   "result": null
+  },
+  {
+   "case": "salt_reveal",
+   "resigned": false,
+   "rejected": true,
+   "result": null
+  },
+  {
+   "case": "preregistration",
+   "resigned": false,
+   "rejected": true,
+   "result": null
+  },
+  {
+   "case": "extra_file",
+   "resigned": false,
+   "rejected": true,
+   "result": null
+  },
+  {
+   "case": "acceptance",
+   "resigned": false,
+   "rejected": true,
+   "result": null
+  },
+  {
+   "case": "source_withheld",
+   "resigned": false,
+   "rejected": true,
+   "result": null
+  },
+  {
+   "case": "probe",
+   "resigned": false,
+   "rejected": true,
+   "result": "KeyError: 'memory_probes'"
+  },
+  {
+   "case": "resigned_row",
+   "resigned": true,
+   "rejected": true,
+   "result": null
+  },
+  {
+   "case": "resigned_verdict",
+   "resigned": true,
+   "rejected": true,
+   "result": null
+  },
+  {
+   "case": "resigned_h1",
+   "resigned": true,
+   "rejected": true,
+   "result": null
+  },
+  {
+   "case": "resigned_salts",
+   "resigned": true,
+   "rejected": true,
+   "result": null
+  },
+  {
+   "case": "resigned_drop_row",
+   "resigned": true,
+   "rejected": true,
+   "result": null
+  },
+  {
+   "case": "resigned_h4",
+   "resigned": true,
+   "rejected": true,
+   "result": null
+  }
+ ]
+}

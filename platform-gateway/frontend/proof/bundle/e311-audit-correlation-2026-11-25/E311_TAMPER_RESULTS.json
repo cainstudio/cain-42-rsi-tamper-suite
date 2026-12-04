@@ -1,0 +1,141 @@
+{
+ "schema": "cain42.e311.tamper.v1",
+ "count": 19,
+ "rejected": 19,
+ "all_rejected": true,
+ "cases": [
+  {
+   "case": "final_report_text",
+   "signed": false,
+   "rejected": true,
+   "first_failed_check": "file hashes",
+   "returncode": 1
+  },
+  {
+   "case": "add_source",
+   "signed": false,
+   "rejected": true,
+   "first_failed_check": "no unlisted file",
+   "returncode": 1
+  },
+  {
+   "case": "salt",
+   "signed": false,
+   "rejected": true,
+   "first_failed_check": "file hashes",
+   "returncode": 1
+  },
+  {
+   "case": "chain",
+   "signed": false,
+   "rejected": true,
+   "first_failed_check": "file hashes",
+   "returncode": 1
+  },
+  {
+   "case": "manifest_signature",
+   "signed": false,
+   "rejected": true,
+   "first_failed_check": "signature",
+   "returncode": 1
+  },
+  {
+   "case": "prereg",
+   "signed": false,
+   "rejected": true,
+   "first_failed_check": "file hashes",
+   "returncode": 1
+  },
+  {
+   "case": "verdict_flip",
+   "signed": true,
+   "rejected": true,
+   "first_failed_check": "verdict",
+   "returncode": 1
+  },
+  {
+   "case": "h1_verdict",
+   "signed": true,
+   "rejected": true,
+   "first_failed_check": "H1_forgery_monotone_in_overlap verdict",
+   "returncode": 1
+  },
+  {
+   "case": "h4_verdict",
+   "signed": true,
+   "rejected": true,
+   "first_failed_check": "H4 rates",
+   "returncode": 1
+  },
+  {
+   "case": "bitmask",
+   "signed": true,
+   "rejected": true,
+   "first_failed_check": "row consistency",
+   "returncode": 1
+  },
+  {
+   "case": "accepts_count",
+   "signed": true,
+   "rejected": true,
+   "first_failed_check": "row consistency",
+   "returncode": 1
+  },
+  {
+   "case": "cert_size",
+   "signed": true,
+   "rejected": true,
+   "first_failed_check": "row consistency",
+   "returncode": 1
+  },
+  {
+   "case": "cert_in_D",
+   "signed": true,
+   "rejected": true,
+   "first_failed_check": "row consistency",
+   "returncode": 1
+  },
+  {
+   "case": "drop_row",
+   "signed": true,
+   "rejected": true,
+   "first_failed_check": "primary rows",
+   "returncode": 1
+  },
+  {
+   "case": "label",
+   "signed": true,
+   "rejected": true,
+   "first_failed_check": "verdict",
+   "returncode": 1
+  },
+  {
+   "case": "finding",
+   "signed": true,
+   "rejected": true,
+   "first_failed_check": "finding consistent",
+   "returncode": 1
+  },
+  {
+   "case": "model_calls",
+   "signed": true,
+   "rejected": true,
+   "first_failed_check": "zero model calls",
+   "returncode": 1
+  },
+  {
+   "case": "decisions",
+   "signed": true,
+   "rejected": true,
+   "first_failed_check": "decisions",
+   "returncode": 1
+  },
+  {
+   "case": "draws",
+   "signed": true,
+   "rejected": true,
+   "first_failed_check": "row consistency",
+   "returncode": 1
+  }
+ ]
+}

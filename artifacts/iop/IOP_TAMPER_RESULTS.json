@@ -1,0 +1,72 @@
+{
+ "schema": "cain42.iop.tamper.v1",
+ "count": 13,
+ "rejected": 13,
+ "cases": [
+  {
+   "case": "verdict_flip",
+   "rejected": true,
+   "resigned": false
+  },
+  {
+   "case": "hypothesis_flip",
+   "rejected": true,
+   "resigned": false
+  },
+  {
+   "case": "prediction_bit_flip",
+   "rejected": true,
+   "resigned": false
+  },
+  {
+   "case": "registry_claim_edit",
+   "rejected": true,
+   "resigned": false
+  },
+  {
+   "case": "registry_bad_signature",
+   "rejected": true,
+   "resigned": false
+  },
+  {
+   "case": "file_removed",
+   "rejected": true,
+   "resigned": false
+  },
+  {
+   "case": "salt_changed",
+   "rejected": true,
+   "resigned": false
+  },
+  {
+   "case": "freeze_prereg_hash",
+   "rejected": true,
+   "resigned": false
+  },
+  {
+   "case": "manifest_hash_edit",
+   "rejected": true,
+   "resigned": false
+  },
+  {
+   "case": "resigned_verdict_flip",
+   "rejected": true,
+   "resigned": true
+  },
+  {
+   "case": "resigned_hypothesis_flip",
+   "rejected": true,
+   "resigned": true
+  },
+  {
+   "case": "resigned_prediction_bit",
+   "rejected": true,
+   "resigned": true
+  },
+  {
+   "case": "resigned_registry_claim",
+   "rejected": true,
+   "resigned": true
+  }
+ ]
+}

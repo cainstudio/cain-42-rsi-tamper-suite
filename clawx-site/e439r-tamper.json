@@ -1,0 +1,49 @@
+{
+ "schema": "cain42.e439r.tamper.v1",
+ "count": 7,
+ "rejected": 7,
+ "cases": [
+  {
+   "case": "verdict",
+   "returncode": 1,
+   "rejected": true,
+   "last": "FAILED: ['file hashes', 'merkle', 'verdict']"
+  },
+  {
+   "case": "headline",
+   "returncode": 1,
+   "rejected": true,
+   "last": "FAILED: ['file hashes', 'merkle']"
+  },
+  {
+   "case": "hypothesis",
+   "returncode": 1,
+   "rejected": true,
+   "last": "FAILED: ['file hashes', 'merkle', 'H4']"
+  },
+  {
+   "case": "summary",
+   "returncode": 1,
+   "rejected": true,
+   "last": "FAILED: ['file hashes', 'merkle', 'match primary/NONE/final_rate']"
+  },
+  {
+   "case": "salts",
+   "returncode": 1,
+   "rejected": true,
+   "last": "FAILED: ['salt commitment', 'file hashes', 'merkle']"
+  },
+  {
+   "case": "manifest",
+   "returncode": 1,
+   "rejected": true,
+   "last": "FAILED: ['signature']"
+  },
+  {
+   "case": "delete_verifier",
+   "returncode": 2,
+   "rejected": true,
+   "last": "/usr/bin/python3: can't open file '/tmp/e439r-tamper-tj1n_dv2/bundle/verify_e439r_offline.py': [Errno 2] No such file or directory"
+  }
+ ]
+}

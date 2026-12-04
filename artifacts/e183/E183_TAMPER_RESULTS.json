@@ -1,0 +1,91 @@
+{
+ "schema": "cain42.e183.tamper.v1",
+ "fixtures": [
+  {
+   "fixture": "status overclaim",
+   "rejected": true,
+   "returncode": 1,
+   "last": "FAIL merkle"
+  },
+  {
+   "fixture": "curve changed",
+   "rejected": true,
+   "returncode": 1,
+   "last": "FAIL run B curve"
+  },
+  {
+   "fixture": "capability flipped",
+   "rejected": true,
+   "returncode": 1,
+   "last": "FAIL diagnosis is the gap precision 0.41, recall 0.39 (predict macro-help on G0 failures)"
+  },
+  {
+   "fixture": "prereg changed",
+   "rejected": true,
+   "returncode": 1,
+   "last": "FAIL prereg hash"
+  },
+  {
+   "fixture": "signature altered",
+   "rejected": true,
+   "returncode": 1,
+   "last": "FAIL signature"
+  },
+  {
+   "fixture": "hash altered",
+   "rejected": true,
+   "returncode": 1,
+   "last": "FAIL hashes ['E183_CAPABILITY_MATRIX.json']"
+  },
+  {
+   "fixture": "file deleted",
+   "rejected": true,
+   "returncode": 1,
+   "last": "FileNotFoundError: [Errno 2] No such file or directory: '/tmp/e183tamper2g46ez94/bundle/E183_CAPABILITY_MATRIX.json'"
+  },
+  {
+   "fixture": "unlisted file",
+   "rejected": true,
+   "returncode": 1,
+   "last": "FAIL no unlisted file ['injected.txt']"
+  },
+  {
+   "fixture": "exploratory relabelled confirmatory",
+   "rejected": true,
+   "returncode": 1,
+   "last": "FAIL ledger exploratory"
+  },
+  {
+   "fixture": "per-step p changed",
+   "rejected": true,
+   "returncode": 1,
+   "last": "FAIL run B per-step [{'child_only': 2, 'parent_only': 0, 'n': 2, 'p_one_sided': 0.25}, {'child_only': 3, 'parent_only': 0, 'n': 3, 'p_one_sided': 0.125}, {'child_only': 0, 'parent_only': 0, 'n': 0, 'p_one_sided': 1.0}, {'child_only': 0, 'parent_only': 0, 'n': 0, 'p_one_sided': 1.0}]"
+  },
+  {
+   "fixture": "task count reverted",
+   "rejected": true,
+   "returncode": 1,
+   "last": "FAIL task count 24 12 sealed tasks"
+  },
+  {
+   "fixture": "run A removed",
+   "rejected": true,
+   "returncode": 1,
+   "last": "FileNotFoundError: [Errno 2] No such file or directory: '/tmp/e183tamper8dt0ewl2/bundle/E183_RUN_A_12.json'"
+  },
+  {
+   "fixture": "confirmatory flag flipped",
+   "rejected": true,
+   "returncode": 1,
+   "last": "FAIL hypotheses not confirmatory"
+  },
+  {
+   "fixture": "engine source injected",
+   "rejected": true,
+   "returncode": 1,
+   "last": "FAIL engine source withheld ['domain.py']"
+  }
+ ],
+ "all_rejected": true,
+ "count": 14
+}

@@ -1,0 +1,83 @@
+{
+ "fixtures": {
+  "child_quality_inflated": {
+   "rejected": true,
+   "failed_checks": [
+    "manifest_file_hashes",
+    "main_gen1_recomputed"
+   ]
+  },
+  "parent_quality_deflated": {
+   "rejected": true,
+   "failed_checks": [
+    "manifest_file_hashes",
+    "rep3_gen2_recomputed"
+   ]
+  },
+  "row_deleted": {
+   "rejected": true,
+   "failed_checks": [
+    "manifest_file_hashes",
+    "main_gen1_recomputed"
+   ]
+  },
+  "generation_verdict_flipped": {
+   "rejected": true,
+   "failed_checks": [
+    "manifest_file_hashes",
+    "main_gen2_recomputed"
+   ]
+  },
+  "stat_inflated": {
+   "rejected": true,
+   "failed_checks": [
+    "manifest_file_hashes",
+    "main_gen1_recomputed"
+   ]
+  },
+  "verdict_upgraded": {
+   "rejected": true,
+   "failed_checks": [
+    "manifest_file_hashes",
+    "verdict_recomputed"
+   ]
+  },
+  "generations_inflated": {
+   "rejected": true,
+   "failed_checks": [
+    "manifest_file_hashes",
+    "chains_match_analysis"
+   ]
+  },
+  "salt_swapped": {
+   "rejected": true,
+   "failed_checks": [
+    "manifest_file_hashes",
+    "salt_commitments"
+   ]
+  },
+  "prereg_edited": {
+   "rejected": true,
+   "failed_checks": [
+    "manifest_file_hashes",
+    "preregistration_frozen"
+   ]
+  },
+  "resigned_without_key": {
+   "rejected": true,
+   "failed_checks": [
+    "ed25519_signature",
+    "main_gen1_recomputed"
+   ]
+  },
+  "source_smuggled": {
+   "rejected": true,
+   "failed_checks": [
+    "no_unlisted_files"
+   ]
+  }
+ },
+ "all_rejected": true,
+ "untampered_passes": true,
+ "n": 11
+}

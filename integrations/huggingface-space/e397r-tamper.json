@@ -1,0 +1,49 @@
+{
+ "count": 6,
+ "rejected": 6,
+ "all_rejected": true,
+ "cases": [
+  {
+   "case": "entry value altered",
+   "rejected": true,
+   "tail": [
+    "IndexError: 3"
+   ]
+  },
+  {
+   "case": "proof path altered",
+   "rejected": true,
+   "tail": [
+    "IndexError: 3"
+   ]
+  },
+  {
+   "case": "receipt digest changed",
+   "rejected": true,
+   "tail": [
+    "IndexError: 3"
+   ]
+  },
+  {
+   "case": "verdict flipped",
+   "rejected": true,
+   "tail": [
+    "IndexError: 3"
+   ]
+  },
+  {
+   "case": "prereg edited",
+   "rejected": true,
+   "tail": [
+    "IndexError: 3"
+   ]
+  },
+  {
+   "case": "file changed",
+   "rejected": true,
+   "tail": [
+    "IndexError: 3"
+   ]
+  }
+ ]
+}

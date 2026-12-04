@@ -1,0 +1,78 @@
+{
+ "schema": "cain42.e188.tamper.v1",
+ "fixtures": [
+  {
+   "fixture": "guard all_passed flipped",
+   "rejected": true,
+   "resigned": true,
+   "returncode": 1,
+   "last": "FAIL guard all passed"
+  },
+  {
+   "fixture": "browser all_ok flipped",
+   "rejected": true,
+   "resigned": true,
+   "returncode": 1,
+   "last": "FAIL browser all ok"
+  },
+  {
+   "fixture": "strict curve changed",
+   "rejected": true,
+   "resigned": true,
+   "returncode": 1,
+   "last": "FAIL strict curve [0, 0, 0, 0, 0]"
+  },
+  {
+   "fixture": "claims count reduced",
+   "rejected": true,
+   "resigned": true,
+   "returncode": 1,
+   "last": "FAIL required claims present"
+  },
+  {
+   "fixture": "forbidden hit injected",
+   "rejected": true,
+   "resigned": true,
+   "returncode": 1,
+   "last": "FAIL guard no forbidden hits [{'surface': 'x', 'forbidden': 'AGI: ACHIEVED'}]"
+  },
+  {
+   "fixture": "status overclaim",
+   "rejected": true,
+   "resigned": true,
+   "returncode": 1,
+   "last": "FAIL no AGI claim"
+  },
+  {
+   "fixture": "signature altered",
+   "rejected": true,
+   "resigned": false,
+   "returncode": 1,
+   "last": "FAIL signature"
+  },
+  {
+   "fixture": "hash altered",
+   "rejected": true,
+   "resigned": false,
+   "returncode": 1,
+   "last": "FAIL signed body matches"
+  },
+  {
+   "fixture": "file deleted",
+   "rejected": true,
+   "resigned": false,
+   "returncode": 1,
+   "last": "FAIL merkle"
+  },
+  {
+   "fixture": "unlisted file",
+   "rejected": true,
+   "resigned": false,
+   "returncode": 1,
+   "last": "FAIL no unlisted file ['injected.txt']"
+  }
+ ],
+ "all_rejected": true,
+ "count": 10,
+ "resigned_semantic": 6
+}

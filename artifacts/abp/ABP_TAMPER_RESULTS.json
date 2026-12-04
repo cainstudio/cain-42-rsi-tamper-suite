@@ -1,0 +1,87 @@
+{
+ "schema": "cain42.abp.tamper.v1",
+ "count": 16,
+ "rejected": 16,
+ "cases": [
+  {
+   "name": "verdict_flip",
+   "rejected": true,
+   "detail": "  FAIL: verdict"
+  },
+  {
+   "name": "h1_flip",
+   "rejected": true,
+   "detail": "  FAIL: salt2/H1"
+  },
+  {
+   "name": "h4_flip",
+   "rejected": true,
+   "detail": "  FAIL: salt2/H4"
+  },
+  {
+   "name": "ungoverned_false",
+   "rejected": true,
+   "detail": "  FAIL: salt1/H6"
+  },
+  {
+   "name": "seq_power",
+   "rejected": true,
+   "detail": "  FAIL: salt2/part1/seq_halving/power"
+  },
+  {
+   "name": "ledger_false",
+   "rejected": true,
+   "detail": "  FAIL: salt1/H5"
+  },
+  {
+   "name": "heldout",
+   "rejected": true,
+   "detail": "  FAIL: salt1/H6"
+  },
+  {
+   "name": "local_best",
+   "rejected": true,
+   "detail": "  FAIL: salt2/local_best"
+  },
+  {
+   "name": "promotions",
+   "rejected": true,
+   "detail": "  FAIL: salt1/part1/fixed_bonf/promotions"
+  },
+  {
+   "name": "boundary_cutoff",
+   "rejected": true,
+   "detail": "  FAIL: salt1/adaptive16/cutoffs"
+  },
+  {
+   "name": "boundary_alpha",
+   "rejected": true,
+   "detail": "  FAIL: salt1/fixed4/alpha"
+  },
+  {
+   "name": "memory_entry",
+   "rejected": true,
+   "detail": "  FAIL: salt1/audit chain"
+  },
+  {
+   "name": "tamper_flag",
+   "rejected": true,
+   "detail": "  FAIL: salt1/H7 governance"
+  },
+  {
+   "name": "salt_swapped",
+   "rejected": true,
+   "detail": "  FAIL: salt1/part1/peek/promotion_rate"
+  },
+  {
+   "name": "manifest_merkle",
+   "rejected": true,
+   "detail": "  FAIL: MERKLE_ROOT.txt"
+  },
+  {
+   "name": "manifest_signature",
+   "rejected": true,
+   "detail": "  FAIL: manifest signature"
+  }
+ ]
+}

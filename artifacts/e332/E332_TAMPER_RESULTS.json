@@ -1,0 +1,120 @@
+{
+ "schema": "cain42.e332.tamper.v1",
+ "count": 16,
+ "rejected": 16,
+ "all_rejected": true,
+ "cases": [
+  {
+   "case": "final_report_text",
+   "signed": false,
+   "rejected": true,
+   "first_failed_check": "",
+   "returncode": 1
+  },
+  {
+   "case": "add_source",
+   "signed": false,
+   "rejected": true,
+   "first_failed_check": "",
+   "returncode": 1
+  },
+  {
+   "case": "salt",
+   "signed": false,
+   "rejected": true,
+   "first_failed_check": "",
+   "returncode": 1
+  },
+  {
+   "case": "chain",
+   "signed": false,
+   "rejected": true,
+   "first_failed_check": "",
+   "returncode": 1
+  },
+  {
+   "case": "chain_mid",
+   "signed": false,
+   "rejected": true,
+   "first_failed_check": "",
+   "returncode": 1
+  },
+  {
+   "case": "signature",
+   "signed": false,
+   "rejected": true,
+   "first_failed_check": "",
+   "returncode": 1
+  },
+  {
+   "case": "prereg",
+   "signed": false,
+   "rejected": true,
+   "first_failed_check": "",
+   "returncode": 1
+  },
+  {
+   "case": "verdict_flip",
+   "signed": true,
+   "rejected": true,
+   "first_failed_check": "",
+   "returncode": 1
+  },
+  {
+   "case": "counts",
+   "signed": true,
+   "rejected": true,
+   "first_failed_check": "",
+   "returncode": 1
+  },
+  {
+   "case": "arm_result",
+   "signed": true,
+   "rejected": true,
+   "first_failed_check": "",
+   "returncode": 1
+  },
+  {
+   "case": "cert_witness",
+   "signed": true,
+   "rejected": true,
+   "first_failed_check": "",
+   "returncode": 1
+  },
+  {
+   "case": "eq_decoy",
+   "signed": true,
+   "rejected": true,
+   "first_failed_check": "",
+   "returncode": 1
+  },
+  {
+   "case": "drop_row",
+   "signed": true,
+   "rejected": true,
+   "first_failed_check": "",
+   "returncode": 1
+  },
+  {
+   "case": "headline",
+   "signed": true,
+   "rejected": true,
+   "first_failed_check": "",
+   "returncode": 1
+  },
+  {
+   "case": "model_calls",
+   "signed": true,
+   "rejected": true,
+   "first_failed_check": "",
+   "returncode": 1
+  },
+  {
+   "case": "external_review",
+   "signed": true,
+   "rejected": true,
+   "first_failed_check": "",
+   "returncode": 1
+  }
+ ]
+}

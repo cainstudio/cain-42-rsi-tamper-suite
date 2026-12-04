@@ -1,0 +1,97 @@
+{
+ "schema": "cain42.e331r.tamper.v1",
+ "count": 15,
+ "rejected": 15,
+ "results": [
+  {
+   "mutation": "final_report_verdict",
+   "rejected": true,
+   "returncode": 1,
+   "detail": "FAIL report verdict consistent "
+  },
+  {
+   "mutation": "add_source",
+   "rejected": true,
+   "returncode": 1,
+   "detail": "FAIL source withheld "
+  },
+  {
+   "mutation": "salt",
+   "rejected": true,
+   "returncode": 1,
+   "detail": "FAIL salt commitments "
+  },
+  {
+   "mutation": "row_chain",
+   "rejected": true,
+   "returncode": 1,
+   "detail": "FAIL row chain "
+  },
+  {
+   "mutation": "manifest_signature",
+   "rejected": true,
+   "returncode": 1,
+   "detail": "FAIL signature "
+  },
+  {
+   "mutation": "prereg",
+   "rejected": true,
+   "returncode": 1,
+   "detail": "FAIL prereg hash "
+  },
+  {
+   "mutation": "external",
+   "rejected": true,
+   "returncode": 1,
+   "detail": "FAIL external review blocked "
+  },
+  {
+   "mutation": "verdict_flip",
+   "rejected": true,
+   "returncode": 1,
+   "detail": "FAIL verdict recompute SURFACE_SELF_REPAIR_SUPPORTED"
+  },
+  {
+   "mutation": "row_flip",
+   "rejected": true,
+   "returncode": 1,
+   "detail": "FAIL row chain "
+  },
+  {
+   "mutation": "summary_inflate",
+   "rejected": true,
+   "returncode": 1,
+   "detail": "FAIL aggregate recompute "
+  },
+  {
+   "mutation": "surface_tamper",
+   "rejected": true,
+   "returncode": 1,
+   "detail": "FAIL surface pin files "
+  },
+  {
+   "mutation": "row_deleted",
+   "rejected": true,
+   "returncode": 1,
+   "detail": "FAIL row count 159"
+  },
+  {
+   "mutation": "acceptance_flip",
+   "rejected": true,
+   "returncode": 1,
+   "detail": "FAIL acceptance registry "
+  },
+  {
+   "mutation": "deviations_removed",
+   "rejected": true,
+   "returncode": 1,
+   "detail": "FAIL deviation recorded "
+  },
+  {
+   "mutation": "finding_external",
+   "rejected": true,
+   "returncode": 1,
+   "detail": "FAIL external review blocked "
+  }
+ ]
+}

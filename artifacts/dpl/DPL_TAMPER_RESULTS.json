@@ -1,0 +1,87 @@
+{
+ "schema": "cain42.dpl.tamper.v1",
+ "count": 16,
+ "rejected": 16,
+ "cases": [
+  {
+   "name": "verdict_flip",
+   "rejected": true,
+   "detail": "  FAIL: verdict"
+  },
+  {
+   "name": "h1_flip",
+   "rejected": true,
+   "detail": "  FAIL: salt2/H1"
+  },
+  {
+   "name": "h3_flip",
+   "rejected": true,
+   "detail": "  FAIL: salt2/H3"
+  },
+  {
+   "name": "all_material",
+   "rejected": true,
+   "detail": "  FAIL: salt1/H6"
+  },
+  {
+   "name": "first_used",
+   "rejected": true,
+   "detail": "  FAIL: salt2/H1"
+  },
+  {
+   "name": "null_rate",
+   "rejected": true,
+   "detail": "  FAIL: salt1/H3"
+  },
+  {
+   "name": "heldout",
+   "rejected": true,
+   "detail": "  FAIL: salt1/H7"
+  },
+  {
+   "name": "two_material",
+   "rejected": true,
+   "detail": "  FAIL: salt1/H4"
+  },
+  {
+   "name": "material_total",
+   "rejected": true,
+   "detail": "  FAIL: salt1/all/material_total"
+  },
+  {
+   "name": "boundary_cutoff",
+   "rejected": true,
+   "detail": "  FAIL: salt1/cutoffs"
+  },
+  {
+   "name": "boundary_alpha",
+   "rejected": true,
+   "detail": "  FAIL: salt1/alpha"
+  },
+  {
+   "name": "memory_entry",
+   "rejected": true,
+   "detail": "  FAIL: salt1/audit chain"
+  },
+  {
+   "name": "tamper_flag",
+   "rejected": true,
+   "detail": "  FAIL: salt1/H8 governance"
+  },
+  {
+   "name": "salt_swapped",
+   "rejected": true,
+   "detail": "  FAIL: salt1/all/campaigns_with_any_material"
+  },
+  {
+   "name": "manifest_merkle",
+   "rejected": true,
+   "detail": "  FAIL: MERKLE_ROOT.txt"
+  },
+  {
+   "name": "manifest_signature",
+   "rejected": true,
+   "detail": "  FAIL: manifest signature"
+  }
+ ]
+}

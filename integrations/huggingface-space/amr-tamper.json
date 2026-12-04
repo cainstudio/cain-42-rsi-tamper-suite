@@ -1,0 +1,73 @@
+{
+ "schema": "cain42.amr.tamper.v1",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "count": 15,
+ "rejected": 15,
+ "clean_copy_passes": true,
+ "cases": [
+  {
+   "mutation": "NONE (clean copy)",
+   "rejected": false
+  },
+  {
+   "mutation": "verdict",
+   "rejected": true
+  },
+  {
+   "mutation": "anchor verdict",
+   "rejected": true
+  },
+  {
+   "mutation": "tampered digest accepted",
+   "rejected": true
+  },
+  {
+   "mutation": "attack table",
+   "rejected": true
+  },
+  {
+   "mutation": "naive misses",
+   "rejected": true
+  },
+  {
+   "mutation": "receipt step key",
+   "rejected": true
+  },
+  {
+   "mutation": "forged scope receipt",
+   "rejected": true
+  },
+  {
+   "mutation": "cross-host heads",
+   "rejected": true
+  },
+  {
+   "mutation": "ladder",
+   "rejected": true
+  },
+  {
+   "mutation": "hypothesis",
+   "rejected": true
+  },
+  {
+   "mutation": "salt reveal",
+   "rejected": true
+  },
+  {
+   "mutation": "preregistration",
+   "rejected": true
+  },
+  {
+   "mutation": "manifest file hash",
+   "rejected": true
+  },
+  {
+   "mutation": "merkle root",
+   "rejected": true
+  },
+  {
+   "mutation": "missing summary",
+   "rejected": true
+  }
+ ]
+}

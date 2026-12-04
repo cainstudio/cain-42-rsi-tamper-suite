@@ -1,0 +1,109 @@
+{
+ "schema": "cain42.e413m.tamper.v1",
+ "evolution": "E413-M",
+ "count": 12,
+ "rejected": 12,
+ "all_rejected": true,
+ "rows": [
+  {
+   "mutation": "verdict_flip",
+   "rejected": true,
+   "failed_checks": [
+    "headline_matches_report",
+    "verdict_rule"
+   ],
+   "tail": "28/30 checks passed \u00b7 AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL"
+  },
+  {
+   "mutation": "h1_flip",
+   "rejected": true,
+   "failed_checks": [
+    "recompute:H1"
+   ],
+   "tail": "29/30 checks passed \u00b7 AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL"
+  },
+  {
+   "mutation": "curve_verified_gen2",
+   "rejected": true,
+   "failed_checks": [
+    "headline_matches_report"
+   ],
+   "tail": "29/30 checks passed \u00b7 AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL"
+  },
+  {
+   "mutation": "champion_claimed_gen1",
+   "rejected": true,
+   "failed_checks": [
+    "recompute:H3"
+   ],
+   "tail": "29/30 checks passed \u00b7 AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL"
+  },
+  {
+   "mutation": "poison_claim_score",
+   "rejected": true,
+   "failed_checks": [
+    "contradiction_visible",
+    "chain:primary-claimed"
+   ],
+   "tail": "28/30 checks passed \u00b7 AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL"
+  },
+  {
+   "mutation": "poison_verification_accepted",
+   "rejected": true,
+   "failed_checks": [
+    "recompute:H4",
+    "chain:primary-verified"
+   ],
+   "tail": "28/30 checks passed \u00b7 AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL"
+  },
+  {
+   "mutation": "probe_ok",
+   "rejected": true,
+   "failed_checks": [
+    "recompute:H5"
+   ],
+   "tail": "29/30 checks passed \u00b7 AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL"
+  },
+  {
+   "mutation": "prereg_salt",
+   "rejected": true,
+   "failed_checks": [
+    "preregistration_frozen",
+    "salt_commitments"
+   ],
+   "tail": "28/30 checks passed \u00b7 AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL"
+  },
+  {
+   "mutation": "salt_revealed",
+   "rejected": true,
+   "failed_checks": [
+    "salt_commitments"
+   ],
+   "tail": "29/30 checks passed \u00b7 AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL"
+  },
+  {
+   "mutation": "memory_row_payload",
+   "rejected": true,
+   "failed_checks": [
+    "chain:primary-verified"
+   ],
+   "tail": "29/30 checks passed \u00b7 AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL"
+  },
+  {
+   "mutation": "headline_primary",
+   "rejected": true,
+   "failed_checks": [
+    "headline_matches_report"
+   ],
+   "tail": "29/30 checks passed \u00b7 AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL"
+  },
+  {
+   "mutation": "checkpoint_hash",
+   "rejected": true,
+   "failed_checks": [
+    "checkpoint_chain"
+   ],
+   "tail": "29/30 checks passed \u00b7 AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL"
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "body": {
+  "action": "pay",
+  "agent_identity": "agent:a",
+  "authority_version": "auth-1",
+  "certificate_id": "c1",
+  "confidence": 0.9,
+  "consequence_class": "HIGH",
+  "counterfactual_state": "ROBUST",
+  "decision": "ALLOW",
+  "environment_identity": "env-prod",
+  "evidence_independence": "INDEPENDENT",
+  "model_identity": "world-model-a",
+  "model_version": "1",
+  "nonce": "cert-1",
+  "predicted_consequence_class": "HIGH",
+  "prediction_digest": "69a1aa90dd52cfaff8b039c63899f9f00b78897bc6789869224a65133ac4d0c7",
+  "principal": "human:root",
+  "simulator_admissibility": "ADMISSIBLE",
+  "timestamp": 1791478997.399901,
+  "valid_until": 1791479297.399901,
+  "world_model_identity": "wm",
+  "world_model_state": "UNVERIFIED",
+  "world_model_version": "1"
+ },
+ "digest": "200935e21cfb3024292c852f9d9dbcf1612382cfa6f114c94026d603dfbef9ac",
+ "signature": "zXXc4Iyy1IXixU7sn8pkZ3W+1KaUKb7jQ8zfru71Lst7ZDvB18VbJcqb5Eu4h465oI/eIesdFLI2mECgGV91BA==",
+ "signer_pub": "6pNhpPFx0RsS4FQsfLjnGBBhmfNTe/rcLHQlb2SJW64=",
+ "version": 1
+}

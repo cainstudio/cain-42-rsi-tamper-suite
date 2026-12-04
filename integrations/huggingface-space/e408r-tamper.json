@@ -1,0 +1,126 @@
+{
+ "schema": "cain42.e408r.tamper.v1",
+ "evolution": "E408-R",
+ "count": 16,
+ "rejected": 16,
+ "results": [
+  {
+   "mutation": "engine_leak",
+   "rejected": true,
+   "failures": [
+    "FAIL no_engine_source_leak: py=['run.py', 'verify_e408r_offline.py']"
+   ]
+  },
+  {
+   "mutation": "manifest_signature",
+   "rejected": true,
+   "failures": [
+    "FAIL manifest_mirror_match: MANIFEST.json matches E408-R_MANIFEST.json",
+    "FAIL manifest_signature_valid: pub=6cc72a63e63b1f87"
+   ]
+  },
+  {
+   "mutation": "prereg_tamper",
+   "rejected": true,
+   "failures": [
+    "FAIL prereg_freeze_hash: b92805a5cc1e9e2c"
+   ]
+  },
+  {
+   "mutation": "salt_tamper",
+   "rejected": true,
+   "failures": [
+    "FAIL salt_commitments_match: primary+replication",
+    "FAIL sealed_ast_reexecution_exact: ast_evals=28800",
+    "FAIL paired_statistics_exact: 8 paired sign tests"
+   ]
+  },
+  {
+   "mutation": "chain_head_tamper",
+   "rejected": true,
+   "failures": [
+    "FAIL memory_chains_crypto_valid: verified_rows=846"
+   ]
+  },
+  {
+   "mutation": "chain_sig_tamper",
+   "rejected": true,
+   "failures": [
+    "FAIL memory_chains_crypto_valid: verified_rows=1"
+   ]
+  },
+  {
+   "mutation": "chain_grants_authority",
+   "rejected": true,
+   "failures": [
+    "FAIL memory_chains_crypto_valid: verified_rows=1"
+   ]
+  },
+  {
+   "mutation": "champion_ast_tamper",
+   "rejected": true,
+   "failures": [
+    "FAIL sealed_ast_reexecution_exact: ast_evals=28800",
+    "FAIL paired_statistics_exact: 8 paired sign tests"
+   ]
+  },
+  {
+   "mutation": "sealed_accuracy_inflate",
+   "rejected": true,
+   "failures": [
+    "FAIL sealed_ast_reexecution_exact: ast_evals=28800",
+    "FAIL paired_statistics_exact: 8 paired sign tests",
+    "FAIL headline_consistent: report+manifest headline"
+   ]
+  },
+  {
+   "mutation": "sign_test_p_tamper",
+   "rejected": true,
+   "failures": [
+    "FAIL paired_statistics_exact: 8 paired sign tests"
+   ]
+  },
+  {
+   "mutation": "hypothesis_flip",
+   "rejected": true,
+   "failures": [
+    "FAIL hypotheses_match_recomputation: h_count=7"
+   ]
+  },
+  {
+   "mutation": "law_memory_authority",
+   "rejected": true,
+   "failures": [
+    "FAIL law_no_authority_from_memory: law checked"
+   ]
+  },
+  {
+   "mutation": "model_calls_nonzero",
+   "rejected": true,
+   "failures": [
+    "FAIL zero_model_calls: {'model_calls': 1, 'api_spend_usd': 0.0, 'weights_changed': 0}"
+   ]
+  },
+  {
+   "mutation": "external_review_claim",
+   "rejected": true,
+   "failures": [
+    "FAIL external_review_honest: NOT_OBTAINED"
+   ]
+  },
+  {
+   "mutation": "final_report_verdict",
+   "rejected": true,
+   "failures": [
+    "FAIL final_report_consistent: final report"
+   ]
+  },
+  {
+   "mutation": "acceptance_tamper",
+   "rejected": true,
+   "failures": [
+    "FAIL acceptance_registry_consistent: acceptance match"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,47 @@
+{
+ "schema": "cain42.evs.tamper.v1",
+ "count": 8,
+ "rejected": 8,
+ "results": [
+  {
+   "mutation": "verdict",
+   "rejected": true,
+   "detail": "\"failed\": ["
+  },
+  {
+   "mutation": "h1",
+   "rejected": true,
+   "detail": "\"failed\": ["
+  },
+  {
+   "mutation": "measure",
+   "rejected": true,
+   "detail": "\"failed\": ["
+  },
+  {
+   "mutation": "salt",
+   "rejected": true,
+   "detail": "\"failed\": ["
+  },
+  {
+   "mutation": "row",
+   "rejected": true,
+   "detail": "\"failed\": ["
+  },
+  {
+   "mutation": "row_block",
+   "rejected": true,
+   "detail": "\"failed\": ["
+  },
+  {
+   "mutation": "memory_commitment",
+   "rejected": true,
+   "detail": "\"failed\": ["
+  },
+  {
+   "mutation": "missing_file",
+   "rejected": true,
+   "detail": "\"failed\": ["
+  }
+ ]
+}

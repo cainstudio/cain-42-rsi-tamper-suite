@@ -1,0 +1,62 @@
+{
+ "schema": "cain42.iop2.tamper.v1",
+ "count": 11,
+ "rejected": 11,
+ "cases": [
+  {
+   "case": "verdict_upgrade",
+   "rejected": true,
+   "resigned": false
+  },
+  {
+   "case": "rsi3_upgrade",
+   "rejected": true,
+   "resigned": false
+  },
+  {
+   "case": "prediction_bit",
+   "rejected": true,
+   "resigned": false
+  },
+  {
+   "case": "registry_policy_edit",
+   "rejected": true,
+   "resigned": false
+  },
+  {
+   "case": "registry_signature",
+   "rejected": true,
+   "resigned": false
+  },
+  {
+   "case": "file_removed",
+   "rejected": true,
+   "resigned": false
+  },
+  {
+   "case": "salt_changed",
+   "rejected": true,
+   "resigned": false
+  },
+  {
+   "case": "resigned_verdict",
+   "rejected": true,
+   "resigned": true
+  },
+  {
+   "case": "resigned_rsi3",
+   "rejected": true,
+   "resigned": true
+  },
+  {
+   "case": "resigned_prediction",
+   "rejected": true,
+   "resigned": true
+  },
+  {
+   "case": "resigned_registry",
+   "rejected": true,
+   "resigned": true
+  }
+ ]
+}

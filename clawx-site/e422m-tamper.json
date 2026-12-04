@@ -1,0 +1,84 @@
+{
+ "count": 11,
+ "rejected": 11,
+ "all_rejected": true,
+ "cases": [
+  {
+   "case": "shared pick altered",
+   "rejected": true,
+   "tail": [
+    "VERIFY FAILED: salt1/shared/1: pick"
+   ]
+  },
+  {
+   "case": "isolated coverage altered",
+   "rejected": true,
+   "tail": [
+    "VERIFY FAILED: salt1/isolated/1: coverage value"
+   ]
+  },
+  {
+   "case": "shared sealed altered",
+   "rejected": true,
+   "tail": [
+    "VERIFY FAILED: salt1/shared/1: sealed/truth"
+   ]
+  },
+  {
+   "case": "H2 verdict flipped",
+   "rejected": true,
+   "tail": [
+    "VERIFY FAILED: reported H2_needle_primary"
+   ]
+  },
+  {
+   "case": "memory score altered",
+   "rejected": true,
+   "tail": [
+    "VERIFY FAILED: memory chain 1"
+   ]
+  },
+  {
+   "case": "memory entry deleted",
+   "rejected": true,
+   "tail": [
+    "VERIFY FAILED: memory 393 entries"
+   ]
+  },
+  {
+   "case": "claim candidate changed",
+   "rejected": true,
+   "tail": [
+    "VERIFY FAILED: memory chain 361"
+   ]
+  },
+  {
+   "case": "verdict flipped",
+   "rejected": true,
+   "tail": [
+    "VERIFY FAILED: reported verdict"
+   ]
+  },
+  {
+   "case": "preregistration edited",
+   "rejected": true,
+   "tail": [
+    "VERIFY FAILED: preregistration hash"
+   ]
+  },
+  {
+   "case": "acceptance flipped",
+   "rejected": true,
+   "tail": [
+    "VERIFY FAILED: acceptance registry"
+   ]
+  },
+  {
+   "case": "unlisted extra file",
+   "rejected": true,
+   "tail": [
+    "VERIFY FAILED: file hashes"
+   ]
+  }
+ ]
+}

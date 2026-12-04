@@ -1,0 +1,20 @@
+{
+ "schema": "cain42.external-review.v1",
+ "reviewer": {
+  "name": "KIT SELF-TEST (not an external reviewer)",
+  "key_fingerprint": "9775452e2cf3fba2"
+ },
+ "bundle": {
+  "name": "e445m-measurement-gate-2026-11-27",
+  "merkle_root": "SELF-TEST",
+  "seal": "SELF-TEST"
+ },
+ "checks": {
+  "verifier": "pass",
+  "tamper": "rejected"
+ },
+ "verdict": "AGREE",
+ "notes": "kit self-test only",
+ "reviewed_at": "2026-11-27T20:16:59Z",
+ "signature": "b0a3c1e60e1172dcf5cdbd063adc3881feff44470961c5b5145c11fa915b9890972cd331d831884ea45297b2045e38fc1140c46b7ba1ee7d8e6b323b65c8b805"
+}

@@ -1,0 +1,94 @@
+{
+  "schema": "cain42.ksr23r.tamper.v1",
+  "total": 10,
+  "rejected": 10,
+  "all_rejected": true,
+  "cases": [
+    {
+      "mutation": "M01_RESULTS_DELTA",
+      "resigned": false,
+      "rejected": true,
+      "failed_checks": [
+        "manifest_file_hashes_exact"
+      ]
+    },
+    {
+      "mutation": "M02_HYPOTHESIS_DECISION",
+      "resigned": false,
+      "rejected": true,
+      "failed_checks": [
+        "manifest_file_hashes_exact"
+      ]
+    },
+    {
+      "mutation": "M03_PARITY_ROW",
+      "resigned": false,
+      "rejected": true,
+      "failed_checks": [
+        "manifest_file_hashes_exact",
+        "exact_compute_parity_all_rows"
+      ]
+    },
+    {
+      "mutation": "M04_TRACK2A_STATUS",
+      "resigned": false,
+      "rejected": true,
+      "failed_checks": [
+        "manifest_file_hashes_exact",
+        "track2a_blocked_never_scored_as_zero",
+        "h19r_state_consistent"
+      ]
+    },
+    {
+      "mutation": "M05_LIVE_NEGATIVE",
+      "resigned": false,
+      "rejected": true,
+      "failed_checks": [
+        "manifest_file_hashes_exact",
+        "h19r_state_consistent"
+      ]
+    },
+    {
+      "mutation": "M06_CORRECTION_STATUS",
+      "resigned": false,
+      "rejected": true,
+      "failed_checks": [
+        "manifest_file_hashes_exact"
+      ]
+    },
+    {
+      "mutation": "M07_DROP_REQUIRED_FILE",
+      "resigned": false,
+      "rejected": true,
+      "failed_checks": [
+        "required_files_present"
+      ]
+    },
+    {
+      "mutation": "M08_SEALED_FINGERPRINT",
+      "resigned": false,
+      "rejected": true,
+      "failed_checks": [
+        "manifest_file_hashes_exact",
+        "sealed_ksr23_untouched"
+      ]
+    },
+    {
+      "mutation": "M09_EXTERNAL_REPRO",
+      "resigned": false,
+      "rejected": true,
+      "failed_checks": [
+        "manifest_file_hashes_exact",
+        "external_reproduction_still_zero"
+      ]
+    },
+    {
+      "mutation": "M10_RESIGNED_SEMANTIC",
+      "resigned": true,
+      "rejected": true,
+      "failed_checks": [
+        "h19r_state_consistent"
+      ]
+    }
+  ]
+}

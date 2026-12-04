@@ -1,0 +1,151 @@
+{
+ "schema": "cain42.e378a.tamper.v1",
+ "evolution": "E378-A",
+ "count": 19,
+ "rejected": 19,
+ "results": [
+  {
+   "mutation": "final_report_verdict",
+   "rejected": true,
+   "failures": [
+    "FAIL report verdict"
+   ]
+  },
+  {
+   "mutation": "pooled_mean_d",
+   "rejected": true,
+   "failures": [
+    "FAIL pooled file"
+   ]
+  },
+  {
+   "mutation": "pooled_ci",
+   "rejected": true,
+   "failures": [
+    "FAIL pooled file"
+   ]
+  },
+  {
+   "mutation": "by_study",
+   "rejected": true,
+   "failures": [
+    "FAIL pooled file"
+   ]
+  },
+  {
+   "mutation": "report_pooled",
+   "rejected": true,
+   "failures": [
+    "FAIL pooled",
+    "FAIL pooled file"
+   ]
+  },
+  {
+   "mutation": "source_hash",
+   "rejected": true,
+   "failures": [
+    "FAIL source hashes"
+   ]
+  },
+  {
+   "mutation": "source_file",
+   "rejected": true,
+   "failures": [
+    "FAIL source hashes"
+   ]
+  },
+  {
+   "mutation": "pair_row",
+   "rejected": true,
+   "failures": [
+    "FAIL pooled",
+    "FAIL chain",
+    "FAIL chain file"
+   ]
+  },
+  {
+   "mutation": "drop_pair",
+   "rejected": true,
+   "failures": [
+    "FAIL pairs",
+    "FAIL pooled",
+    "FAIL chain",
+    "FAIL chain file"
+   ]
+  },
+  {
+   "mutation": "hypothesis_flip",
+   "rejected": true,
+   "failures": [
+    "FAIL verdict",
+    "FAIL hypotheses",
+    "FAIL report verdict",
+    "FAIL acceptance"
+   ]
+  },
+  {
+   "mutation": "model_calls",
+   "rejected": true,
+   "failures": [
+    "FAIL resources"
+   ]
+  },
+  {
+   "mutation": "new_worlds",
+   "rejected": true,
+   "failures": [
+    "FAIL new worlds"
+   ]
+  },
+  {
+   "mutation": "finding_pairs",
+   "rejected": true,
+   "failures": [
+    "FAIL pairs"
+   ]
+  },
+  {
+   "mutation": "acceptance",
+   "rejected": true,
+   "failures": [
+    "FAIL acceptance"
+   ]
+  },
+  {
+   "mutation": "public_summary",
+   "rejected": true,
+   "failures": [
+    "FAIL public summary"
+   ]
+  },
+  {
+   "mutation": "manifest_signature",
+   "rejected": true,
+   "failures": [
+    "nonzero exit: cryptography.exceptions.InvalidSignature"
+   ]
+  },
+  {
+   "mutation": "prereg",
+   "rejected": true,
+   "failures": [
+    "FAIL freeze"
+   ]
+  },
+  {
+   "mutation": "salt",
+   "rejected": true,
+   "failures": [
+    "FAIL salt",
+    "FAIL pooled"
+   ]
+  },
+  {
+   "mutation": "chain_head",
+   "rejected": true,
+   "failures": [
+    "FAIL chain file"
+   ]
+  }
+ ]
+}

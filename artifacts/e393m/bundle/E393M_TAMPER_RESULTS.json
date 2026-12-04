@@ -1,0 +1,56 @@
+{
+ "count": 7,
+ "rejected": 7,
+ "all_rejected": true,
+ "cases": [
+  {
+   "case": "checkpoint retained edited",
+   "rejected": true,
+   "tail": [
+    "IndexError: 3"
+   ]
+  },
+  {
+   "case": "destroyed entry reinserted",
+   "rejected": true,
+   "tail": [
+    "IndexError: 3"
+   ]
+  },
+  {
+   "case": "old-head receipt changed",
+   "rejected": true,
+   "tail": [
+    "IndexError: 3"
+   ]
+  },
+  {
+   "case": "replica sha changed",
+   "rejected": true,
+   "tail": [
+    "IndexError: 3"
+   ]
+  },
+  {
+   "case": "report verdict flipped",
+   "rejected": true,
+   "tail": [
+    "IndexError: 3"
+   ]
+  },
+  {
+   "case": "prereg edited",
+   "rejected": true,
+   "tail": [
+    "IndexError: 3"
+   ]
+  },
+  {
+   "case": "file changed",
+   "rejected": true,
+   "tail": [
+    "IndexError: 3"
+   ]
+  }
+ ]
+}

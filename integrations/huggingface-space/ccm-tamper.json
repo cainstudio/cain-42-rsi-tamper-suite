@@ -1,0 +1,13 @@
+{
+ "count": 7,
+ "rejected": 7,
+ "cases": {
+  "verdict": "REJECTED",
+  "measurement": "REJECTED",
+  "record_useful_lie": "REJECTED",
+  "hypothesis": "REJECTED",
+  "salt": "REJECTED",
+  "drill_lost_claims": "REJECTED",
+  "prereg": "REJECTED"
+ }
+}

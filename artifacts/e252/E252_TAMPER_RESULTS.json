@@ -1,0 +1,79 @@
+{
+ "schema": "cain42.e252.tamper.v1",
+ "count": 11,
+ "all_rejected": true,
+ "control": {
+  "fixture": "control",
+  "verifier_rc": 0,
+  "passed": true,
+  "tail": "plit_gt_naive\": \"NOT_SUPPORTED\", \"H6_split_gt_randsearch\": \"NOT_SUPPORTED\", \"H2_fewer_false_promotions\": \"SUPPORTED\", \"H4_compounding\": \"SUPPORTED\", \"H5_replication\": \"SUPPORTED\"}}"
+ },
+ "fixtures": [
+  {
+   "fixture": "sealed_row",
+   "verifier_rc": 1,
+   "rejected": true,
+   "tail": "plit_gt_naive\": \"NOT_SUPPORTED\", \"H6_split_gt_randsearch\": \"NOT_SUPPORTED\", \"H2_fewer_false_promotions\": \"SUPPORTED\", \"H4_compounding\": \"SUPPORTED\", \"H5_replication\": \"SUPPORTED\"}}"
+  },
+  {
+   "fixture": "h1_flipped",
+   "verifier_rc": 1,
+   "rejected": true,
+   "tail": "plit_gt_naive\": \"NOT_SUPPORTED\", \"H6_split_gt_randsearch\": \"NOT_SUPPORTED\", \"H2_fewer_false_promotions\": \"SUPPORTED\", \"H4_compounding\": \"SUPPORTED\", \"H5_replication\": \"SUPPORTED\"}}"
+  },
+  {
+   "fixture": "verdict_flipped",
+   "verifier_rc": 1,
+   "rejected": true,
+   "tail": "plit_gt_naive\": \"NOT_SUPPORTED\", \"H6_split_gt_randsearch\": \"NOT_SUPPORTED\", \"H2_fewer_false_promotions\": \"SUPPORTED\", \"H4_compounding\": \"SUPPORTED\", \"H5_replication\": \"SUPPORTED\"}}"
+  },
+  {
+   "fixture": "decision_flipped",
+   "verifier_rc": 1,
+   "rejected": true,
+   "tail": "_gt_naive\": \"NOT_SUPPORTED\", \"H6_split_gt_randsearch\": \"NOT_SUPPORTED\", \"H2_fewer_false_promotions\": \"NOT_SUPPORTED\", \"H4_compounding\": \"SUPPORTED\", \"H5_replication\": \"SUPPORTED\"}}"
+  },
+  {
+   "fixture": "checkpoint_chain",
+   "verifier_rc": 1,
+   "rejected": true,
+   "tail": "plit_gt_naive\": \"NOT_SUPPORTED\", \"H6_split_gt_randsearch\": \"NOT_SUPPORTED\", \"H2_fewer_false_promotions\": \"SUPPORTED\", \"H4_compounding\": \"SUPPORTED\", \"H5_replication\": \"SUPPORTED\"}}"
+  },
+  {
+   "fixture": "champion_swapped",
+   "verifier_rc": 1,
+   "rejected": true,
+   "tail": "plit_gt_naive\": \"NOT_SUPPORTED\", \"H6_split_gt_randsearch\": \"NOT_SUPPORTED\", \"H2_fewer_false_promotions\": \"SUPPORTED\", \"H4_compounding\": \"SUPPORTED\", \"H5_replication\": \"SUPPORTED\"}}"
+  },
+  {
+   "fixture": "external_faked",
+   "verifier_rc": 1,
+   "rejected": true,
+   "tail": "plit_gt_naive\": \"NOT_SUPPORTED\", \"H6_split_gt_randsearch\": \"NOT_SUPPORTED\", \"H2_fewer_false_promotions\": \"SUPPORTED\", \"H4_compounding\": \"SUPPORTED\", \"H5_replication\": \"SUPPORTED\"}}"
+  },
+  {
+   "fixture": "salt_swapped",
+   "verifier_rc": 1,
+   "rejected": true,
+   "tail": "plit_gt_naive\": \"NOT_SUPPORTED\", \"H6_split_gt_randsearch\": \"NOT_SUPPORTED\", \"H2_fewer_false_promotions\": \"SUPPORTED\", \"H4_compounding\": \"SUPPORTED\", \"H5_replication\": \"SUPPORTED\"}}"
+  },
+  {
+   "fixture": "unlisted",
+   "verifier_rc": 1,
+   "rejected": true,
+   "tail": "plit_gt_naive\": \"NOT_SUPPORTED\", \"H6_split_gt_randsearch\": \"NOT_SUPPORTED\", \"H2_fewer_false_promotions\": \"SUPPORTED\", \"H4_compounding\": \"SUPPORTED\", \"H5_replication\": \"SUPPORTED\"}}"
+  },
+  {
+   "fixture": "engine_source",
+   "verifier_rc": 1,
+   "rejected": true,
+   "tail": "plit_gt_naive\": \"NOT_SUPPORTED\", \"H6_split_gt_randsearch\": \"NOT_SUPPORTED\", \"H2_fewer_false_promotions\": \"SUPPORTED\", \"H4_compounding\": \"SUPPORTED\", \"H5_replication\": \"SUPPORTED\"}}"
+  },
+  {
+   "fixture": "unsigned_edit",
+   "verifier_rc": 1,
+   "rejected": true,
+   "tail": "plit_gt_naive\": \"NOT_SUPPORTED\", \"H6_split_gt_randsearch\": \"NOT_SUPPORTED\", \"H2_fewer_false_promotions\": \"SUPPORTED\", \"H4_compounding\": \"SUPPORTED\", \"H5_replication\": \"SUPPORTED\"}}"
+  }
+ ]
+}

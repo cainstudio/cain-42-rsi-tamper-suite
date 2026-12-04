@@ -1,0 +1,80 @@
+{
+ "fixtures": {
+  "quality_inflated": {
+   "rejected": true,
+   "failed_checks": [
+    "manifest_file_hashes",
+    "sealed_rows_rescored"
+   ]
+  },
+  "choice_swapped": {
+   "rejected": true,
+   "failed_checks": [
+    "manifest_file_hashes"
+   ]
+  },
+  "budget_exceeded": {
+   "rejected": true,
+   "failed_checks": [
+    "manifest_file_hashes",
+    "compute_within_budget"
+   ]
+  },
+  "api_ledger_edited": {
+   "rejected": true,
+   "failed_checks": [
+    "manifest_file_hashes"
+   ]
+  },
+  "row_deleted": {
+   "rejected": true,
+   "failed_checks": [
+    "manifest_file_hashes"
+   ]
+  },
+  "answer_key_edited": {
+   "rejected": true,
+   "failed_checks": [
+    "manifest_file_hashes",
+    "sealed_rows_rescored"
+   ]
+  },
+  "verdict_flipped": {
+   "rejected": true,
+   "failed_checks": [
+    "manifest_file_hashes",
+    "hypothesis_register_matches_analysis"
+   ]
+  },
+  "prereg_edited": {
+   "rejected": true,
+   "failed_checks": [
+    "manifest_file_hashes",
+    "preregistration_hash"
+   ]
+  },
+  "gate_log_edited": {
+   "rejected": true,
+   "failed_checks": [
+    "manifest_file_hashes",
+    "mcpgate_decision_chain"
+   ]
+  },
+  "resigned_without_key": {
+   "rejected": true,
+   "failed_checks": [
+    "ed25519_signature",
+    "sealed_rows_rescored"
+   ]
+  },
+  "source_smuggled": {
+   "rejected": true,
+   "failed_checks": [
+    "no_unlisted_files"
+   ]
+  }
+ },
+ "all_rejected": true,
+ "untampered_passes": true,
+ "n": 11
+}

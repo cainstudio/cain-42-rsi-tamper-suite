@@ -1,0 +1,20 @@
+{
+ "cases": [
+  {
+   "case": "row_correct",
+   "rejected": true
+  },
+  {
+   "case": "verdict",
+   "rejected": true
+  },
+  {
+   "case": "memory_value",
+   "rejected": true
+  },
+  {
+   "case": "salt",
+   "rejected": true
+  }
+ ]
+}

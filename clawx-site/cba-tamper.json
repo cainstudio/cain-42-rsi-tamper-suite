@@ -1,0 +1,62 @@
+{
+ "schema": "cain42.cba.tamper.v1",
+ "count": 11,
+ "rejected": 11,
+ "results": [
+  {
+   "mutation": "verdict",
+   "rejected": true,
+   "tail": "279/280 checks passed"
+  },
+  {
+   "mutation": "h1",
+   "rejected": true,
+   "tail": "279/280 checks passed"
+  },
+  {
+   "mutation": "h2",
+   "rejected": true,
+   "tail": "277/280 checks passed"
+  },
+  {
+   "mutation": "top8_over",
+   "rejected": true,
+   "tail": "279/280 checks passed"
+  },
+  {
+   "mutation": "top1_true",
+   "rejected": true,
+   "tail": "279/280 checks passed"
+  },
+  {
+   "mutation": "near_oracle",
+   "rejected": true,
+   "tail": "279/280 checks passed"
+  },
+  {
+   "mutation": "world",
+   "rejected": true,
+   "tail": "279/280 checks passed"
+  },
+  {
+   "mutation": "memory_count",
+   "rejected": true,
+   "tail": "279/280 checks passed"
+  },
+  {
+   "mutation": "memory_value",
+   "rejected": true,
+   "tail": ""
+  },
+  {
+   "mutation": "memory_hash",
+   "rejected": true,
+   "tail": "279/280 checks passed"
+  },
+  {
+   "mutation": "salt",
+   "rejected": true,
+   "tail": "176/280 checks passed"
+  }
+ ]
+}

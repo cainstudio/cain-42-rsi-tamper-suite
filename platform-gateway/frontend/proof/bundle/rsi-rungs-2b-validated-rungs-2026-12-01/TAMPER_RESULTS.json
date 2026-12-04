@@ -1,0 +1,26 @@
+[
+  {
+    "mutation": "tamper_report",
+    "rejected": true
+  },
+  {
+    "mutation": "tamper_rows",
+    "rejected": true
+  },
+  {
+    "mutation": "tamper_prereg",
+    "rejected": true
+  },
+  {
+    "mutation": "tamper_merkle",
+    "rejected": true
+  },
+  {
+    "mutation": "tamper_manifest_sig",
+    "rejected": true
+  },
+  {
+    "mutation": "tamper_delete_limitations",
+    "rejected": true
+  }
+]

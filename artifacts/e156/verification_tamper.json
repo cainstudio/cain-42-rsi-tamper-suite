@@ -1,0 +1,12 @@
+{
+ "baseline_passes": true,
+ "flip_a_discovery": "REJECTED",
+ "drop_a_row": "REJECTED",
+ "change_primary": "REJECTED",
+ "change_snapshot": "REJECTED",
+ "edit_prereg": "REJECTED",
+ "edit_forecast": "REJECTED",
+ "swap_salt": "REJECTED",
+ "claim_agi": "REJECTED",
+ "all_rejected": true
+}

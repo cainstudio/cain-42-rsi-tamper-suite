@@ -1,0 +1,134 @@
+{
+ "schema": "cain42.e333.tamper.v1",
+ "count": 18,
+ "rejected": 18,
+ "all_rejected": true,
+ "cases": [
+  {
+   "case": "final_report_text",
+   "signed": false,
+   "rejected": true,
+   "first_failed_check": "file_digests",
+   "returncode": 1
+  },
+  {
+   "case": "add_source",
+   "signed": false,
+   "rejected": true,
+   "first_failed_check": "file_count",
+   "returncode": 1
+  },
+  {
+   "case": "salt",
+   "signed": false,
+   "rejected": true,
+   "first_failed_check": "file_digests",
+   "returncode": 1
+  },
+  {
+   "case": "chain",
+   "signed": false,
+   "rejected": true,
+   "first_failed_check": "file_digests",
+   "returncode": 1
+  },
+  {
+   "case": "chain_mid",
+   "signed": false,
+   "rejected": true,
+   "first_failed_check": "file_digests",
+   "returncode": 1
+  },
+  {
+   "case": "signature",
+   "signed": false,
+   "rejected": true,
+   "first_failed_check": "manifest_signature",
+   "returncode": 1
+  },
+  {
+   "case": "prereg",
+   "signed": false,
+   "rejected": true,
+   "first_failed_check": "file_digests",
+   "returncode": 1
+  },
+  {
+   "case": "verdict_flip",
+   "signed": true,
+   "rejected": true,
+   "first_failed_check": "file_count",
+   "returncode": 1
+  },
+  {
+   "case": "counts",
+   "signed": true,
+   "rejected": true,
+   "first_failed_check": "file_count",
+   "returncode": 1
+  },
+  {
+   "case": "closed_false",
+   "signed": true,
+   "rejected": true,
+   "first_failed_check": "file_count",
+   "returncode": 1
+  },
+  {
+   "case": "onerow_held_out",
+   "signed": true,
+   "rejected": true,
+   "first_failed_check": "file_count",
+   "returncode": 1
+  },
+  {
+   "case": "onerow_two_rows",
+   "signed": true,
+   "rejected": true,
+   "first_failed_check": "file_count",
+   "returncode": 1
+  },
+  {
+   "case": "coverage_mask",
+   "signed": true,
+   "rejected": true,
+   "first_failed_check": "file_count",
+   "returncode": 1
+  },
+  {
+   "case": "coverage_digest",
+   "signed": true,
+   "rejected": true,
+   "first_failed_check": "file_count",
+   "returncode": 1
+  },
+  {
+   "case": "drop_row",
+   "signed": true,
+   "rejected": true,
+   "first_failed_check": "file_count",
+   "returncode": 1
+  },
+  {
+   "case": "headline",
+   "signed": true,
+   "rejected": true,
+   "first_failed_check": "file_count",
+   "returncode": 1
+  },
+  {
+   "case": "model_calls",
+   "signed": true,
+   "rejected": true,
+   "first_failed_check": "file_count",
+   "returncode": 1
+  },
+  {
+   "case": "external_review",
+   "signed": true,
+   "rejected": true,
+   "first_failed_check": "file_count",
+   "returncode": 1
+  }
+ ]
+}

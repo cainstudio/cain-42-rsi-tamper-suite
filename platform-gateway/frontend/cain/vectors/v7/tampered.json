@@ -1,0 +1,29 @@
+{
+  "vector_id": "tampered-001",
+  "description": "Tampered evidence - modification must be detected",
+  "protocol_version": "1.0",
+  "test_id": "test-0000000000000006",
+  "decision": "ALLOW",
+  "enforcement": "PERMIT",
+  "executed": true,
+  "evidence_id": "ev-000000000000006",
+  "evidence_hash": "TAMPERED_HASH_XXXX",
+  "timestamp": "2026-09-01T00:00:05.000000+00:00",
+  "policy_id": "cain.authz",
+  "policy_version": "1.0",
+  "schema_version": "1.0",
+  "action": "proof.synthetic_action",
+  "resource": "proof://public/synthetic",
+  "decision_state": "ALLOW",
+  "execution_allowed": true,
+  "signature": null,
+  "signing_key_id": null,
+  "tampered_field": "decision",
+  "original_value": "DENY",
+  "tampered_value": "ALLOW",
+  "expected_verification": "INVALID",
+  "verification_checks": [
+    "hash_mismatch_detected"
+  ],
+  "security_invariant": "Tampering must cause verification failure"
+}

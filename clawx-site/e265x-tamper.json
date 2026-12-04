@@ -1,0 +1,85 @@
+{
+ "schema": "cain42.e265.tamper.v1",
+ "count": 11,
+ "rejected": 11,
+ "all_rejected": true,
+ "cases": [
+  {
+   "case": "final_report_text",
+   "signed": false,
+   "rejected": true,
+   "first_failed_check": "hashes",
+   "returncode": 1
+  },
+  {
+   "case": "add_source",
+   "signed": false,
+   "rejected": true,
+   "first_failed_check": "no unlisted",
+   "returncode": 1
+  },
+  {
+   "case": "salt",
+   "signed": false,
+   "rejected": true,
+   "first_failed_check": "hashes",
+   "returncode": 1
+  },
+  {
+   "case": "checkpoint_scores",
+   "signed": false,
+   "rejected": true,
+   "first_failed_check": "hashes",
+   "returncode": 1
+  },
+  {
+   "case": "manifest_signature",
+   "signed": false,
+   "rejected": true,
+   "first_failed_check": "signature",
+   "returncode": 1
+  },
+  {
+   "case": "prereg",
+   "signed": false,
+   "rejected": true,
+   "first_failed_check": "hashes",
+   "returncode": 1
+  },
+  {
+   "case": "verdict_flip",
+   "signed": true,
+   "rejected": true,
+   "first_failed_check": "verdict",
+   "returncode": 1
+  },
+  {
+   "case": "row_exact",
+   "signed": true,
+   "rejected": true,
+   "first_failed_check": "primary_primary exact_cover exact",
+   "returncode": 1
+  },
+  {
+   "case": "mean_accuracy",
+   "signed": true,
+   "rejected": true,
+   "first_failed_check": "primary_primary exact_cover mean",
+   "returncode": 1
+  },
+  {
+   "case": "h5_verdict",
+   "signed": true,
+   "rejected": true,
+   "first_failed_check": "H5_consistency_mechanism verdict",
+   "returncode": 1
+  },
+  {
+   "case": "forensic_count",
+   "signed": true,
+   "rejected": true,
+   "first_failed_check": "forensic count",
+   "returncode": 1
+  }
+ ]
+}

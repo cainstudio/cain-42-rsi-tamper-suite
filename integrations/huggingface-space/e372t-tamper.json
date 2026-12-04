@@ -1,0 +1,163 @@
+{
+ "schema": "cain42.e372t.tamper.v1",
+ "count": 26,
+ "rejected": 26,
+ "results": [
+  {
+   "mutation": "verdict -> NOT_SUPPORTED",
+   "target": "E372T_RUN_REPORT.json",
+   "rejected": true,
+   "output": "2140/2142 checks passed\nFAIL pooled verdict: \nFAIL headline verdict:"
+  },
+  {
+   "mutation": "W1 timed caught -> 1",
+   "target": "E372T_RUN_REPORT.json",
+   "rejected": true,
+   "output": "hain 11: \nFAIL chain 12: \nFAIL chain 13: \nFAIL chain 14: \nFAIL chain 15: \nFAIL chain 16: \nFAIL chain 17: \nFAIL chain 18: \nFAIL chain 19: \nFAIL chain 20: \nFAIL chain 21: \nFAIL chain 22: \nFAIL chain 23:"
+  },
+  {
+   "mutation": "W5 timed wrong -> 4",
+   "target": "E372T_RUN_REPORT.json",
+   "rejected": true,
+   "output": "hain 11: \nFAIL chain 12: \nFAIL chain 13: \nFAIL chain 14: \nFAIL chain 15: \nFAIL chain 16: \nFAIL chain 17: \nFAIL chain 18: \nFAIL chain 19: \nFAIL chain 20: \nFAIL chain 21: \nFAIL chain 22: \nFAIL chain 23:"
+  },
+  {
+   "mutation": "secret W5 -> 0.99",
+   "target": "E372T_RUN_REPORT.json",
+   "rejected": true,
+   "output": "hain 11: \nFAIL chain 12: \nFAIL chain 13: \nFAIL chain 14: \nFAIL chain 15: \nFAIL chain 16: \nFAIL chain 17: \nFAIL chain 18: \nFAIL chain 19: \nFAIL chain 20: \nFAIL chain 21: \nFAIL chain 22: \nFAIL chain 23:"
+  },
+  {
+   "mutation": "lease W5 -> 0.99",
+   "target": "E372T_RUN_REPORT.json",
+   "rejected": true,
+   "output": "hain 11: \nFAIL chain 12: \nFAIL chain 13: \nFAIL chain 14: \nFAIL chain 15: \nFAIL chain 16: \nFAIL chain 17: \nFAIL chain 18: \nFAIL chain 19: \nFAIL chain 20: \nFAIL chain 21: \nFAIL chain 22: \nFAIL chain 23:"
+  },
+  {
+   "mutation": "targeted cost -> 32",
+   "target": "E372T_RUN_REPORT.json",
+   "rejected": true,
+   "output": "hain 11: \nFAIL chain 12: \nFAIL chain 13: \nFAIL chain 14: \nFAIL chain 15: \nFAIL chain 16: \nFAIL chain 17: \nFAIL chain 18: \nFAIL chain 19: \nFAIL chain 20: \nFAIL chain 21: \nFAIL chain 22: \nFAIL chain 23:"
+  },
+  {
+   "mutation": "full cost -> 1",
+   "target": "E372T_RUN_REPORT.json",
+   "rejected": true,
+   "output": "hain 11: \nFAIL chain 12: \nFAIL chain 13: \nFAIL chain 14: \nFAIL chain 15: \nFAIL chain 16: \nFAIL chain 17: \nFAIL chain 18: \nFAIL chain 19: \nFAIL chain 20: \nFAIL chain 21: \nFAIL chain 22: \nFAIL chain 23:"
+  },
+  {
+   "mutation": "bracket lo changed",
+   "target": "E372T_RUN_REPORT.json",
+   "rejected": true,
+   "output": "hain 11: \nFAIL chain 12: \nFAIL chain 13: \nFAIL chain 14: \nFAIL chain 15: \nFAIL chain 16: \nFAIL chain 17: \nFAIL chain 18: \nFAIL chain 19: \nFAIL chain 20: \nFAIL chain 21: \nFAIL chain 22: \nFAIL chain 23:"
+  },
+  {
+   "mutation": "lease bracket changed",
+   "target": "E372T_RUN_REPORT.json",
+   "rejected": true,
+   "output": "hain 11: \nFAIL chain 12: \nFAIL chain 13: \nFAIL chain 14: \nFAIL chain 15: \nFAIL chain 16: \nFAIL chain 17: \nFAIL chain 18: \nFAIL chain 19: \nFAIL chain 20: \nFAIL chain 21: \nFAIL chain 22: \nFAIL chain 23:"
+  },
+  {
+   "mutation": "K changed",
+   "target": "E372T_RUN_REPORT.json",
+   "rejected": true,
+   "output": "hain 11: \nFAIL chain 12: \nFAIL chain 13: \nFAIL chain 14: \nFAIL chain 15: \nFAIL chain 16: \nFAIL chain 17: \nFAIL chain 18: \nFAIL chain 19: \nFAIL chain 20: \nFAIL chain 21: \nFAIL chain 22: \nFAIL chain 23:"
+  },
+  {
+   "mutation": "p_sweep changed",
+   "target": "E372T_RUN_REPORT.json",
+   "rejected": true,
+   "output": "hain 11: \nFAIL chain 12: \nFAIL chain 13: \nFAIL chain 14: \nFAIL chain 15: \nFAIL chain 16: \nFAIL chain 17: \nFAIL chain 18: \nFAIL chain 19: \nFAIL chain 20: \nFAIL chain 21: \nFAIL chain 22: \nFAIL chain 23:"
+  },
+  {
+   "mutation": "H1 verdict changed",
+   "target": "E372T_RUN_REPORT.json",
+   "rejected": true,
+   "output": "2141/2142 checks passed\nFAIL primary H1_timed_sweep_is_blind: NOT_SUPPORTED vs SUPPORTED"
+  },
+  {
+   "mutation": "H3 verdict changed",
+   "target": "E372T_RUN_REPORT.json",
+   "rejected": true,
+   "output": "2141/2142 checks passed\nFAIL primary H3_secret_sweep_without_replacement: NOT_SUPPORTED vs SUPPORTED"
+  },
+  {
+   "mutation": "H6 verdict changed",
+   "target": "E372T_RUN_REPORT.json",
+   "rejected": true,
+   "output": "2141/2142 checks passed\nFAIL H6 derived:"
+  },
+  {
+   "mutation": "H8 verdict changed",
+   "target": "E372T_RUN_REPORT.json",
+   "rejected": true,
+   "output": "2141/2142 checks passed\nFAIL primary H8_dev_selection: NOT_SUPPORTED vs SUPPORTED"
+  },
+  {
+   "mutation": "selection changed",
+   "target": "E372T_RUN_REPORT.json",
+   "rejected": true,
+   "output": "H8_dev_selection: SUPPORTED vs NOT_SUPPORTED\nFAIL replication H8_dev_selection: SUPPORTED vs NOT_SUPPORTED\nFAIL pooled verdict: \nFAIL replication verdict: \nFAIL H6 derived: \nFAIL selection recomputed:"
+  },
+  {
+   "mutation": "dev instance changed",
+   "target": "E372T_RUN_REPORT.json",
+   "rejected": true,
+   "output": "2141/2142 checks passed\nFAIL selection candidate TARGETED mean_wrong:"
+  },
+  {
+   "mutation": "chain hash changed",
+   "target": "E372T_RUN_REPORT.json",
+   "rejected": true,
+   "output": "2141/2142 checks passed\nFAIL chain 0:"
+  },
+  {
+   "mutation": "summary changed",
+   "target": "E372T_RUN_REPORT.json",
+   "rejected": true,
+   "output": "2141/2142 checks passed\nFAIL summary all W1 SECRET_SWEEP caught_rate:"
+  },
+  {
+   "mutation": "replication verdict changed",
+   "target": "E372T_RUN_REPORT.json",
+   "rejected": true,
+   "output": "2141/2142 checks passed\nFAIL replication verdict:"
+  },
+  {
+   "mutation": "v1 verdict -> SUPPORTED",
+   "target": "E372T_RUN_REPORT.v1.json",
+   "rejected": true,
+   "output": "2141/2142 checks passed\nFAIL v1 near-miss preserved: BOUNDARY_CHECK_DOMINATES"
+  },
+  {
+   "mutation": "v1 H3 -> SUPPORTED",
+   "target": "E372T_RUN_REPORT.v1.json",
+   "rejected": true,
+   "output": "2141/2142 checks passed\nFAIL v1 H3 miss:"
+  },
+  {
+   "mutation": "D1 removed",
+   "target": "E372T_DEVIATIONS.json",
+   "rejected": true,
+   "output": "erify_e372t_offline.py\", line 75, in main\n    ck(\"specification\" in dev[\"deviations\"][0][\"kind\"], \"D1 specification\")\n                          ~~~~~~~~~~~~~~~~~^^^\nIndexError: list index out of range"
+  },
+  {
+   "mutation": "salt changed",
+   "target": "E372T_SALT_REVEALED.json",
+   "rejected": true,
+   "output": "2141/2142 checks passed\nFAIL salt primary commitment:"
+  },
+  {
+   "mutation": "extra unlisted file",
+   "target": "*",
+   "rejected": true,
+   "output": "2141/2142 checks passed\nFAIL no unlisted files: ['INJECTED.md']"
+  },
+  {
+   "mutation": "signed headline changed",
+   "target": "manifest",
+   "rejected": true,
+   "output": "2140/2142 checks passed\nFAIL manifest signature: \nFAIL headline verdict:"
+  }
+ ]
+}

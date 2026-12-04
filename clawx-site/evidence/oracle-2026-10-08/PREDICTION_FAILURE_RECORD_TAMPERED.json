@@ -1,0 +1,26 @@
+{
+ "body": {
+  "acted_despite_uncertainty": true,
+  "action_class": "pay",
+  "agent": "agent:a",
+  "causal_assumptions": [],
+  "confidence": 0.95,
+  "consequence_class": "HIGH",
+  "environment": "env-prod",
+  "evidence_quality": "WEAK",
+  "failure_id": "fail-1",
+  "failure_kind": "UNDER_PREDICTION",
+  "foreseeable": true,
+  "model_identity": "world-model-a",
+  "model_version": "1",
+  "nonce": "fail-1",
+  "observed_class": "LOW",
+  "predicted_class": "LOW",
+  "prediction_id": "p1",
+  "timestamp": 1791478997.399901
+ },
+ "digest": "3349333cd7e7fda5b0d88ccea728f5716708a4941935b8a5f9759ccddd424279",
+ "signature": "AlWFb1MyGcAujTo+dcGPdqldPO8qYP/+6CSw9ptol/+uZQXZvAfsY0D0AKVQjPSX2UQb3BSG/3KMQE7YuynlAA==",
+ "signer_pub": "6pNhpPFx0RsS4FQsfLjnGBBhmfNTe/rcLHQlb2SJW64=",
+ "version": 1
+}

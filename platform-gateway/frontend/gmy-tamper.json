@@ -1,0 +1,30 @@
+{
+ "count": 6,
+ "rejected": 6,
+ "results": [
+  {
+   "mutation": "drop_a_row",
+   "rejected": true
+  },
+  {
+   "mutation": "swap_merkle",
+   "rejected": true
+  },
+  {
+   "mutation": "upgrade_negative",
+   "rejected": true
+  },
+  {
+   "mutation": "scope_root",
+   "rejected": true
+  },
+  {
+   "mutation": "add_fake",
+   "rejected": true
+  },
+  {
+   "mutation": "predecessor_swap",
+   "rejected": true
+  }
+ ]
+}

@@ -1,0 +1,148 @@
+{
+ "schema": "cain42.e353p.tamper.v1",
+ "count": 20,
+ "rejected": 20,
+ "all_rejected": true,
+ "cases": [
+  {
+   "case": "parity false",
+   "rejected": true,
+   "tail": [
+    "33/40 checks passed"
+   ]
+  },
+  {
+   "case": "OK fourth accepted",
+   "rejected": true,
+   "tail": [
+    "33/40 checks passed"
+   ]
+  },
+  {
+   "case": "OK policy hash empty",
+   "rejected": true,
+   "tail": [
+    "33/40 checks passed"
+   ]
+  },
+  {
+   "case": "tampered accepted",
+   "rejected": true,
+   "tail": [
+    "33/40 checks passed"
+   ]
+  },
+  {
+   "case": "one approver accepted",
+   "rejected": true,
+   "tail": [
+    "33/40 checks passed"
+   ]
+  },
+  {
+   "case": "expired accepted",
+   "rejected": true,
+   "tail": [
+    "33/40 checks passed"
+   ]
+  },
+  {
+   "case": "missing accepted",
+   "rejected": true,
+   "tail": [
+    "33/40 checks passed"
+   ]
+  },
+  {
+   "case": "no policy refused",
+   "rejected": true,
+   "tail": [
+    "33/40 checks passed"
+   ]
+  },
+  {
+   "case": "policy signature tampered",
+   "rejected": true,
+   "tail": [
+    "39/40 checks passed"
+   ]
+  },
+  {
+   "case": "policy statement edited",
+   "rejected": true,
+   "tail": [
+    "39/40 checks passed"
+   ]
+  },
+  {
+   "case": "cell deleted",
+   "rejected": true,
+   "tail": [
+    "32/40 checks passed"
+   ]
+  },
+  {
+   "case": "verdict flipped",
+   "rejected": true,
+   "tail": [
+    "38/40 checks passed"
+   ]
+  },
+  {
+   "case": "salt flipped",
+   "rejected": true,
+   "tail": [
+    "39/40 checks passed"
+   ]
+  },
+  {
+   "case": "prereg edited",
+   "rejected": true,
+   "tail": [
+    "39/40 checks passed"
+   ]
+  },
+  {
+   "case": "headline edited",
+   "rejected": true,
+   "tail": [
+    "39/40 checks passed"
+   ]
+  },
+  {
+   "case": "chain link removed",
+   "rejected": true,
+   "tail": [
+    "39/40 checks passed"
+   ]
+  },
+  {
+   "case": "summary edited",
+   "rejected": true,
+   "tail": [
+    "39/40 checks passed"
+   ]
+  },
+  {
+   "case": "external review obtained",
+   "rejected": true,
+   "tail": [
+    "39/40 checks passed"
+   ]
+  },
+  {
+   "case": "status line removed",
+   "rejected": true,
+   "tail": [
+    "39/40 checks passed"
+   ]
+  },
+  {
+   "case": "file changed after signing",
+   "rejected": true,
+   "tail": [
+    "38/40 checks passed"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,97 @@
+{
+ "schema": "cain42.e461c.tamper.v1",
+ "count": 18,
+ "rejected": 18,
+ "cases": [
+  {
+   "name": "verdict_flip",
+   "rejected": true,
+   "detail": "FAIL: verdict rule"
+  },
+  {
+   "name": "h1_flip",
+   "rejected": true,
+   "detail": "FAIL: verdict rule"
+  },
+  {
+   "name": "h5_flip",
+   "rejected": true,
+   "detail": "FAIL: verdict rule"
+  },
+  {
+   "name": "presence_draco",
+   "rejected": true,
+   "detail": "FAIL: H1 verdict"
+  },
+  {
+   "name": "marginal_draco",
+   "rejected": true,
+   "detail": "FAIL: H1 verdict"
+  },
+  {
+   "name": "marginal_solved",
+   "rejected": true,
+   "detail": "FAIL: salt1 marginal solved"
+  },
+  {
+   "name": "uniform_solved",
+   "rejected": true,
+   "detail": "FAIL: salt2 uniform solved"
+  },
+  {
+   "name": "marginal_alloc",
+   "rejected": true,
+   "detail": "FAIL: salt1 marginal allocation"
+  },
+  {
+   "name": "task_row",
+   "rejected": true,
+   "detail": "FAIL: salt1 solution counts"
+  },
+  {
+   "name": "memory_entry",
+   "rejected": true,
+   "detail": "FAIL: salt1 every signature and chain link"
+  },
+  {
+   "name": "claim_credit",
+   "rejected": true,
+   "detail": "FAIL: salt1 insider claim recorded"
+  },
+  {
+   "name": "chain_flag",
+   "rejected": true,
+   "detail": "FAIL: H5 verdict"
+  },
+  {
+   "name": "tenant_flag",
+   "rejected": true,
+   "detail": "FAIL: H5 verdict"
+  },
+  {
+   "name": "duplicate_flag",
+   "rejected": true,
+   "detail": "FAIL: H5 verdict"
+  },
+  {
+   "name": "drill_pids",
+   "rejected": true,
+   "detail": "FAIL: H5 verdict"
+  },
+  {
+   "name": "salt_swapped",
+   "rejected": true,
+   "detail": "FAIL: salt1 presence solved"
+  },
+  {
+   "name": "manifest_merkle",
+   "rejected": true,
+   "detail": "FAIL: MERKLE_ROOT.txt"
+  },
+  {
+   "name": "manifest_signature",
+   "rejected": true,
+   "detail": "FAIL: manifest signature"
+  }
+ ]
+}

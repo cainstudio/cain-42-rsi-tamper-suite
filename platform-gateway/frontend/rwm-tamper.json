@@ -1,0 +1,47 @@
+{
+ "schema": "cain42.rwm.tamper.v1",
+ "count": 8,
+ "rejected": 8,
+ "results": [
+  {
+   "mutation": "verdict",
+   "rejected": true,
+   "tail": "43/45 checks passed"
+  },
+  {
+   "mutation": "h3",
+   "rejected": true,
+   "tail": "41/45 checks passed"
+  },
+  {
+   "mutation": "fence_writes",
+   "rejected": true,
+   "tail": "41/45 checks passed"
+  },
+  {
+   "mutation": "latency",
+   "rejected": true,
+   "tail": "41/45 checks passed"
+  },
+  {
+   "mutation": "window_root",
+   "rejected": true,
+   "tail": "43/45 checks passed"
+  },
+  {
+   "mutation": "admitted",
+   "rejected": true,
+   "tail": "43/45 checks passed"
+  },
+  {
+   "mutation": "row",
+   "rejected": true,
+   "tail": "36/45 checks passed"
+  },
+  {
+   "mutation": "memory",
+   "rejected": true,
+   "tail": "39/45 checks passed"
+  }
+ ]
+}

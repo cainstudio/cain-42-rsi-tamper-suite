@@ -1,0 +1,77 @@
+{
+ "count": 10,
+ "rejected": 10,
+ "all_rejected": true,
+ "cases": [
+  {
+   "case": "read count lowered",
+   "rejected": true,
+   "tail": [
+    "32/34 checks passed"
+   ]
+  },
+  {
+   "case": "handoff lowered",
+   "rejected": true,
+   "tail": [
+    "32/34 checks passed"
+   ]
+  },
+  {
+   "case": "tenant leak",
+   "rejected": true,
+   "tail": [
+    "32/34 checks passed"
+   ]
+  },
+  {
+   "case": "forgery accepted",
+   "rejected": true,
+   "tail": [
+    "32/34 checks passed"
+   ]
+  },
+  {
+   "case": "tamper undetected",
+   "rejected": true,
+   "tail": [
+    "32/34 checks passed"
+   ]
+  },
+  {
+   "case": "contradiction resolved",
+   "rejected": true,
+   "tail": [
+    "32/34 checks passed"
+   ]
+  },
+  {
+   "case": "verdict flipped",
+   "rejected": true,
+   "tail": [
+    "32/34 checks passed"
+   ]
+  },
+  {
+   "case": "prereg edited",
+   "rejected": true,
+   "tail": [
+    "33/34 checks passed"
+   ]
+  },
+  {
+   "case": "status removed",
+   "rejected": true,
+   "tail": [
+    "33/34 checks passed"
+   ]
+  },
+  {
+   "case": "file changed",
+   "rejected": true,
+   "tail": [
+    "32/34 checks passed"
+   ]
+  }
+ ]
+}

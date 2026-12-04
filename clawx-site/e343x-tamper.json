@@ -1,0 +1,121 @@
+{
+ "schema": "cain42.e343x.tamper.v1",
+ "count": 19,
+ "rejected": 19,
+ "results": [
+  {
+   "mutation": "final_report_verdict",
+   "rejected": true,
+   "returncode": 1,
+   "detail": "35/36 checks passed"
+  },
+  {
+   "mutation": "add_source",
+   "rejected": true,
+   "returncode": 1,
+   "detail": "35/36 checks passed"
+  },
+  {
+   "mutation": "salt",
+   "rejected": true,
+   "returncode": 1,
+   "detail": "35/36 checks passed"
+  },
+  {
+   "mutation": "row_chain",
+   "rejected": true,
+   "returncode": 1,
+   "detail": "35/36 checks passed"
+  },
+  {
+   "mutation": "manifest_signature",
+   "rejected": true,
+   "returncode": 1,
+   "detail": "cryptography.exceptions.InvalidSignature"
+  },
+  {
+   "mutation": "prereg",
+   "rejected": true,
+   "returncode": 1,
+   "detail": "35/36 checks passed"
+  },
+  {
+   "mutation": "external",
+   "rejected": true,
+   "returncode": 1,
+   "detail": "35/36 checks passed"
+  },
+  {
+   "mutation": "verdict_flip",
+   "rejected": true,
+   "returncode": 1,
+   "detail": "33/36 checks passed"
+  },
+  {
+   "mutation": "row_flip",
+   "rejected": true,
+   "returncode": 1,
+   "detail": "30/36 checks passed"
+  },
+  {
+   "mutation": "unsound_hidden",
+   "rejected": true,
+   "returncode": 1,
+   "detail": "31/36 checks passed"
+  },
+  {
+   "mutation": "finding_flip",
+   "rejected": true,
+   "returncode": 1,
+   "detail": "35/36 checks passed"
+  },
+  {
+   "mutation": "hypothesis_flip",
+   "rejected": true,
+   "returncode": 1,
+   "detail": "35/36 checks passed"
+  },
+  {
+   "mutation": "row_deleted",
+   "rejected": true,
+   "returncode": 1,
+   "detail": "31/36 checks passed"
+  },
+  {
+   "mutation": "acceptance_flip",
+   "rejected": true,
+   "returncode": 1,
+   "detail": "35/36 checks passed"
+  },
+  {
+   "mutation": "deviations_removed",
+   "rejected": true,
+   "returncode": 1,
+   "detail": "35/36 checks passed"
+  },
+  {
+   "mutation": "summary_tamper",
+   "rejected": true,
+   "returncode": 1,
+   "detail": "35/36 checks passed"
+  },
+  {
+   "mutation": "chain_row",
+   "rejected": true,
+   "returncode": 1,
+   "detail": "35/36 checks passed"
+  },
+  {
+   "mutation": "designation",
+   "rejected": true,
+   "returncode": 1,
+   "detail": "35/36 checks passed"
+  },
+  {
+   "mutation": "config_missing",
+   "rejected": true,
+   "returncode": 1,
+   "detail": "KeyError: 'E10_R5'"
+  }
+ ]
+}

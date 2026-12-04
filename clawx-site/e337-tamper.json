@@ -1,0 +1,67 @@
+{
+ "schema": "cain42.e337.tamper.v1",
+ "count": 12,
+ "rejected": 12,
+ "cases": [
+  {
+   "name": "file_byte",
+   "rejected": true,
+   "detail": "}"
+  },
+  {
+   "name": "bad_merkle",
+   "rejected": true,
+   "detail": "}"
+  },
+  {
+   "name": "engine_source",
+   "rejected": true,
+   "detail": "}"
+  },
+  {
+   "name": "coverage",
+   "rejected": true,
+   "detail": "}"
+  },
+  {
+   "name": "sample_total",
+   "rejected": true,
+   "detail": "}"
+  },
+  {
+   "name": "verdict",
+   "rejected": true,
+   "detail": "}"
+  },
+  {
+   "name": "hypothesis",
+   "rejected": true,
+   "detail": "}"
+  },
+  {
+   "name": "truth_spec",
+   "rejected": true,
+   "detail": "}"
+  },
+  {
+   "name": "certificate_row",
+   "rejected": true,
+   "detail": "}"
+  },
+  {
+   "name": "salt",
+   "rejected": true,
+   "detail": "}"
+  },
+  {
+   "name": "class_manifest",
+   "rejected": true,
+   "detail": "}"
+  },
+  {
+   "name": "decoy_audit",
+   "rejected": true,
+   "detail": "}"
+  }
+ ]
+}

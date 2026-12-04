@@ -1,0 +1,26 @@
+{
+ "cases": [
+  {
+   "case": "arm_flag",
+   "rejected": true,
+   "exit": 1
+  },
+  {
+   "case": "summary",
+   "rejected": true,
+   "exit": 1
+  },
+  {
+   "case": "memory_value",
+   "rejected": true,
+   "exit": 1
+  },
+  {
+   "case": "query_truth",
+   "rejected": true,
+   "exit": 1
+  }
+ ],
+ "count": 4,
+ "rejected": 4
+}

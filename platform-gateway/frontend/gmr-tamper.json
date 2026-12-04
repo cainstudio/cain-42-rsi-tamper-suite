@@ -1,0 +1,77 @@
+{
+ "schema": "cain42.gmr.tamper.v1",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "count": 16,
+ "rejected": 16,
+ "clean_copy_passes": true,
+ "cases": [
+  {
+   "mutation": "NONE (clean copy)",
+   "rejected": false
+  },
+  {
+   "mutation": "verdict",
+   "rejected": true
+  },
+  {
+   "mutation": "ladder gen2 L12",
+   "rejected": true
+  },
+  {
+   "mutation": "task row solved",
+   "rejected": true
+  },
+  {
+   "mutation": "attack table",
+   "rejected": true
+  },
+  {
+   "mutation": "chain-only misses",
+   "rejected": true
+  },
+  {
+   "mutation": "hypothesis verdict",
+   "rejected": true
+  },
+  {
+   "mutation": "receipt step detail",
+   "rejected": true
+  },
+  {
+   "mutation": "memory row value",
+   "rejected": true
+  },
+  {
+   "mutation": "memory row delete",
+   "rejected": true
+  },
+  {
+   "mutation": "memory authority flag",
+   "rejected": true
+  },
+  {
+   "mutation": "preregistration text",
+   "rejected": true
+  },
+  {
+   "mutation": "salt reveal",
+   "rejected": true
+  },
+  {
+   "mutation": "cost ratio",
+   "rejected": true
+  },
+  {
+   "mutation": "manifest file hash",
+   "rejected": true
+  },
+  {
+   "mutation": "merkle root",
+   "rejected": true
+  },
+  {
+   "mutation": "missing public summary",
+   "rejected": true
+  }
+ ]
+}

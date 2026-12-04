@@ -1,0 +1,47 @@
+{
+ "schema": "cain42.e376n.tamper.v1",
+ "count": 10,
+ "rejected": 10,
+ "results": [
+  {
+   "mutation": "verdict",
+   "rejected": true
+  },
+  {
+   "mutation": "H2",
+   "rejected": true
+  },
+  {
+   "mutation": "H5",
+   "rejected": true
+  },
+  {
+   "mutation": "R3 5%",
+   "rejected": true
+  },
+  {
+   "mutation": "dual 5%",
+   "rejected": true
+  },
+  {
+   "mutation": "TOL1 low",
+   "rejected": true
+  },
+  {
+   "mutation": "chain",
+   "rejected": true
+  },
+  {
+   "mutation": "replication",
+   "rejected": true
+  },
+  {
+   "mutation": "salt",
+   "rejected": true
+  },
+  {
+   "mutation": "signed headline",
+   "rejected": true
+  }
+ ]
+}

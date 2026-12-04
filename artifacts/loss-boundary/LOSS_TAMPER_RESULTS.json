@@ -1,0 +1,63 @@
+{
+ "count": 8,
+ "rejected": 8,
+ "all_rejected": true,
+ "cases": [
+  {
+   "case": "LOSS_1 altered",
+   "rejected": true,
+   "tail": [
+    "VERIFY FAILED: salt1: loss1 0"
+   ]
+  },
+  {
+   "case": "arm altered",
+   "rejected": true,
+   "tail": [
+    "VERIFY FAILED: salt1: arm LOSS_2"
+   ]
+  },
+  {
+   "case": "replacement altered",
+   "rejected": true,
+   "tail": [
+    "VERIFY FAILED: salt1: replacement 0"
+   ]
+  },
+  {
+   "case": "H2 verdict flipped",
+   "rejected": true,
+   "tail": [
+    "VERIFY FAILED: reported H2_monotone_degradation"
+   ]
+  },
+  {
+   "case": "memory value altered",
+   "rejected": true,
+   "tail": [
+    "VERIFY FAILED: chain 1"
+   ]
+  },
+  {
+   "case": "verdict flipped",
+   "rejected": true,
+   "tail": [
+    "VERIFY FAILED: verdict"
+   ]
+  },
+  {
+   "case": "preregistration edited",
+   "rejected": true,
+   "tail": [
+    "VERIFY FAILED: preregistration hash"
+   ]
+  },
+  {
+   "case": "unlisted extra file",
+   "rejected": true,
+   "tail": [
+    "VERIFY FAILED: file hashes"
+   ]
+  }
+ ]
+}

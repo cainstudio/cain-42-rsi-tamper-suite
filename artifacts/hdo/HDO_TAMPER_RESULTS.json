@@ -1,0 +1,87 @@
+{
+ "schema": "cain42.hdo.tamper.v1",
+ "count": 16,
+ "rejected": 16,
+ "cases": [
+  {
+   "name": "verdict_flip",
+   "rejected": true,
+   "detail": " - verdict: 'NOT_SUPPORTED' != 'HANDOFF_DIVIDEND_SUPPORTED'"
+  },
+  {
+   "name": "h1_flip",
+   "rejected": true,
+   "detail": " - H1_handoff_dividend verdict: 'NOT_SUPPORTED' != 'SUPPORTED'"
+  },
+  {
+   "name": "exact_mean",
+   "rejected": true,
+   "detail": " - salt1 exact solved_mean: 21.375 != 99.0"
+  },
+  {
+   "name": "no_handoff_cost",
+   "rejected": true,
+   "detail": " - salt2 no_handoff cost_mean: 72 != 48"
+  },
+  {
+   "name": "hash_array",
+   "rejected": true,
+   "detail": " - salt1 hash solved: [14, 10, 12, 11, 14, 13, 15, 11, 12, 13, 13, 13, 14, 13, 13, 17, 20, 9, 13, 15, 10, 13, 12, 15, 13, 13, 11, 15, 13, 9, 12, 14, 9, 12, 18, "
+  },
+  {
+   "name": "poison_solved",
+   "rejected": true,
+   "detail": " - salt1 poison_trust solved_mean: 0 != 24.0"
+  },
+  {
+   "name": "poison_false",
+   "rejected": true,
+   "detail": " - salt1 poison_trust false_accepted: 24 != 0"
+  },
+  {
+   "name": "memory_entry",
+   "rejected": true,
+   "detail": " - salt1 live == replay: 22 != 21"
+  },
+  {
+   "name": "replay_solved",
+   "rejected": true,
+   "detail": " - salt1 replay solved: 22 != 1"
+  },
+  {
+   "name": "tenant_leak",
+   "rejected": true,
+   "detail": " - salt1 tenant isolation: 1 != 0"
+  },
+  {
+   "name": "tamper_flag",
+   "rejected": true,
+   "detail": " - salt1 tamper detected: False != True"
+  },
+  {
+   "name": "churn_solved",
+   "rejected": true,
+   "detail": " - salt2 churn_exact solved_mean: 21.604166666666668 != 1.0"
+  },
+  {
+   "name": "drill_pids",
+   "rejected": true,
+   "detail": " - drill distinct PIDs: 1 != 4"
+  },
+  {
+   "name": "salt_swapped",
+   "rejected": true,
+   "detail": " - salt1 poison_verified cost_per_solve: 5.827993254637437 != 5.592233009708738"
+  },
+  {
+   "name": "manifest_merkle",
+   "rejected": true,
+   "detail": " - manifest signature:"
+  },
+  {
+   "name": "manifest_signature",
+   "rejected": true,
+   "detail": " - manifest signature:"
+  }
+ ]
+}

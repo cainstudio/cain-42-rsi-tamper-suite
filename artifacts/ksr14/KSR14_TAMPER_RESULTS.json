@@ -1,0 +1,31 @@
+{
+ "total": 6,
+ "rejected": 5,
+ "all_rejected": false,
+ "cases": [
+  {
+   "mutation": "row_unsigned",
+   "rejected": true
+  },
+  {
+   "mutation": "flip_H2_resigned",
+   "rejected": true
+  },
+  {
+   "mutation": "verdict_resigned",
+   "rejected": false
+  },
+  {
+   "mutation": "mean_resigned",
+   "rejected": true
+  },
+  {
+   "mutation": "external_resigned",
+   "rejected": true
+  },
+  {
+   "mutation": "delete_verifier",
+   "rejected": true
+  }
+ ]
+}

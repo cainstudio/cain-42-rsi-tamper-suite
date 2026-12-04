@@ -1,0 +1,70 @@
+{
+ "count": 9,
+ "rejected": 9,
+ "all_rejected": true,
+ "cases": [
+  {
+   "case": "replay sequences differ",
+   "rejected": true,
+   "tail": [
+    "30/32 checks passed"
+   ]
+  },
+  {
+   "case": "replay hit removed",
+   "rejected": true,
+   "tail": [
+    "30/32 checks passed"
+   ]
+  },
+  {
+   "case": "control sequences equal",
+   "rejected": true,
+   "tail": [
+    "30/32 checks passed"
+   ]
+  },
+  {
+   "case": "tenant sequence reused",
+   "rejected": true,
+   "tail": [
+    "30/32 checks passed"
+   ]
+  },
+  {
+   "case": "index hits zero",
+   "rejected": true,
+   "tail": [
+    "31/32 checks passed"
+   ]
+  },
+  {
+   "case": "verdict flipped",
+   "rejected": true,
+   "tail": [
+    "30/32 checks passed"
+   ]
+  },
+  {
+   "case": "prereg edited",
+   "rejected": true,
+   "tail": [
+    "31/32 checks passed"
+   ]
+  },
+  {
+   "case": "status removed",
+   "rejected": true,
+   "tail": [
+    "31/32 checks passed"
+   ]
+  },
+  {
+   "case": "file changed",
+   "rejected": true,
+   "tail": [
+    "30/32 checks passed"
+   ]
+  }
+ ]
+}

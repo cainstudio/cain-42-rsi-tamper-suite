@@ -1,0 +1,68 @@
+{
+ "schema": "cain42.rde.tamper.v1",
+ "cases": 12,
+ "rejected": 12,
+ "all_rejected": true,
+ "results": [
+  {
+   "case": "verdict",
+   "rejected": true,
+   "exit": 1
+  },
+  {
+   "case": "mean",
+   "rejected": true,
+   "exit": 1
+  },
+  {
+   "case": "hypothesis_mean",
+   "rejected": true,
+   "exit": 1
+  },
+  {
+   "case": "row",
+   "rejected": true,
+   "exit": 1
+  },
+  {
+   "case": "rows_binding",
+   "rejected": true,
+   "exit": 1
+  },
+  {
+   "case": "salt_commitment",
+   "rejected": true,
+   "exit": 1
+  },
+  {
+   "case": "engine_hash",
+   "rejected": true,
+   "exit": 1
+  },
+  {
+   "case": "status_line",
+   "rejected": true,
+   "exit": 1
+  },
+  {
+   "case": "model_calls",
+   "rejected": true,
+   "exit": 1
+  },
+  {
+   "case": "signature",
+   "rejected": true,
+   "exit": 1
+  },
+  {
+   "case": "delete_file",
+   "rejected": true,
+   "exit": 1
+  },
+  {
+   "case": "file_hash",
+   "rejected": true,
+   "exit": 1
+  }
+ ]
+}

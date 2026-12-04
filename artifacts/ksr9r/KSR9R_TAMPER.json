@@ -1,0 +1,23 @@
+{
+ "clean": 0,
+ "cases": [
+  {
+   "case": "admission",
+   "rejected": true
+  },
+  {
+   "case": "sealed",
+   "rejected": true
+  },
+  {
+   "case": "manifest",
+   "rejected": true
+  },
+  {
+   "case": "h05",
+   "rejected": true
+  }
+ ],
+ "rejected": 4,
+ "total": 4
+}

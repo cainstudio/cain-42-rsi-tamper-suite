@@ -1,0 +1,113 @@
+{
+ "schema": "cain42.e322.tamper.v1",
+ "count": 15,
+ "rejected": 15,
+ "all_rejected": true,
+ "cases": [
+  {
+   "case": "final_report_text",
+   "signed": false,
+   "rejected": true,
+   "first_failed_check": "file hashes",
+   "returncode": 1
+  },
+  {
+   "case": "add_source",
+   "signed": false,
+   "rejected": true,
+   "first_failed_check": "no unlisted file",
+   "returncode": 1
+  },
+  {
+   "case": "salt",
+   "signed": false,
+   "rejected": true,
+   "first_failed_check": "file hashes",
+   "returncode": 1
+  },
+  {
+   "case": "chain",
+   "signed": false,
+   "rejected": true,
+   "first_failed_check": "file hashes",
+   "returncode": 1
+  },
+  {
+   "case": "manifest_signature",
+   "signed": false,
+   "rejected": true,
+   "first_failed_check": "signature",
+   "returncode": 1
+  },
+  {
+   "case": "prereg",
+   "signed": false,
+   "rejected": true,
+   "first_failed_check": "file hashes",
+   "returncode": 1
+  },
+  {
+   "case": "verdict_flip",
+   "signed": true,
+   "rejected": true,
+   "first_failed_check": "verdict",
+   "returncode": 1
+  },
+  {
+   "case": "false_accept_row",
+   "signed": true,
+   "rejected": true,
+   "first_failed_check": "primary A|honest4|B05",
+   "returncode": 1
+  },
+  {
+   "case": "h1_verdict",
+   "signed": true,
+   "rejected": true,
+   "first_failed_check": "H1_full_anchor_exact verdict",
+   "returncode": 1
+  },
+  {
+   "case": "accepted_correct",
+   "signed": true,
+   "rejected": true,
+   "first_failed_check": "primary B|two_decoy4|B05",
+   "returncode": 1
+  },
+  {
+   "case": "h4_counts",
+   "signed": true,
+   "rejected": true,
+   "first_failed_check": "H4 count",
+   "returncode": 1
+  },
+  {
+   "case": "claim_count",
+   "signed": true,
+   "rejected": true,
+   "first_failed_check": "resources counts",
+   "returncode": 1
+  },
+  {
+   "case": "drop_row",
+   "signed": true,
+   "rejected": true,
+   "first_failed_check": "primary rows",
+   "returncode": 1
+  },
+  {
+   "case": "label",
+   "signed": true,
+   "rejected": true,
+   "first_failed_check": "verdict",
+   "returncode": 1
+  },
+  {
+   "case": "model_calls",
+   "signed": true,
+   "rejected": true,
+   "first_failed_check": "zero model calls",
+   "returncode": 1
+  }
+ ]
+}

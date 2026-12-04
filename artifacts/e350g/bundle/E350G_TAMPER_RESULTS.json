@@ -1,0 +1,155 @@
+{
+ "schema": "cain42.e350g.tamper.v1",
+ "count": 21,
+ "rejected": 21,
+ "all_rejected": true,
+ "cases": [
+  {
+   "case": "resume parity false",
+   "rejected": true,
+   "tail": [
+    "29/36 checks passed"
+   ]
+  },
+  {
+   "case": "second lift accepted",
+   "rejected": true,
+   "tail": [
+    "29/36 checks passed"
+   ]
+  },
+  {
+   "case": "replay accepted",
+   "rejected": true,
+   "tail": [
+    "29/36 checks passed"
+   ]
+  },
+  {
+   "case": "no reason accepted",
+   "rejected": true,
+   "tail": [
+    "29/36 checks passed"
+   ]
+  },
+  {
+   "case": "no ticket accepted",
+   "rejected": true,
+   "tail": [
+    "29/36 checks passed"
+   ]
+  },
+  {
+   "case": "new epoch not lifted",
+   "rejected": true,
+   "tail": [
+    "25/36 checks passed"
+   ]
+  },
+  {
+   "case": "ledger entry hash tampered",
+   "rejected": true,
+   "tail": [
+    "32/36 checks passed"
+   ]
+  },
+  {
+   "case": "ledger reason emptied",
+   "rejected": true,
+   "tail": [
+    "32/36 checks passed"
+   ]
+  },
+  {
+   "case": "ledger row deleted",
+   "rejected": true,
+   "tail": [
+    "32/36 checks passed"
+   ]
+  },
+  {
+   "case": "lift signature tampered",
+   "rejected": true,
+   "tail": [
+    "34/36 checks passed"
+   ]
+  },
+  {
+   "case": "approver public key tampered",
+   "rejected": true,
+   "tail": [
+    "34/36 checks passed"
+   ]
+  },
+  {
+   "case": "cell deleted",
+   "rejected": true,
+   "tail": [
+    "24/36 checks passed"
+   ]
+  },
+  {
+   "case": "verdict flipped",
+   "rejected": true,
+   "tail": [
+    "34/36 checks passed"
+   ]
+  },
+  {
+   "case": "salt flipped",
+   "rejected": true,
+   "tail": [
+    "35/36 checks passed"
+   ]
+  },
+  {
+   "case": "prereg edited",
+   "rejected": true,
+   "tail": [
+    "35/36 checks passed"
+   ]
+  },
+  {
+   "case": "headline edited",
+   "rejected": true,
+   "tail": [
+    "35/36 checks passed"
+   ]
+  },
+  {
+   "case": "chain link removed",
+   "rejected": true,
+   "tail": [
+    "35/36 checks passed"
+   ]
+  },
+  {
+   "case": "summary edited",
+   "rejected": true,
+   "tail": [
+    "35/36 checks passed"
+   ]
+  },
+  {
+   "case": "external review obtained",
+   "rejected": true,
+   "tail": [
+    "35/36 checks passed"
+   ]
+  },
+  {
+   "case": "status line removed",
+   "rejected": true,
+   "tail": [
+    "35/36 checks passed"
+   ]
+  },
+  {
+   "case": "file changed after signing",
+   "rejected": true,
+   "tail": [
+    "34/36 checks passed"
+   ]
+  }
+ ]
+}

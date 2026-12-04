@@ -1,0 +1,36 @@
+{
+  "all_rejected": true,
+  "fixtures": [
+    {
+      "exit_code": 1,
+      "fixture": "1_mutated_stats",
+      "rejected": true
+    },
+    {
+      "exit_code": 1,
+      "fixture": "2_forged_agi_status",
+      "rejected": true
+    },
+    {
+      "exit_code": 1,
+      "fixture": "3_deleted_negatives",
+      "rejected": true
+    },
+    {
+      "exit_code": 1,
+      "fixture": "4_forged_ed25519_sig",
+      "rejected": true
+    },
+    {
+      "exit_code": 1,
+      "fixture": "5_leaked_proprietary_py",
+      "rejected": true
+    },
+    {
+      "exit_code": 1,
+      "fixture": "6_forged_external_review",
+      "rejected": true
+    }
+  ],
+  "schema": "cain42.e171.tamper_results.v1"
+}

@@ -1,0 +1,63 @@
+{
+ "count": 8,
+ "rejected": 8,
+ "all_rejected": true,
+ "cases": [
+  {
+   "case": "memory entry value altered",
+   "rejected": true,
+   "tail": [
+    "30/34 checks passed"
+   ]
+  },
+  {
+   "case": "memory entry deleted",
+   "rejected": true,
+   "tail": [
+    "30/34 checks passed"
+   ]
+  },
+  {
+   "case": "sealed solution program altered",
+   "rejected": true,
+   "tail": [
+    "33/34 checks passed"
+   ]
+  },
+  {
+   "case": "poison admission flipped",
+   "rejected": true,
+   "tail": [
+    "31/34 checks passed"
+   ]
+  },
+  {
+   "case": "library macro ops altered",
+   "rejected": true,
+   "tail": [
+    "32/34 checks passed"
+   ]
+  },
+  {
+   "case": "corrected verdict flipped",
+   "rejected": true,
+   "tail": [
+    "33/34 checks passed"
+   ]
+  },
+  {
+   "case": "preregistration edited",
+   "rejected": true,
+   "tail": [
+    "33/34 checks passed"
+   ]
+  },
+  {
+   "case": "unlisted extra file",
+   "rejected": true,
+   "tail": [
+    "33/34 checks passed"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,38 @@
+{
+ "cases": [
+  {
+   "mutation": "verdict flip",
+   "accepted": false
+  },
+  {
+   "mutation": "sealed mean +0.5",
+   "accepted": false
+  },
+  {
+   "mutation": "hypothesis mean forged",
+   "accepted": false
+  },
+  {
+   "mutation": "row yield +1",
+   "accepted": false
+  },
+  {
+   "mutation": "salt swapped",
+   "accepted": false
+  },
+  {
+   "mutation": "n_sealed shrunk",
+   "accepted": false
+  },
+  {
+   "mutation": "row deleted",
+   "accepted": false
+  },
+  {
+   "mutation": "status line forged",
+   "accepted": false
+  }
+ ],
+ "rejected": 8,
+ "accepted": 0
+}

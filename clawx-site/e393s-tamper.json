@@ -1,0 +1,39 @@
+{
+ "schema": "cain42.e393s.tamper.v1",
+ "count": 8,
+ "rejected": 8,
+ "results": [
+  {
+   "mutation": "verdict",
+   "rejected": true
+  },
+  {
+   "mutation": "support pass",
+   "rejected": true
+  },
+  {
+   "mutation": "merkle",
+   "rejected": true
+  },
+  {
+   "mutation": "seal",
+   "rejected": true
+  },
+  {
+   "mutation": "falsifier",
+   "rejected": true
+  },
+  {
+   "mutation": "negative",
+   "rejected": true
+  },
+  {
+   "mutation": "chain",
+   "rejected": true
+  },
+  {
+   "mutation": "signed headline",
+   "rejected": true
+  }
+ ]
+}

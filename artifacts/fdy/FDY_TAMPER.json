@@ -1,0 +1,17 @@
+{
+ "rejected": 9,
+ "total": 11,
+ "cases": {
+  "verdict_upgraded": true,
+  "hypothesis_flipped": true,
+  "sealed_gain_inflated": false,
+  "decision_flipped": true,
+  "protected_drop_hidden": true,
+  "self_promotion_accepted": true,
+  "store_entry_edited": true,
+  "seal_salt_leaked": true,
+  "final_test_inflated": false,
+  "salt_swapped": true,
+  "unlisted_file": true
+ }
+}

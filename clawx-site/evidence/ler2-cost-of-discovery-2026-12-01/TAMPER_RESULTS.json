@@ -1,0 +1,74 @@
+{
+ "schema": "cain42.ler2.tamper.v1",
+ "study": "LER-2",
+ "cases": [
+  {
+   "case": "verdict",
+   "rejected": true,
+   "exit": 1
+  },
+  {
+   "case": "cum_true",
+   "rejected": true,
+   "exit": 1
+  },
+  {
+   "case": "hypothesis_mean",
+   "rejected": true,
+   "exit": 1
+  },
+  {
+   "case": "row",
+   "rejected": true,
+   "exit": 1
+  },
+  {
+   "case": "per_gen",
+   "rejected": true,
+   "exit": 1
+  },
+  {
+   "case": "salt",
+   "rejected": true,
+   "exit": 1
+  },
+  {
+   "case": "prereg",
+   "rejected": true,
+   "exit": 1
+  },
+  {
+   "case": "engine",
+   "rejected": true,
+   "exit": 1
+  },
+  {
+   "case": "status",
+   "rejected": true,
+   "exit": 1
+  },
+  {
+   "case": "model_calls",
+   "rejected": true,
+   "exit": 1
+  },
+  {
+   "case": "signature",
+   "rejected": true,
+   "exit": 1
+  },
+  {
+   "case": "manifest_hash",
+   "rejected": true,
+   "exit": 1
+  },
+  {
+   "case": "delete",
+   "rejected": true,
+   "exit": 1
+  }
+ ],
+ "passed": 13,
+ "total": 13,
+ "all_rejected": true
+}

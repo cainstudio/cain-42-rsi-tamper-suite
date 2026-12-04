@@ -1,0 +1,30 @@
+{
+ "count": 6,
+ "rejected": 6,
+ "results": [
+  {
+   "mutation": "verdict",
+   "rejected": true
+  },
+  {
+   "mutation": "h1",
+   "rejected": true
+  },
+  {
+   "mutation": "summary",
+   "rejected": true
+  },
+  {
+   "mutation": "row",
+   "rejected": true
+  },
+  {
+   "mutation": "memory",
+   "rejected": true
+  },
+  {
+   "mutation": "salt",
+   "rejected": true
+  }
+ ]
+}

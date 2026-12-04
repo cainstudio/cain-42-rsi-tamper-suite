@@ -1,0 +1,50 @@
+{
+ "schema": "cain42.e431n.tamper.v1",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "post_seal": true,
+ "count": 9,
+ "rejected": 9,
+ "clean_copy_passes": true,
+ "cases": [
+  {
+   "mutation": "NONE (clean copy)",
+   "rejected": false
+  },
+  {
+   "mutation": "verdict",
+   "rejected": true
+  },
+  {
+   "mutation": "raw row",
+   "rejected": true
+  },
+  {
+   "mutation": "H2 audit",
+   "rejected": true
+  },
+  {
+   "mutation": "H3 union",
+   "rejected": true
+  },
+  {
+   "mutation": "H4 examined",
+   "rejected": true
+  },
+  {
+   "mutation": "summary",
+   "rejected": true
+  },
+  {
+   "mutation": "manifest hash",
+   "rejected": true
+  },
+  {
+   "mutation": "merkle",
+   "rejected": true
+  },
+  {
+   "mutation": "missing file",
+   "rejected": true
+  }
+ ]
+}

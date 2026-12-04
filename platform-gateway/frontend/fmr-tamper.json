@@ -1,0 +1,115 @@
+{
+ "schema": "cain42.fmr.tamper.v1",
+ "count": 12,
+ "rejected": 12,
+ "results": [
+  {
+   "case": "memory entry value altered",
+   "exit": 1,
+   "rejected": true,
+   "last": [
+    "67/69 checks passed"
+   ],
+   "i": 0
+  },
+  {
+   "case": "memory entry deleted",
+   "exit": 1,
+   "rejected": true,
+   "last": [
+    "67/69 checks passed"
+   ],
+   "i": 1
+  },
+  {
+   "case": "solo consistent set altered",
+   "exit": 1,
+   "rejected": true,
+   "last": [
+    "66/69 checks passed"
+   ],
+   "i": 2
+  },
+  {
+   "case": "federated exact flipped",
+   "exit": 1,
+   "rejected": true,
+   "last": [
+    "66/69 checks passed"
+   ],
+   "i": 3
+  },
+  {
+   "case": "poison choice altered",
+   "exit": 1,
+   "rejected": true,
+   "last": [
+    "67/69 checks passed"
+   ],
+   "i": 4
+  },
+  {
+   "case": "verdict flipped",
+   "exit": 1,
+   "rejected": true,
+   "last": [
+    "67/69 checks passed"
+   ],
+   "i": 5
+  },
+  {
+   "case": "H4 verdict flipped",
+   "exit": 1,
+   "rejected": true,
+   "last": [
+    "67/69 checks passed"
+   ],
+   "i": 6
+  },
+  {
+   "case": "salt altered",
+   "exit": 1,
+   "rejected": true,
+   "last": [
+    "51/69 checks passed"
+   ],
+   "i": 7
+  },
+  {
+   "case": "prereg altered",
+   "exit": 1,
+   "rejected": true,
+   "last": [
+    "67/69 checks passed"
+   ],
+   "i": 8
+  },
+  {
+   "case": "unlisted file added",
+   "exit": 1,
+   "rejected": true,
+   "last": [
+    "68/69 checks passed"
+   ],
+   "i": 9
+  },
+  {
+   "case": "re-signed verdict flip",
+   "exit": 1,
+   "rejected": true,
+   "last": [
+    "68/69 checks passed"
+   ],
+   "i": 10
+  },
+  {
+   "case": "re-signed federated set size",
+   "exit": 1,
+   "rejected": true,
+   "last": [
+    "68/69 checks passed"
+   ],
+   "i": 11
+  }
+ ]
+}

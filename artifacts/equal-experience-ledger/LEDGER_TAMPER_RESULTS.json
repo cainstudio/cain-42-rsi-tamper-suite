@@ -1,0 +1,63 @@
+{
+ "count": 8,
+ "rejected": 8,
+ "all_rejected": true,
+ "cases": [
+  {
+   "case": "parity single altered",
+   "rejected": true,
+   "tail": [
+    "VERIFY FAILED: parity gaps <= 2"
+   ]
+  },
+  {
+   "case": "seal verdict flipped",
+   "rejected": true,
+   "tail": [
+    "VERIFY FAILED: all cited seals ALLOWED"
+   ]
+  },
+  {
+   "case": "content gap altered",
+   "rejected": true,
+   "tail": [
+    "VERIFY FAILED: content exception"
+   ]
+  },
+  {
+   "case": "H1 verdict flipped",
+   "rejected": true,
+   "tail": [
+    "VERIFY FAILED: reported H1_equal_experience_parity"
+   ]
+  },
+  {
+   "case": "doctrine falsifier removed",
+   "rejected": true,
+   "tail": [
+    "VERIFY FAILED: falsifier present"
+   ]
+  },
+  {
+   "case": "verdict flipped",
+   "rejected": true,
+   "tail": [
+    "VERIFY FAILED: verdict"
+   ]
+  },
+  {
+   "case": "preregistration edited",
+   "rejected": true,
+   "tail": [
+    "VERIFY FAILED: preregistration hash"
+   ]
+  },
+  {
+   "case": "unlisted extra file",
+   "rejected": true,
+   "tail": [
+    "VERIFY FAILED: file hashes"
+   ]
+  }
+ ]
+}

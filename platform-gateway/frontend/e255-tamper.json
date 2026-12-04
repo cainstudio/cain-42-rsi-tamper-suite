@@ -1,0 +1,55 @@
+{
+ "schema": "cain42.e255.tamper.v1",
+ "count": 7,
+ "all_rejected": true,
+ "control": {
+  "fixture": "control",
+  "verifier_rc": 0,
+  "passed": true,
+  "tail": "{\"schema\": \"cain42.e255.verify.v1\", \"checks\": 26, \"passed\": 26, \"failed\": [], \"verdict\": \"NOT_SUPPORTED\"}"
+ },
+ "fixtures": [
+  {
+   "fixture": "per_world",
+   "verifier_rc": 1,
+   "rejected": true,
+   "tail": "k\": false, \"detail\": \"{'mean_diff': -0.017013888888888908, 'ci95': [-0.07916666666666669, 0.025347222222222205], 'p_one_sided': 0.30184907546226886}\"}], \"verdict\": \"NOT_SUPPORTED\"}"
+  },
+  {
+   "fixture": "h1_flipped",
+   "verifier_rc": 1,
+   "rejected": true,
+   "tail": ": false, \"detail\": \"{'mean_diff': -0.013888888888888895, 'ci95': [-0.030208333333333334, 0.002430555555555547], 'p_one_sided': 0.050474762618690654}\"}], \"verdict\": \"NOT_SUPPORTED\"}"
+  },
+  {
+   "fixture": "verdict_flipped",
+   "verifier_rc": 1,
+   "rejected": true,
+   "tail": "\": \"cain42.e255.verify.v1\", \"checks\": 26, \"passed\": 25, \"failed\": [{\"check\": \"verdict\", \"ok\": false, \"detail\": \"NOT_SUPPORTED vs SYNTH_RSI_SUPPORTED\"}], \"verdict\": \"NOT_SUPPORTED\"}"
+  },
+  {
+   "fixture": "external_faked",
+   "verifier_rc": 1,
+   "rejected": true,
+   "tail": "{\"schema\": \"cain42.e255.verify.v1\", \"checks\": 26, \"passed\": 25, \"failed\": [{\"check\": \"external not faked\", \"ok\": false, \"detail\": \"\"}], \"verdict\": \"NOT_SUPPORTED\"}"
+  },
+  {
+   "fixture": "checkpoint_tamper",
+   "verifier_rc": 1,
+   "rejected": true,
+   "tail": "{\"schema\": \"cain42.e255.verify.v1\", \"checks\": 26, \"passed\": 25, \"failed\": [{\"check\": \"checkpoint chain\", \"ok\": false, \"detail\": \"\"}], \"verdict\": \"NOT_SUPPORTED\"}"
+  },
+  {
+   "fixture": "unlisted",
+   "verifier_rc": 1,
+   "rejected": true,
+   "tail": "{\"schema\": \"cain42.e255.verify.v1\", \"checks\": 26, \"passed\": 25, \"failed\": [{\"check\": \"no unlisted\", \"ok\": false, \"detail\": \"['EXTRA.txt']\"}], \"verdict\": \"NOT_SUPPORTED\"}"
+  },
+  {
+   "fixture": "engine_source",
+   "verifier_rc": 1,
+   "rejected": true,
+   "tail": "{\"schema\": \"cain42.e255.verify.v1\", \"checks\": 26, \"passed\": 25, \"failed\": [{\"check\": \"code withheld\", \"ok\": false, \"detail\": \"\"}], \"verdict\": \"NOT_SUPPORTED\"}"
+  }
+ ]
+}

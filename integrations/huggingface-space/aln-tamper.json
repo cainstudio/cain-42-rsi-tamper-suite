@@ -1,0 +1,62 @@
+{
+ "schema": "cain42.aln.tamper.v1",
+ "count": 11,
+ "rejected": 11,
+ "results": [
+  {
+   "mutation": "verdict",
+   "rejected": true,
+   "tail": "FAIL verdict"
+  },
+  {
+   "mutation": "h1",
+   "rejected": true,
+   "tail": "FAIL hyp:H1_adaptive_beats_cold"
+  },
+  {
+   "mutation": "adapt_total",
+   "rejected": true,
+   "tail": "FAIL salt1:ADAPT:meas_all"
+  },
+  {
+   "mutation": "oracle",
+   "rejected": true,
+   "tail": "FAIL salt2:ORACLE:meas_all"
+  },
+  {
+   "mutation": "row",
+   "rejected": true,
+   "tail": "FAIL salt1:ADAPT:rows"
+  },
+  {
+   "mutation": "row_drop",
+   "rejected": true,
+   "tail": "FAIL salt1:ADAPT:rows"
+  },
+  {
+   "mutation": "memory_head",
+   "rejected": true,
+   "tail": "FAIL salt1:ADAPT:m3:mem"
+  },
+  {
+   "mutation": "probe",
+   "rejected": true,
+   "tail": "FAIL salt1:COLD:probe"
+  },
+  {
+   "mutation": "salt",
+   "rejected": true,
+   "tail": "FAIL salt1:COLD:m2:stream_digest"
+  },
+  {
+   "mutation": "alignment",
+   "rejected": true,
+   "tail": "FAIL salt2:ADAPT:m1:alignment"
+  },
+  {
+   "mutation": "meas_probes",
+   "rejected": true,
+   "tail": "FAIL salt1:ADAPT:meas_all"
+  }
+ ]
+}

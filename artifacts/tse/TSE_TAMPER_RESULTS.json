@@ -1,0 +1,72 @@
+{
+ "schema": "cain42.tse.tamper.v1",
+ "count": 13,
+ "rejected": 13,
+ "results": [
+  {
+   "mutation": "verdict",
+   "rejected": true,
+   "tail": "187/188 checks passed"
+  },
+  {
+   "mutation": "h1",
+   "rejected": true,
+   "tail": "187/188 checks passed"
+  },
+  {
+   "mutation": "true_mean",
+   "rejected": true,
+   "tail": "187/188 checks passed"
+  },
+  {
+   "mutation": "overclaim",
+   "rejected": true,
+   "tail": "187/188 checks passed"
+  },
+  {
+   "mutation": "poor_rate",
+   "rejected": true,
+   "tail": "187/188 checks passed"
+  },
+  {
+   "mutation": "h4_flag",
+   "rejected": true,
+   "tail": "184/188 checks passed"
+  },
+  {
+   "mutation": "memory_count",
+   "rejected": true,
+   "tail": "187/188 checks passed"
+  },
+  {
+   "mutation": "row",
+   "rejected": true,
+   "tail": "187/188 checks passed"
+  },
+  {
+   "mutation": "confirm",
+   "rejected": true,
+   "tail": "187/188 checks passed"
+  },
+  {
+   "mutation": "partition",
+   "rejected": true,
+   "tail": "187/188 checks passed"
+  },
+  {
+   "mutation": "memory_value",
+   "rejected": true,
+   "tail": "187/188 checks passed"
+  },
+  {
+   "mutation": "memory_hash",
+   "rejected": true,
+   "tail": "187/188 checks passed"
+  },
+  {
+   "mutation": "salt",
+   "rejected": true,
+   "tail": "129/188 checks passed"
+  }
+ ]
+}

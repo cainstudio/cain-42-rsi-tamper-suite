@@ -1,0 +1,44 @@
+{
+  "schema": "cain42.ksr20.tamper.v1",
+  "cases": [
+    {
+      "id": "paper_byte",
+      "kind": "weak",
+      "rejected": true,
+      "output": "KSR20 NOT VERIFIED: manifest_hashes_match, paper_hash_matches_manifest"
+    },
+    {
+      "id": "eval_mismatch",
+      "kind": "weak",
+      "rejected": true,
+      "output": "KSR20 NOT VERIFIED: manifest_hashes_match, evaluator_zero_mismatch"
+    },
+    {
+      "id": "file_deleted",
+      "kind": "weak",
+      "rejected": true,
+      "output": "KSR20 NOT VERIFIED: manifest_files_present"
+    },
+    {
+      "id": "verdict_flip",
+      "kind": "strong_rehashed",
+      "rejected": true,
+      "output": "KSR20 NOT VERIFIED: verdict_string"
+    },
+    {
+      "id": "arm_mean_flip",
+      "kind": "strong_rehashed",
+      "rejected": true,
+      "output": "KSR20 NOT VERIFIED: arm_mean_F_operator_best"
+    },
+    {
+      "id": "row_value_flip",
+      "kind": "strong_rehashed",
+      "rejected": true,
+      "output": "KSR20 NOT VERIFIED: arm_mean_F_operator_best"
+    }
+  ],
+  "rejected": 6,
+  "total": 6,
+  "passed": true
+}

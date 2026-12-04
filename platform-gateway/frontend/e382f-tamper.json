@@ -1,0 +1,104 @@
+{
+ "schema": "cain42.e382f.tamper.v1",
+ "evolution": "E382-F",
+ "count": 13,
+ "rejected": 13,
+ "results": [
+  {
+   "mutation": "final_report_verdict",
+   "rejected": true,
+   "failures": [
+    "FAIL report verdict"
+   ]
+  },
+  {
+   "mutation": "record_value",
+   "rejected": true,
+   "failures": [
+    "FAIL record signatures",
+    "FAIL chain A"
+   ]
+  },
+  {
+   "mutation": "record_sig",
+   "rejected": true,
+   "failures": [
+    "FAIL record signatures",
+    "FAIL chain A"
+   ]
+  },
+  {
+   "mutation": "grant_grantee",
+   "rejected": true,
+   "failures": [
+    "FAIL grant signatures"
+   ]
+  },
+  {
+   "mutation": "check_false",
+   "rejected": true,
+   "failures": [
+    "FAIL checks reported"
+   ]
+  },
+  {
+   "mutation": "hypothesis_flip",
+   "rejected": true,
+   "failures": [
+    "FAIL hypotheses",
+    "FAIL verdict",
+    "FAIL report verdict",
+    "FAIL public summary"
+   ]
+  },
+  {
+   "mutation": "counts",
+   "rejected": true,
+   "failures": [
+    "FAIL counts"
+   ]
+  },
+  {
+   "mutation": "model_calls",
+   "rejected": true,
+   "failures": [
+    "FAIL resources"
+   ]
+  },
+  {
+   "mutation": "acceptance",
+   "rejected": true,
+   "failures": [
+    "FAIL acceptance"
+   ]
+  },
+  {
+   "mutation": "public_summary",
+   "rejected": true,
+   "failures": [
+    "FAIL public summary"
+   ]
+  },
+  {
+   "mutation": "manifest_signature",
+   "rejected": true,
+   "failures": [
+    "nonzero exit: cryptography.exceptions.InvalidSignature"
+   ]
+  },
+  {
+   "mutation": "prereg",
+   "rejected": true,
+   "failures": [
+    "FAIL freeze"
+   ]
+  },
+  {
+   "mutation": "salt",
+   "rejected": true,
+   "failures": [
+    "FAIL salts"
+   ]
+  }
+ ]
+}

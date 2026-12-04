@@ -1,0 +1,63 @@
+{
+ "count": 8,
+ "rejected": 8,
+ "all_rejected": true,
+ "cases": [
+  {
+   "case": "trust accuracy altered",
+   "rejected": true,
+   "tail": [
+    "VERIFY FAILED: salt1: TRUST_DONE"
+   ]
+  },
+  {
+   "case": "decision trials altered",
+   "rejected": true,
+   "tail": [
+    "VERIFY FAILED: salt1: DECISION_1"
+   ]
+  },
+  {
+   "case": "no-memory accuracy altered",
+   "rejected": true,
+   "tail": [
+    "VERIFY FAILED: salt1: NO_MEMORY"
+   ]
+  },
+  {
+   "case": "H2 verdict flipped",
+   "rejected": true,
+   "tail": [
+    "VERIFY FAILED: reported H2_decision"
+   ]
+  },
+  {
+   "case": "salt altered",
+   "rejected": true,
+   "tail": [
+    "VERIFY FAILED: salts"
+   ]
+  },
+  {
+   "case": "verdict flipped",
+   "rejected": true,
+   "tail": [
+    "VERIFY FAILED: verdict"
+   ]
+  },
+  {
+   "case": "preregistration edited",
+   "rejected": true,
+   "tail": [
+    "VERIFY FAILED: preregistration hash"
+   ]
+  },
+  {
+   "case": "unlisted extra file",
+   "rejected": true,
+   "tail": [
+    "VERIFY FAILED: file hashes"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,24 @@
+{
+ "schema": "cain2027.e86.tamper.v1",
+ "count": 4,
+ "rejected": 4,
+ "mutations": [
+  {
+   "mutation": "modified_file",
+   "rejected": true
+  },
+  {
+   "mutation": "removed_file",
+   "rejected": true
+  },
+  {
+   "mutation": "added_file",
+   "rejected": true
+  },
+  {
+   "mutation": "invalid_signature",
+   "rejected": true
+  }
+ ],
+ "all_rejected": true
+}

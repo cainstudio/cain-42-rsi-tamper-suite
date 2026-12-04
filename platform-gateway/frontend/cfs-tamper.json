@@ -1,0 +1,97 @@
+{
+ "schema": "cain42.cfs.tamper.v1",
+ "count": 18,
+ "rejected": 18,
+ "cases": [
+  {
+   "name": "verdict_flip",
+   "rejected": true,
+   "detail": "FAIL: manifest signature"
+  },
+  {
+   "name": "h1_flip",
+   "rejected": true,
+   "detail": "FAIL: manifest signature"
+  },
+  {
+   "name": "forecast_regret",
+   "rejected": true,
+   "detail": "FAIL: manifest signature"
+  },
+  {
+   "name": "screen_regret",
+   "rejected": true,
+   "detail": "FAIL: manifest signature"
+  },
+  {
+   "name": "brier",
+   "rejected": true,
+   "detail": "FAIL: manifest signature"
+  },
+  {
+   "name": "ece",
+   "rejected": true,
+   "detail": "FAIL: manifest signature"
+  },
+  {
+   "name": "poison_regret",
+   "rejected": true,
+   "detail": "FAIL: manifest signature"
+  },
+  {
+   "name": "poison_rate",
+   "rejected": true,
+   "detail": "FAIL: manifest signature"
+  },
+  {
+   "name": "rejected_count",
+   "rejected": true,
+   "detail": "FAIL: manifest signature"
+  },
+  {
+   "name": "row_promoted",
+   "rejected": true,
+   "detail": "FAIL: manifest signature"
+  },
+  {
+   "name": "row_runs",
+   "rejected": true,
+   "detail": "FAIL: manifest signature"
+  },
+  {
+   "name": "memory_entry",
+   "rejected": true,
+   "detail": "FAIL: manifest signature"
+  },
+  {
+   "name": "replay_flag",
+   "rejected": true,
+   "detail": "FAIL: manifest signature"
+  },
+  {
+   "name": "tenant_flag",
+   "rejected": true,
+   "detail": "FAIL: manifest signature"
+  },
+  {
+   "name": "pids",
+   "rejected": true,
+   "detail": "FAIL: manifest signature"
+  },
+  {
+   "name": "salt_swapped",
+   "rejected": true,
+   "detail": "FAIL: manifest signature"
+  },
+  {
+   "name": "manifest_merkle",
+   "rejected": true,
+   "detail": "FAIL: manifest signature"
+  },
+  {
+   "name": "manifest_signature",
+   "rejected": true,
+   "detail": "FAIL: manifest signature"
+  }
+ ]
+}

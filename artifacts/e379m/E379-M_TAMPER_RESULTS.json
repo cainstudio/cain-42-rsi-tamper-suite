@@ -1,0 +1,119 @@
+{
+ "schema": "cain42.e379m.tamper.v1",
+ "evolution": "E379-M",
+ "count": 15,
+ "rejected": 15,
+ "results": [
+  {
+   "mutation": "final_report_verdict",
+   "rejected": true,
+   "failures": [
+    "FAIL report verdict"
+   ]
+  },
+  {
+   "mutation": "engine_leak",
+   "rejected": true,
+   "failures": [
+    "FAIL source withheld"
+   ]
+  },
+  {
+   "mutation": "row_chain",
+   "rejected": true,
+   "failures": [
+    "FAIL chain file"
+   ]
+  },
+  {
+   "mutation": "chain_link",
+   "rejected": true,
+   "failures": [
+    "FAIL chain"
+   ]
+  },
+  {
+   "mutation": "manifest_signature",
+   "rejected": true,
+   "failures": [
+    "nonzero exit: cryptography.exceptions.InvalidSignature"
+   ]
+  },
+  {
+   "mutation": "prereg",
+   "rejected": true,
+   "failures": [
+    "FAIL freeze"
+   ]
+  },
+  {
+   "mutation": "finding_hidden",
+   "rejected": true,
+   "failures": [
+    "FAIL finding"
+   ]
+  },
+  {
+   "mutation": "finding_floor",
+   "rejected": true,
+   "failures": [
+    "FAIL law"
+   ]
+  },
+  {
+   "mutation": "hypothesis_flip",
+   "rejected": true,
+   "failures": [
+    "FAIL verdict"
+   ]
+  },
+  {
+   "mutation": "drop_row",
+   "rejected": true,
+   "failures": [
+    "FAIL episodes",
+    "FAIL summaries",
+    "FAIL verdict",
+    "FAIL chain"
+   ]
+  },
+  {
+   "mutation": "model_calls",
+   "rejected": true,
+   "failures": [
+    "FAIL resources"
+   ]
+  },
+  {
+   "mutation": "row_field",
+   "rejected": true,
+   "failures": [
+    "nonzero exit: KeyError: 'minority_consistency'"
+   ]
+  },
+  {
+   "mutation": "exact_sound",
+   "rejected": true,
+   "failures": [
+    "FAIL summaries",
+    "FAIL chain",
+    "FAIL chain file",
+    "FAIL finding"
+   ]
+  },
+  {
+   "mutation": "public_summary_verdict",
+   "rejected": true,
+   "failures": [
+    "FAIL public summary"
+   ]
+  },
+  {
+   "mutation": "acceptance",
+   "rejected": true,
+   "failures": [
+    "FAIL acceptance"
+   ]
+  }
+ ]
+}

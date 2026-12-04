@@ -1,0 +1,62 @@
+{
+ "schema": "cain42.xir.tamper.v1",
+ "results": [
+  {
+   "mutation": "verdict flipped",
+   "verifier_exit": 1,
+   "rejected": true
+  },
+  {
+   "mutation": "H1 flipped to true",
+   "verifier_exit": 1,
+   "rejected": true
+  },
+  {
+   "mutation": "gated count changed",
+   "verifier_exit": 1,
+   "rejected": true
+  },
+  {
+   "mutation": "one row false count changed",
+   "verifier_exit": 1,
+   "rejected": true
+  },
+  {
+   "mutation": "a summary cell changed",
+   "verifier_exit": 1,
+   "rejected": true
+  },
+  {
+   "mutation": "revealed salt changed",
+   "verifier_exit": 1,
+   "rejected": true
+  },
+  {
+   "mutation": "prereg hypothesis text edited",
+   "verifier_exit": 1,
+   "rejected": true
+  },
+  {
+   "mutation": "clean-room declaration flipped",
+   "verifier_exit": 1,
+   "rejected": true
+  },
+  {
+   "mutation": "row mutated and manifest re-signed",
+   "verifier_exit": 1,
+   "rejected": true
+  },
+  {
+   "mutation": "verdict flipped and manifest re-signed",
+   "verifier_exit": 1,
+   "rejected": true
+  },
+  {
+   "mutation": "unlisted extra file added",
+   "verifier_exit": 1,
+   "rejected": true
+  }
+ ],
+ "rejected": 11,
+ "total": 11
+}

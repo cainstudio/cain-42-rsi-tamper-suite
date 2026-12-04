@@ -1,0 +1,56 @@
+{
+ "schema": "cain42.e420m.tamper.v1",
+ "count": 8,
+ "rejected": 8,
+ "clean_copy_passes": true,
+ "results": [
+  {
+   "case": "sealed-row",
+   "file": "E420M_SEALED.json",
+   "rejected": true,
+   "last": "E420M VERIFIER: 29/30 PASS"
+  },
+  {
+   "case": "reported-rate",
+   "file": "E420M_RUN_REPORT.json",
+   "rejected": true,
+   "last": "E420M VERIFIER: 29/30 PASS"
+  },
+  {
+   "case": "hypothesis-flip",
+   "file": "E420M_RUN_REPORT.json",
+   "rejected": true,
+   "last": "E420M VERIFIER: 27/30 PASS"
+  },
+  {
+   "case": "verdict-flip",
+   "file": "E420M_RUN_REPORT.json",
+   "rejected": true,
+   "last": "E420M VERIFIER: 29/30 PASS"
+  },
+  {
+   "case": "salt-commitment",
+   "file": "SALTS.json",
+   "rejected": true,
+   "last": "E420M VERIFIER: 29/30 PASS"
+  },
+  {
+   "case": "memory-behaviour",
+   "file": "E420M_MEMORY_EXPORT.json",
+   "rejected": true,
+   "last": "E420M VERIFIER: 28/30 PASS"
+  },
+  {
+   "case": "memory-signature",
+   "file": "E420M_MEMORY_EXPORT.json",
+   "rejected": true,
+   "last": "E420M VERIFIER: 28/30 PASS"
+  },
+  {
+   "case": "solo-rate",
+   "file": "E420M_RUN_REPORT.json",
+   "rejected": true,
+   "last": "E420M VERIFIER: 29/30 PASS"
+  }
+ ]
+}

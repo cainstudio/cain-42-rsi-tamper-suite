@@ -1,0 +1,66 @@
+{
+ "rejected": 10,
+ "total": 10,
+ "cases": [
+  {
+   "case": "row_value",
+   "resigned": true,
+   "rejected": true,
+   "tail": "49/54 checks pass"
+  },
+  {
+   "case": "drop_row",
+   "resigned": true,
+   "rejected": true,
+   "tail": "PASS X3:p (6.12e-06)"
+  },
+  {
+   "case": "verdict_flip",
+   "resigned": true,
+   "rejected": true,
+   "tail": "53/54 checks pass"
+  },
+  {
+   "case": "x2_status",
+   "resigned": true,
+   "rejected": true,
+   "tail": "53/54 checks pass"
+  },
+  {
+   "case": "arm_mean",
+   "resigned": true,
+   "rejected": true,
+   "tail": "53/54 checks pass"
+  },
+  {
+   "case": "salt_swap",
+   "resigned": true,
+   "rejected": true,
+   "tail": "PASS arm:SG_RANDOM:charged_evals (1120.000000)"
+  },
+  {
+   "case": "freeze_hyp_edit",
+   "resigned": true,
+   "rejected": true,
+   "tail": "52/54 checks pass"
+  },
+  {
+   "case": "model_calls",
+   "resigned": true,
+   "rejected": true,
+   "tail": "53/54 checks pass"
+  },
+  {
+   "case": "unsigned_edit",
+   "resigned": false,
+   "rejected": true,
+   "tail": "52/54 checks pass"
+  },
+  {
+   "case": "extra_file",
+   "resigned": false,
+   "rejected": true,
+   "tail": "53/54 checks pass"
+  }
+ ]
+}

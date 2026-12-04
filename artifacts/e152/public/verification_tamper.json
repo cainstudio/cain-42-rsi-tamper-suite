@@ -1,0 +1,12 @@
+{
+ "baseline_passes": true,
+ "flip_a_confirmation_discovery": "REJECTED",
+ "change_P1_result": "REJECTED",
+ "promote_in_snapshot": "REJECTED",
+ "edit_preregistration": "REJECTED",
+ "break_memory_chain": "REJECTED",
+ "edit_library_chain": "NOT_APPLICABLE",
+ "swap_frozen_arm": "REJECTED",
+ "hide_spend": "REJECTED",
+ "all_rejected": true
+}

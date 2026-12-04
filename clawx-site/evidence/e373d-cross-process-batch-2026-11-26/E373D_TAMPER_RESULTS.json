@@ -1,0 +1,105 @@
+{
+ "count": 14,
+ "rejected": 14,
+ "all_rejected": true,
+ "cases": [
+  {
+   "case": "cross accepted lowered",
+   "rejected": true,
+   "tail": [
+    "34/36 checks passed"
+   ]
+  },
+  {
+   "case": "a batch removed",
+   "rejected": true,
+   "tail": [
+    "33/36 checks passed"
+   ]
+  },
+  {
+   "case": "inclusion proof altered",
+   "rejected": true,
+   "tail": [
+    "32/36 checks passed"
+   ]
+  },
+  {
+   "case": "ledger entry hash changed",
+   "rejected": true,
+   "tail": [
+    "32/36 checks passed"
+   ]
+  },
+  {
+   "case": "down queue error lowered",
+   "rejected": true,
+   "tail": [
+    "32/36 checks passed"
+   ]
+  },
+  {
+   "case": "down row fabricated",
+   "rejected": true,
+   "tail": [
+    "32/36 checks passed"
+   ]
+  },
+  {
+   "case": "optout sequence removed",
+   "rejected": true,
+   "tail": [
+    "32/36 checks passed"
+   ]
+  },
+  {
+   "case": "receipt digest changed",
+   "rejected": true,
+   "tail": [
+    "32/36 checks passed"
+   ]
+  },
+  {
+   "case": "accept time before anchor",
+   "rejected": true,
+   "tail": [
+    "32/36 checks passed"
+   ]
+  },
+  {
+   "case": "verdict flipped",
+   "rejected": true,
+   "tail": [
+    "32/36 checks passed"
+   ]
+  },
+  {
+   "case": "prereg edited",
+   "rejected": true,
+   "tail": [
+    "33/36 checks passed"
+   ]
+  },
+  {
+   "case": "deviation removed",
+   "rejected": true,
+   "tail": [
+    "33/36 checks passed"
+   ]
+  },
+  {
+   "case": "status removed",
+   "rejected": true,
+   "tail": [
+    "33/36 checks passed"
+   ]
+  },
+  {
+   "case": "file changed",
+   "rejected": true,
+   "tail": [
+    "32/36 checks passed"
+   ]
+  }
+ ]
+}

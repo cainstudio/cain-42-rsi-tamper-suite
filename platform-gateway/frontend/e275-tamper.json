@@ -1,0 +1,99 @@
+{
+ "schema": "cain42.e275.tamper.v1",
+ "count": 13,
+ "rejected": 13,
+ "all_rejected": true,
+ "cases": [
+  {
+   "case": "final_report_text",
+   "signed": false,
+   "rejected": true,
+   "first_failed_check": "hashes",
+   "returncode": 1
+  },
+  {
+   "case": "add_source",
+   "signed": false,
+   "rejected": true,
+   "first_failed_check": "no unlisted",
+   "returncode": 1
+  },
+  {
+   "case": "salt",
+   "signed": false,
+   "rejected": true,
+   "first_failed_check": "hashes",
+   "returncode": 1
+  },
+  {
+   "case": "checkpoint_scores",
+   "signed": false,
+   "rejected": true,
+   "first_failed_check": "hashes",
+   "returncode": 1
+  },
+  {
+   "case": "manifest_signature",
+   "signed": false,
+   "rejected": true,
+   "first_failed_check": "signature",
+   "returncode": 1
+  },
+  {
+   "case": "prereg",
+   "signed": false,
+   "rejected": true,
+   "first_failed_check": "hashes",
+   "returncode": 1
+  },
+  {
+   "case": "verdict_flip",
+   "signed": true,
+   "rejected": true,
+   "first_failed_check": "verdict",
+   "returncode": 1
+  },
+  {
+   "case": "hybrid_count",
+   "signed": true,
+   "rejected": true,
+   "first_failed_check": "primary hybrid id",
+   "returncode": 1
+  },
+  {
+   "case": "hybrid_mean",
+   "signed": true,
+   "rejected": true,
+   "first_failed_check": "primary hybrid mean",
+   "returncode": 1
+  },
+  {
+   "case": "h1_verdict",
+   "signed": true,
+   "rejected": true,
+   "first_failed_check": "H1_model_accuracy verdict",
+   "returncode": 1
+  },
+  {
+   "case": "model_accuracy",
+   "signed": true,
+   "rejected": true,
+   "first_failed_check": "primary model acc",
+   "returncode": 1
+  },
+  {
+   "case": "budget_completed",
+   "signed": true,
+   "rejected": true,
+   "first_failed_check": "H7_cost verdict",
+   "returncode": 1
+  },
+  {
+   "case": "ledger_spend",
+   "signed": true,
+   "rejected": true,
+   "first_failed_check": "ledger spend",
+   "returncode": 1
+  }
+ ]
+}

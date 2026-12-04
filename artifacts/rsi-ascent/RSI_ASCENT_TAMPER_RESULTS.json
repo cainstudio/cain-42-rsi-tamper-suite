@@ -1,0 +1,58 @@
+{
+ "schema": "cain42.rsi_ascent.tamper.v1",
+ "cases": [
+  {
+   "case": "verdict",
+   "rejected": true,
+   "exit": 1
+  },
+  {
+   "case": "h4",
+   "rejected": true,
+   "exit": 1
+  },
+  {
+   "case": "m1_mean",
+   "rejected": true,
+   "exit": 1
+  },
+  {
+   "case": "diff_ci",
+   "rejected": true,
+   "exit": 1
+  },
+  {
+   "case": "m0_slope",
+   "rejected": true,
+   "exit": 1
+  },
+  {
+   "case": "memory_head",
+   "rejected": true,
+   "exit": 1
+  },
+  {
+   "case": "memory_entry",
+   "rejected": true,
+   "exit": 1
+  },
+  {
+   "case": "salt",
+   "rejected": true,
+   "exit": 1
+  },
+  {
+   "case": "rows_sealed",
+   "rejected": true,
+   "exit": 1
+  },
+  {
+   "case": "design",
+   "rejected": true,
+   "exit": 1
+  }
+ ],
+ "all_rejected": true,
+ "passed": 10,
+ "total": 10
+}

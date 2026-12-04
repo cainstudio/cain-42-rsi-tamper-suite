@@ -1,0 +1,16 @@
+{
+ "cases": [
+  {
+   "case": "row",
+   "rejected": true
+  },
+  {
+   "case": "verdict",
+   "rejected": true
+  },
+  {
+   "case": "memory",
+   "rejected": true
+  }
+ ]
+}

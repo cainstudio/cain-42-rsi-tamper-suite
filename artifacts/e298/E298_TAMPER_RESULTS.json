@@ -1,0 +1,99 @@
+{
+ "schema": "cain42.e298.tamper.v1",
+ "count": 13,
+ "rejected": 13,
+ "all_rejected": true,
+ "cases": [
+  {
+   "case": "final_report_text",
+   "signed": false,
+   "rejected": true,
+   "first_failed_check": "hashes",
+   "returncode": 1
+  },
+  {
+   "case": "add_source",
+   "signed": false,
+   "rejected": true,
+   "first_failed_check": "no unlisted",
+   "returncode": 1
+  },
+  {
+   "case": "salt",
+   "signed": false,
+   "rejected": true,
+   "first_failed_check": "hashes",
+   "returncode": 1
+  },
+  {
+   "case": "checkpoint_scores",
+   "signed": false,
+   "rejected": true,
+   "first_failed_check": "hashes",
+   "returncode": 1
+  },
+  {
+   "case": "manifest_signature",
+   "signed": false,
+   "rejected": true,
+   "first_failed_check": "signature",
+   "returncode": 1
+  },
+  {
+   "case": "prereg",
+   "signed": false,
+   "rejected": true,
+   "first_failed_check": "hashes",
+   "returncode": 1
+  },
+  {
+   "case": "verdict_flip",
+   "signed": true,
+   "rejected": true,
+   "first_failed_check": "verdict",
+   "returncode": 1
+  },
+  {
+   "case": "pin_false",
+   "signed": true,
+   "rejected": true,
+   "first_failed_check": "primary A|PIN",
+   "returncode": 1
+  },
+  {
+   "case": "h1_verdict",
+   "signed": true,
+   "rejected": true,
+   "first_failed_check": "H1_pin_no_false verdict",
+   "returncode": 1
+  },
+  {
+   "case": "accepted_correct",
+   "signed": true,
+   "rejected": true,
+   "first_failed_check": "primary A|PIN",
+   "returncode": 1
+  },
+  {
+   "case": "labels",
+   "signed": true,
+   "rejected": true,
+   "first_failed_check": "primary B|PIN",
+   "returncode": 1
+  },
+  {
+   "case": "h2_verdict",
+   "signed": true,
+   "rejected": true,
+   "first_failed_check": "H2_pin_ge_full verdict",
+   "returncode": 1
+  },
+  {
+   "case": "episode_n",
+   "signed": true,
+   "rejected": true,
+   "first_failed_check": "primary A|PIN",
+   "returncode": 1
+  }
+ ]
+}

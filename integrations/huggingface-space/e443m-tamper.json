@@ -1,0 +1,69 @@
+{
+ "schema": "cain42.e443m.tamper.v1",
+ "count": 8,
+ "rejected": 8,
+ "rows": [
+  {
+   "mutation": "verdict_flip",
+   "rejected": true,
+   "failed": [
+    "headline_matches_report",
+    "verdict_recomputed"
+   ]
+  },
+  {
+   "mutation": "h1_flip",
+   "rejected": true,
+   "failed": [
+    "hypotheses_recomputed"
+   ]
+  },
+  {
+   "mutation": "weak_curve",
+   "rejected": true,
+   "failed": [
+    "headline_matches_report",
+    "hypotheses_recomputed",
+    "verdict_recomputed"
+   ]
+  },
+  {
+   "mutation": "strong_curve",
+   "rejected": true,
+   "failed": [
+    "headline_matches_report",
+    "hypotheses_recomputed",
+    "replication_agrees"
+   ]
+  },
+  {
+   "mutation": "gate_label",
+   "rejected": true,
+   "failed": [
+    "headline_matches_report"
+   ]
+  },
+  {
+   "mutation": "memory_payload",
+   "rejected": true,
+   "failed": [
+    "chain:primary-portfolio"
+   ]
+  },
+  {
+   "mutation": "checkpoint_hash",
+   "rejected": true,
+   "failed": [
+    "checkpoint_chain"
+   ]
+  },
+  {
+   "mutation": "headline",
+   "rejected": true,
+   "failed": [
+    "headline_matches_report"
+   ]
+  }
+ ],
+ "all_rejected": true
+}

@@ -1,0 +1,102 @@
+{
+ "schema": "cain42.e463s.tamper.v1",
+ "count": 19,
+ "rejected": 19,
+ "cases": [
+  {
+   "name": "verdict_flip",
+   "rejected": true,
+   "detail": "FAIL: verdict rule"
+  },
+  {
+   "name": "h1_flip",
+   "rejected": true,
+   "detail": "FAIL: verdict rule"
+  },
+  {
+   "name": "h3_flip",
+   "rejected": true,
+   "detail": "FAIL: verdict rule"
+  },
+  {
+   "name": "h4_flip",
+   "rejected": true,
+   "detail": "FAIL: verdict rule"
+  },
+  {
+   "name": "calibrated_mean",
+   "rejected": true,
+   "detail": "FAIL: H2 verdict"
+  },
+  {
+   "name": "point_mean",
+   "rejected": true,
+   "detail": "FAIL: H2 verdict"
+  },
+  {
+   "name": "cal_cat",
+   "rejected": true,
+   "detail": "FAIL: H4 verdict"
+  },
+  {
+   "name": "always_cat",
+   "rejected": true,
+   "detail": "FAIL: salt2 always_act catastrophes"
+  },
+  {
+   "name": "world_reward",
+   "rejected": true,
+   "detail": "FAIL: salt1 w0 calibrated reward"
+  },
+  {
+   "name": "world_cat",
+   "rejected": true,
+   "detail": "FAIL: salt1 w1 calibrated catastrophes"
+  },
+  {
+   "name": "act_rate",
+   "rejected": true,
+   "detail": "FAIL: salt1 calibrated act rate"
+  },
+  {
+   "name": "memory_cell",
+   "rejected": true,
+   "detail": "FAIL: salt1 signed cells match the recomputed campaign"
+  },
+  {
+   "name": "chain_flag",
+   "rejected": true,
+   "detail": "FAIL: H5 verdict"
+  },
+  {
+   "name": "tenant_flag",
+   "rejected": true,
+   "detail": "FAIL: H5 verdict"
+  },
+  {
+   "name": "duplicate_flag",
+   "rejected": true,
+   "detail": "FAIL: H5 verdict"
+  },
+  {
+   "name": "drill_pids",
+   "rejected": true,
+   "detail": "FAIL: H5 verdict"
+  },
+  {
+   "name": "salt_swapped",
+   "rejected": true,
+   "detail": "FAIL: salt1 signed cells match the recomputed campaign"
+  },
+  {
+   "name": "manifest_merkle",
+   "rejected": true,
+   "detail": "FAIL: MERKLE_ROOT.txt"
+  },
+  {
+   "name": "manifest_signature",
+   "rejected": true,
+   "detail": "FAIL: manifest signature"
+  }
+ ]
+}

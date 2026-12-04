@@ -1,0 +1,82 @@
+{
+ "schema": "cain42.cdm.tamper.v1",
+ "count": 15,
+ "rejected": 15,
+ "cases": [
+  {
+   "name": "verdict_flip",
+   "rejected": true,
+   "detail": " - verdict: 'NOT_SUPPORTED' != 'COVERAGE_DIVIDEND_SUPPORTED'"
+  },
+  {
+   "name": "h1_flip",
+   "rejected": true,
+   "detail": " - H1_coverage_dividend verdict: 'NOT_SUPPORTED' != 'SUPPORTED'"
+  },
+  {
+   "name": "shared_pairs",
+   "rejected": true,
+   "detail": " - salt1 shared pairs_mean: 240 != 400.0"
+  },
+  {
+   "name": "ind_solved",
+   "rejected": true,
+   "detail": " - salt2 independent solved: [9, 8, 9, 10, 6, 9, 9, 11, 7, 9, 9, 10, 8, 9, 13, 9, 15, 9, 10, 12, 11, 7, 8, 9, 9, 10, 11, 12, 14, 9, 6, 8, 6, 9, 9, 12, 10, 14, 4"
+  },
+  {
+   "name": "poison_solved",
+   "rejected": true,
+   "detail": " - salt1 poison_trust solved_mean: 13.833333333333334 != 24.0"
+  },
+  {
+   "name": "poison_false",
+   "rejected": true,
+   "detail": " - salt1 poison_trust false_accepted: 60 != 0"
+  },
+  {
+   "name": "memory_entry",
+   "rejected": true,
+   "detail": " - salt1 replay pairs: 239 != 240"
+  },
+  {
+   "name": "replay_pairs",
+   "rejected": true,
+   "detail": " - salt1 replay pairs: 240 != 1"
+  },
+  {
+   "name": "tenant_leak",
+   "rejected": true,
+   "detail": " - salt1 tenant isolation: 1 != 0"
+  },
+  {
+   "name": "tamper_flag",
+   "rejected": true,
+   "detail": " - salt1 tamper detected: False != True"
+  },
+  {
+   "name": "churn_solved",
+   "rejected": true,
+   "detail": " - salt2 shared_churn solved_mean: 24 != 1.0"
+  },
+  {
+   "name": "drill_pids",
+   "rejected": true,
+   "detail": " - drill distinct PIDs: 1 != 4"
+  },
+  {
+   "name": "salt_swapped",
+   "rejected": true,
+   "detail": " - salt1 random_shared entries: [147, 158, 146, 152, 156, 153, 154, 144, 159, 144, 146, 159, 155, 157, 162, 152, 151, 151, 145, 159, 161, 148, 150, 147, 151, 15"
+  },
+  {
+   "name": "manifest_merkle",
+   "rejected": true,
+   "detail": " - manifest signature:"
+  },
+  {
+   "name": "manifest_signature",
+   "rejected": true,
+   "detail": " - manifest signature:"
+  }
+ ]
+}

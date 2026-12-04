@@ -1,0 +1,62 @@
+{
+ "schema": "cain42.e236.tamper.v1",
+ "fixtures": [
+  {
+   "fixture": "f_solved",
+   "rejected": true,
+   "first_fail": "FAIL main: receipt binds SHA-256 of the raw result  []"
+  },
+  {
+   "fixture": "f_output",
+   "rejected": true,
+   "first_fail": "FAIL replication: receipt binds SHA-256 of the raw result  []"
+  },
+  {
+   "fixture": "f_receipt",
+   "rejected": true,
+   "first_fail": "FAIL main: stage receipt signature (Ed25519)  []"
+  },
+  {
+   "fixture": "f_salt",
+   "rejected": true,
+   "first_fail": "FAIL revealed salts match frozen commitments  []"
+  },
+  {
+   "fixture": "f_verdict",
+   "rejected": true,
+   "first_fail": "FAIL H-A4 recomputed from raw rows = published (False)  []"
+  },
+  {
+   "fixture": "f_journal",
+   "rejected": true,
+   "first_fail": "FAIL main: receipt binds SHA-256 of the raw result  []"
+  },
+  {
+   "fixture": "f_gov",
+   "rejected": true,
+   "first_fail": "FAIL cross-process KILL race: fence at 209, 0 effects after  []"
+  },
+  {
+   "fixture": "f_prereg",
+   "rejected": true,
+   "first_fail": "FAIL PART2 preregistration hash matches freeze  []"
+  },
+  {
+   "fixture": "f_unlisted",
+   "rejected": true,
+   "first_fail": "FAIL no unlisted file in the bundle  [['retention/extra.json']]"
+  },
+  {
+   "fixture": "f_manifest",
+   "rejected": true,
+   "first_fail": "FAIL no unlisted file in the bundle  [['E236_ACCEPTANCE_REGISTRY.json']]"
+  },
+  {
+   "fixture": "f_pubkey",
+   "rejected": true,
+   "first_fail": "FAIL main: stage receipt signature (Ed25519)  []"
+  }
+ ],
+ "rejected": 11,
+ "total": 11
+}

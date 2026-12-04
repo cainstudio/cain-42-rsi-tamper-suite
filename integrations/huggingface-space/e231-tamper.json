@@ -1,0 +1,92 @@
+{
+ "schema": "cain42.e231.tamper.v1",
+ "generated_at": "2026-11-24T19:35:27Z",
+ "fixtures": [
+  {
+   "fixture": "status overclaim",
+   "rejected": true,
+   "resigned": true,
+   "reason": "status"
+  },
+  {
+   "fixture": "verdict changed",
+   "rejected": true,
+   "resigned": true,
+   "reason": "verdict recomputed"
+  },
+  {
+   "fixture": "H2 count changed",
+   "rejected": true,
+   "resigned": true,
+   "reason": "H2 recomputed"
+  },
+  {
+   "fixture": "context set enlarged",
+   "rejected": true,
+   "resigned": true,
+   "reason": "context 59 "
+  },
+  {
+   "fixture": "scratch set enlarged",
+   "rejected": true,
+   "resigned": true,
+   "reason": "scratch 37 "
+  },
+  {
+   "fixture": "sealed task removed",
+   "rejected": true,
+   "resigned": true,
+   "reason": "d0 30 sealed "
+  },
+  {
+   "fixture": "deviation hidden",
+   "rejected": true,
+   "resigned": true,
+   "reason": "IndexError: list index out of range"
+  },
+  {
+   "fixture": "same-code reproduction failed",
+   "rejected": true,
+   "resigned": true,
+   "reason": "same-code reproduction"
+  },
+  {
+   "fixture": "task content changed",
+   "rejected": true,
+   "resigned": true,
+   "reason": "d1 sealed manifest"
+  },
+  {
+   "fixture": "engine source injected",
+   "rejected": true,
+   "resigned": true,
+   "reason": "engine withheld"
+  },
+  {
+   "fixture": "signature altered",
+   "rejected": true,
+   "resigned": false,
+   "reason": "signature"
+  },
+  {
+   "fixture": "hash altered",
+   "rejected": true,
+   "resigned": false,
+   "reason": "signature "
+  },
+  {
+   "fixture": "file deleted",
+   "rejected": true,
+   "resigned": false,
+   "reason": "FileNotFoundError: [Errno 2] No such file or directory: '/tmp/e231tamperkb1s9sjt/b/E231_FINAL_REPORT.md'"
+  },
+  {
+   "fixture": "unlisted file",
+   "rejected": true,
+   "resigned": false,
+   "reason": "no unlisted ['injected.txt']"
+  }
+ ],
+ "all_rejected": true,
+ "count": 14
+}

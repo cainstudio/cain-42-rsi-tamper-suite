@@ -1,0 +1,22 @@
+{
+ "schema": "cain42.rpl5.tamper.v1",
+ "count": 3,
+ "rejected": 3,
+ "cases": [
+  {
+   "case": "verdict",
+   "rejected": true,
+   "last": "FAILED: ['file hashes', 'merkle', 'verdict', 'E437-R pass', 'E437-R verifier hash', 'E439-R pass', 'E439-R verifier hash"
+  },
+  {
+   "case": "case",
+   "rejected": true,
+   "last": "FAILED: ['file hashes', 'merkle', 'E437-R pass', 'E437-R verifier hash', 'E439-R pass', 'E439-R verifier hash', 'E441-R "
+  },
+  {
+   "case": "manifest",
+   "rejected": true,
+   "last": "FAILED: ['signature', 'E437-R pass', 'E437-R verifier hash', 'E439-R pass', 'E439-R verifier hash', 'E441-R pass', 'E441"
+  }
+ ]
+}

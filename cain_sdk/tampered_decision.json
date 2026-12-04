@@ -1,0 +1,19 @@
+{
+    "decision_id": "test-id",
+    "who": "agent-01",
+    "authority": "role-admin",
+    "intent": "delete-cache",
+    "action": "delete",
+    "resource": "cache-01",
+    "policy": "policy-v1",
+    "risk": "low",
+    "verification": "ok",
+    "decision": "DENY",
+    "enforcement": "enforced",
+    "execution": "success",
+    "outcome": "deleted",
+    "evidence": "sha256:log-1",
+    "state": "ENFORCED",
+    "version": "1.0",
+    "timestamp": "2026-08-24T12:00:00Z"
+}

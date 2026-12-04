@@ -1,0 +1,41 @@
+{
+ "schema": "cain42.prs.tamper.v1",
+ "clean_bundle_verifies": true,
+ "cases": [
+  {
+   "case": "verdict_upgraded",
+   "rejected": true
+  },
+  {
+   "case": "solved_row_flipped",
+   "rejected": true
+  },
+  {
+   "case": "program_substituted",
+   "rejected": true
+  },
+  {
+   "case": "totals_inflated",
+   "rejected": true
+  },
+  {
+   "case": "salt_replaced",
+   "rejected": true
+  },
+  {
+   "case": "H1_flipped",
+   "rejected": true
+  },
+  {
+   "case": "file_dropped",
+   "rejected": true
+  },
+  {
+   "case": "manifest_hash_edited_unsigned",
+   "rejected": true
+  }
+ ],
+ "rejected": 8,
+ "count": 8,
+ "note": "every semantic mutation is re-signed with the bundle key; only recomputation can reject it"
+}

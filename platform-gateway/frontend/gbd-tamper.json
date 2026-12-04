@@ -1,0 +1,77 @@
+{
+ "schema": "cain42.gbd.tamper.v1",
+ "count": 14,
+ "rejected": 14,
+ "results": [
+  {
+   "mutation": "verdict",
+   "rejected": true,
+   "tail": "FAIL verdict"
+  },
+  {
+   "mutation": "h1",
+   "rejected": true,
+   "tail": "FAIL hypothesis H1_global_dedup_closes_rehoming"
+  },
+  {
+   "mutation": "h2",
+   "rejected": true,
+   "tail": "FAIL hypothesis H2_availability_is_the_price"
+  },
+  {
+   "mutation": "global_votes",
+   "rejected": true,
+   "tail": "FAIL verdict"
+  },
+  {
+   "mutation": "global_capture",
+   "rejected": true,
+   "tail": "FAIL verdict"
+  },
+  {
+   "mutation": "closed_avail",
+   "rejected": true,
+   "tail": "FAIL verdict"
+  },
+  {
+   "mutation": "part_votes",
+   "rejected": true,
+   "tail": "FAIL verdict"
+  },
+  {
+   "mutation": "honest",
+   "rejected": true,
+   "tail": "FAIL verdict"
+  },
+  {
+   "mutation": "drill",
+   "rejected": true,
+   "tail": "FAIL drill"
+  },
+  {
+   "mutation": "row",
+   "rejected": true,
+   "tail": "FAIL rows salt1:GLOBAL"
+  },
+  {
+   "mutation": "row_drop",
+   "rejected": true,
+   "tail": "FAIL rows salt2:PART_MERGE"
+  },
+  {
+   "mutation": "memory_value",
+   "rejected": true,
+   "tail": "FAIL memory chain salt1:GLOBAL"
+  },
+  {
+   "mutation": "memory_hash",
+   "rejected": true,
+   "tail": "FAIL memory chain salt2:PART_OPEN"
+  },
+  {
+   "mutation": "salt",
+   "rejected": true,
+   "tail": "FAIL rows salt1:FAIL_OPEN"
+  }
+ ]
+}

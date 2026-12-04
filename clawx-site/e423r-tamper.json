@@ -1,0 +1,57 @@
+{
+ "count": 10,
+ "rejected": 10,
+ "results": [
+  {
+   "mutation": "row_accepted",
+   "verifier_exit": 1,
+   "rejected": true
+  },
+  {
+   "mutation": "memory_value",
+   "verifier_exit": 1,
+   "rejected": true
+  },
+  {
+   "mutation": "reported_rho",
+   "verifier_exit": 1,
+   "rejected": true
+  },
+  {
+   "mutation": "verdict_flip",
+   "verifier_exit": 1,
+   "rejected": true
+  },
+  {
+   "mutation": "class_mean",
+   "verifier_exit": 1,
+   "rejected": true
+  },
+  {
+   "mutation": "delete_v1",
+   "verifier_exit": 1,
+   "rejected": true
+  },
+  {
+   "mutation": "salt",
+   "verifier_exit": 1,
+   "rejected": true
+  },
+  {
+   "mutation": "fabrication_probability",
+   "verifier_exit": 1,
+   "rejected": true
+  },
+  {
+   "mutation": "exploratory",
+   "verifier_exit": 1,
+   "rejected": true
+  },
+  {
+   "mutation": "pubkey",
+   "verifier_exit": 1,
+   "rejected": true
+  }
+ ],
+ "note": "every mutant is re-signed; a failure is semantic, not a hash mismatch"
+}

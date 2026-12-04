@@ -1,0 +1,69 @@
+{
+  "schema": "cain42.ksr28.tamper.v1",
+  "all_rejected": true,
+  "rejected": 12,
+  "total": 12,
+  "baseline_clean": true,
+  "vectors": [
+    {
+      "vector": "verdict_changed",
+      "rejected": true,
+      "failed_checks": 1
+    },
+    {
+      "vector": "planned_n_changed",
+      "rejected": true,
+      "failed_checks": 2
+    },
+    {
+      "vector": "salt_changed",
+      "rejected": true,
+      "failed_checks": 2
+    },
+    {
+      "vector": "arm_mean_changed",
+      "rejected": true,
+      "failed_checks": 1
+    },
+    {
+      "vector": "row_metric_changed",
+      "rejected": true,
+      "failed_checks": 2
+    },
+    {
+      "vector": "hypothesis_mean_changed",
+      "rejected": true,
+      "failed_checks": 1
+    },
+    {
+      "vector": "hypothesis_verdict_flipped",
+      "rejected": true,
+      "failed_checks": 2
+    },
+    {
+      "vector": "gate_flipped",
+      "rejected": true,
+      "failed_checks": 1
+    },
+    {
+      "vector": "prereg_hash_changed",
+      "rejected": true,
+      "failed_checks": 1
+    },
+    {
+      "vector": "memory_hash_changed",
+      "rejected": true,
+      "failed_checks": 2
+    },
+    {
+      "vector": "memory_authority_granted",
+      "rejected": true,
+      "failed_checks": 1
+    },
+    {
+      "vector": "insider_witness_forged_ok",
+      "rejected": true,
+      "failed_checks": 2
+    }
+  ]
+}

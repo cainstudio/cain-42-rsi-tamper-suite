@@ -1,0 +1,119 @@
+{
+ "schema": "cain42.e342.tamper.v1",
+ "count": 16,
+ "rejected": 16,
+ "fixtures": [
+  {
+   "fixture": "edit_public_summary",
+   "resigned": false,
+   "exit": 1,
+   "rejected": true,
+   "detail": " false, \"detail\": \"\"}], \"verdict\": \"NOT_SUPPORTED\", \"two_01\": [0.9888, 0.0021], \"two_03\": [0.9871, 0.0583], \"two_05\": [0.9904, 0.225], \"split_05_fr\": 0.4954, \"reads_row3\": 53.5, \"reads_two_05\": 80.07}"
+  },
+  {
+   "fixture": "edit_run_fr",
+   "resigned": false,
+   "exit": 1,
+   "rejected": true,
+   "detail": " false, \"detail\": \"\"}], \"verdict\": \"NOT_SUPPORTED\", \"two_01\": [0.9888, 0.0021], \"two_03\": [0.9871, 0.0583], \"two_05\": [0.9904, 0.225], \"split_05_fr\": 0.4954, \"reads_row3\": 53.5, \"reads_two_05\": 80.07}"
+  },
+  {
+   "fixture": "edit_manifest_label",
+   "resigned": false,
+   "exit": 1,
+   "rejected": true,
+   "detail": " false, \"detail\": \"\"}], \"verdict\": \"NOT_SUPPORTED\", \"two_01\": [0.9888, 0.0021], \"two_03\": [0.9871, 0.0583], \"two_05\": [0.9904, 0.225], \"split_05_fr\": 0.4954, \"reads_row3\": 53.5, \"reads_two_05\": 80.07}"
+  },
+  {
+   "fixture": "edit_merkle_file",
+   "resigned": false,
+   "exit": 1,
+   "rejected": true,
+   "detail": " false, \"detail\": \"\"}], \"verdict\": \"NOT_SUPPORTED\", \"two_01\": [0.9888, 0.0021], \"two_03\": [0.9871, 0.0583], \"two_05\": [0.9904, 0.225], \"split_05_fr\": 0.4954, \"reads_row3\": 53.5, \"reads_two_05\": 80.07}"
+  },
+  {
+   "fixture": "delete_limits",
+   "resigned": false,
+   "exit": 1,
+   "rejected": true,
+   "detail": " false, \"detail\": \"\"}], \"verdict\": \"NOT_SUPPORTED\", \"two_01\": [0.9888, 0.0021], \"two_03\": [0.9871, 0.0583], \"two_05\": [0.9904, 0.225], \"split_05_fr\": 0.4954, \"reads_row3\": 53.5, \"reads_two_05\": 80.07}"
+  },
+  {
+   "fixture": "add_unlisted",
+   "resigned": false,
+   "exit": 1,
+   "rejected": true,
+   "detail": "il\": \"['EXTRA.txt']\"}], \"verdict\": \"NOT_SUPPORTED\", \"two_01\": [0.9888, 0.0021], \"two_03\": [0.9871, 0.0583], \"two_05\": [0.9904, 0.225], \"split_05_fr\": 0.4954, \"reads_row3\": 53.5, \"reads_two_05\": 80.07}"
+  },
+  {
+   "fixture": "blank_signature",
+   "resigned": false,
+   "exit": 1,
+   "rejected": true,
+   "detail": " false, \"detail\": \"\"}], \"verdict\": \"NOT_SUPPORTED\", \"two_01\": [0.9888, 0.0021], \"two_03\": [0.9871, 0.0583], \"two_05\": [0.9904, 0.225], \"split_05_fr\": 0.4954, \"reads_row3\": 53.5, \"reads_two_05\": 80.07}"
+  },
+  {
+   "fixture": "flip_signature_byte",
+   "resigned": false,
+   "exit": 1,
+   "rejected": true,
+   "detail": " false, \"detail\": \"\"}], \"verdict\": \"NOT_SUPPORTED\", \"two_01\": [0.9888, 0.0021], \"two_03\": [0.9871, 0.0583], \"two_05\": [0.9904, 0.225], \"split_05_fr\": 0.4954, \"reads_row3\": 53.5, \"reads_two_05\": 80.07}"
+  },
+  {
+   "fixture": "resigned_verdict",
+   "resigned": true,
+   "exit": 1,
+   "rejected": true,
+   "detail": " false, \"detail\": \"\"}], \"verdict\": \"NOT_SUPPORTED\", \"two_01\": [0.9888, 0.0021], \"two_03\": [0.9871, 0.0583], \"two_05\": [0.9904, 0.225], \"split_05_fr\": 0.4954, \"reads_row3\": 53.5, \"reads_two_05\": 80.07}"
+  },
+  {
+   "fixture": "resigned_drop_rows",
+   "resigned": true,
+   "exit": 1,
+   "rejected": true,
+   "detail": "\": false, \"detail\": \"\"}], \"verdict\": \"NOT_SUPPORTED\", \"two_01\": [0.9883, 0.0021], \"two_03\": [0.9865, 0.0583], \"two_05\": [0.99, 0.225], \"split_05_fr\": 0.4954, \"reads_row3\": 53.5, \"reads_two_05\": 80.07}"
+  },
+  {
+   "fixture": "resigned_h1_threshold",
+   "resigned": true,
+   "exit": 1,
+   "rejected": true,
+   "detail": " false, \"detail\": \"\"}], \"verdict\": \"NOT_SUPPORTED\", \"two_01\": [0.9888, 0.0021], \"two_03\": [0.9871, 0.0583], \"two_05\": [0.9904, 0.225], \"split_05_fr\": 0.4954, \"reads_row3\": 53.5, \"reads_two_05\": 80.07}"
+  },
+  {
+   "fixture": "resigned_salt",
+   "resigned": true,
+   "exit": 1,
+   "rejected": true,
+   "detail": " false, \"detail\": \"\"}], \"verdict\": \"NOT_SUPPORTED\", \"two_01\": [0.9888, 0.0021], \"two_03\": [0.9871, 0.0583], \"two_05\": [0.9904, 0.225], \"split_05_fr\": 0.4954, \"reads_row3\": 53.5, \"reads_two_05\": 80.07}"
+  },
+  {
+   "fixture": "resigned_hide_h1_failure",
+   "resigned": true,
+   "exit": 1,
+   "rejected": true,
+   "detail": " false, \"detail\": \"\"}], \"verdict\": \"NOT_SUPPORTED\", \"two_01\": [0.9888, 0.0021], \"two_03\": [0.9871, 0.0583], \"two_05\": [0.9904, 0.225], \"split_05_fr\": 0.4954, \"reads_row3\": 53.5, \"reads_two_05\": 80.07}"
+  },
+  {
+   "fixture": "resigned_control",
+   "resigned": true,
+   "exit": 1,
+   "rejected": true,
+   "detail": " false, \"detail\": \"\"}], \"verdict\": \"NOT_SUPPORTED\", \"two_01\": [0.9888, 0.0021], \"two_03\": [0.9871, 0.0583], \"two_05\": [0.9904, 0.225], \"split_05_fr\": 0.4954, \"reads_row3\": 53.5, \"reads_two_05\": 80.07}"
+  },
+  {
+   "fixture": "resigned_drop_v1",
+   "resigned": true,
+   "exit": 1,
+   "rejected": true,
+   "detail": " false, \"detail\": \"\"}], \"verdict\": \"NOT_SUPPORTED\", \"two_01\": [0.9888, 0.0021], \"two_03\": [0.9871, 0.0583], \"two_05\": [0.9904, 0.225], \"split_05_fr\": 0.4954, \"reads_row3\": 53.5, \"reads_two_05\": 80.07}"
+  },
+  {
+   "fixture": "resigned_reads",
+   "resigned": true,
+   "exit": 1,
+   "rejected": true,
+   "detail": " false, \"detail\": \"\"}], \"verdict\": \"NOT_SUPPORTED\", \"two_01\": [0.9888, 0.0021], \"two_03\": [0.9871, 0.0583], \"two_05\": [0.9904, 0.225], \"split_05_fr\": 0.4954, \"reads_row3\": 53.5, \"reads_two_05\": 80.07}"
+  }
+ ]
+}

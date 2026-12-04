@@ -1,0 +1,134 @@
+{
+ "schema": "cain42.e306.tamper.v1",
+ "count": 18,
+ "rejected": 18,
+ "all_rejected": true,
+ "cases": [
+  {
+   "case": "final_report_text",
+   "signed": false,
+   "rejected": true,
+   "first_failed_check": "file hashes",
+   "returncode": 1
+  },
+  {
+   "case": "add_source",
+   "signed": false,
+   "rejected": true,
+   "first_failed_check": "no unlisted file",
+   "returncode": 1
+  },
+  {
+   "case": "salt",
+   "signed": false,
+   "rejected": true,
+   "first_failed_check": "file hashes",
+   "returncode": 1
+  },
+  {
+   "case": "chain",
+   "signed": false,
+   "rejected": true,
+   "first_failed_check": "file hashes",
+   "returncode": 1
+  },
+  {
+   "case": "manifest_signature",
+   "signed": false,
+   "rejected": true,
+   "first_failed_check": "signature",
+   "returncode": 1
+  },
+  {
+   "case": "prereg",
+   "signed": false,
+   "rejected": true,
+   "first_failed_check": "file hashes",
+   "returncode": 1
+  },
+  {
+   "case": "verdict_flip",
+   "signed": true,
+   "rejected": true,
+   "first_failed_check": "verdict",
+   "returncode": 1
+  },
+  {
+   "case": "false_accept_row",
+   "signed": true,
+   "rejected": true,
+   "first_failed_check": "primary A|honest3",
+   "returncode": 1
+  },
+  {
+   "case": "h1_verdict",
+   "signed": true,
+   "rejected": true,
+   "first_failed_check": "H1_honest_certificate_soundness verdict",
+   "returncode": 1
+  },
+  {
+   "case": "cert_size",
+   "signed": true,
+   "rejected": true,
+   "first_failed_check": "primary A|honest3",
+   "returncode": 1
+  },
+  {
+   "case": "lie_overlap",
+   "signed": true,
+   "rejected": true,
+   "first_failed_check": "primary A|two_decoy3",
+   "returncode": 1
+  },
+  {
+   "case": "arm_checks",
+   "signed": true,
+   "rejected": true,
+   "first_failed_check": "primary A|honest3",
+   "returncode": 1
+  },
+  {
+   "case": "drop_row",
+   "signed": true,
+   "rejected": true,
+   "first_failed_check": "primary rows",
+   "returncode": 1
+  },
+  {
+   "case": "label",
+   "signed": true,
+   "rejected": true,
+   "first_failed_check": "verdict",
+   "returncode": 1
+  },
+  {
+   "case": "theorem",
+   "signed": true,
+   "rejected": true,
+   "first_failed_check": "theorem",
+   "returncode": 1
+  },
+  {
+   "case": "model_calls",
+   "signed": true,
+   "rejected": true,
+   "first_failed_check": "zero model calls",
+   "returncode": 1
+  },
+  {
+   "case": "deviation",
+   "signed": true,
+   "rejected": true,
+   "first_failed_check": "deviation recorded",
+   "returncode": 1
+  },
+  {
+   "case": "cert_rows",
+   "signed": true,
+   "rejected": true,
+   "first_failed_check": "row consistency",
+   "returncode": 1
+  }
+ ]
+}

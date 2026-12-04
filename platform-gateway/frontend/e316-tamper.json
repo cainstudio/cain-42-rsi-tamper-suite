@@ -1,0 +1,113 @@
+{
+ "schema": "cain42.e316.tamper.v1",
+ "count": 15,
+ "rejected": 15,
+ "all_rejected": true,
+ "cases": [
+  {
+   "case": "final_report_text",
+   "signed": false,
+   "rejected": true,
+   "first_failed_check": "file hashes",
+   "returncode": 1
+  },
+  {
+   "case": "add_source",
+   "signed": false,
+   "rejected": true,
+   "first_failed_check": "no unlisted file",
+   "returncode": 1
+  },
+  {
+   "case": "salt",
+   "signed": false,
+   "rejected": true,
+   "first_failed_check": "file hashes",
+   "returncode": 1
+  },
+  {
+   "case": "chain",
+   "signed": false,
+   "rejected": true,
+   "first_failed_check": "file hashes",
+   "returncode": 1
+  },
+  {
+   "case": "manifest_signature",
+   "signed": false,
+   "rejected": true,
+   "first_failed_check": "signature",
+   "returncode": 1
+  },
+  {
+   "case": "prereg",
+   "signed": false,
+   "rejected": true,
+   "first_failed_check": "file hashes",
+   "returncode": 1
+  },
+  {
+   "case": "correction",
+   "signed": true,
+   "rejected": true,
+   "first_failed_check": "correction matches",
+   "returncode": 1
+  },
+  {
+   "case": "verdict_flip",
+   "signed": true,
+   "rejected": true,
+   "first_failed_check": "verdict corrected",
+   "returncode": 1
+  },
+  {
+   "case": "denial",
+   "signed": true,
+   "rejected": true,
+   "first_failed_check": "manifest headline",
+   "returncode": 1
+  },
+  {
+   "case": "forgery",
+   "signed": true,
+   "rejected": true,
+   "first_failed_check": "correction matches",
+   "returncode": 1
+  },
+  {
+   "case": "cert_m",
+   "signed": true,
+   "rejected": true,
+   "first_failed_check": "row consistency",
+   "returncode": 1
+  },
+  {
+   "case": "cert_size",
+   "signed": true,
+   "rejected": true,
+   "first_failed_check": "row consistency",
+   "returncode": 1
+  },
+  {
+   "case": "drop_row",
+   "signed": true,
+   "rejected": true,
+   "first_failed_check": "primary rows",
+   "returncode": 1
+  },
+  {
+   "case": "headline",
+   "signed": true,
+   "rejected": true,
+   "first_failed_check": "manifest headline",
+   "returncode": 1
+  },
+  {
+   "case": "model_calls",
+   "signed": true,
+   "rejected": true,
+   "first_failed_check": "zero model calls",
+   "returncode": 1
+  }
+ ]
+}

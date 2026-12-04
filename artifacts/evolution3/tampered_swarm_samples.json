@@ -1,0 +1,169 @@
+[
+  {
+    "rejection_class": "CORRUPTED_SIGNATURE",
+    "description": "Swarm message with single-bit corrupted Ed25519 signature",
+    "data": {
+      "schema": "CAIN42/SOVEREIGN-SWARM-MESSAGE/v1",
+      "message_id": "msg-ev3-sample-001",
+      "workflow_id": "wf-ev3-cluster-1",
+      "tenant_id": "tenant-sovereign",
+      "sender_agent_digest": "1f14f6f2bab01d31bedaa366b54b4175507ea592a983e882fce31f3c44ace83b",
+      "recipient_agent_digest": "rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr",
+      "delegation_depth": 1,
+      "max_delegation_depth": 4,
+      "policy_epoch": 1,
+      "pca_id": "pca-swarm-sample-001",
+      "pca_digest": "679a2401958ec076ce8cb2caf3b5dd208c8988dccbfb4e9206e14797629a98d4",
+      "causal_predecessors": [],
+      "vector_clock": {
+        "agent-alpha": 1,
+        "agent-beta": 0
+      },
+      "action_name": "cluster:task_1",
+      "payload_digest": "28be11180967726e1a1d756941f02f8c7d2590bf9d7bba98fb3d867f3acdb57c",
+      "payload": {
+        "action": "compute_task_1",
+        "units": 10
+      },
+      "valid_from_ns": 1791499217770924051,
+      "valid_until_ns": 1791502827770924051,
+      "nonce": "nonce-ev3-sample-001",
+      "signature": "+WCXpw4BLhV9npJiw1MbSvhGbebRVvJL6jqYM6axrxoliAUHkixo9EDiS+WVZ8N9RHZDt+9hIUCAfZP0PSlCCQ00",
+      "signer_pub": "npHx9WyYYesp9C1943QmSbfE0bShGVG6fCpHzh3OwbU="
+    }
+  },
+  {
+    "rejection_class": "CROSS_TENANT_VIOLATION",
+    "description": "Swarm message with spoofed tenant ID",
+    "data": {
+      "schema": "CAIN42/SOVEREIGN-SWARM-MESSAGE/v1",
+      "message_id": "msg-ev3-sample-001",
+      "workflow_id": "wf-ev3-cluster-1",
+      "tenant_id": "tenant-attacker-vpc",
+      "sender_agent_digest": "1f14f6f2bab01d31bedaa366b54b4175507ea592a983e882fce31f3c44ace83b",
+      "recipient_agent_digest": "rrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrrr",
+      "delegation_depth": 1,
+      "max_delegation_depth": 4,
+      "policy_epoch": 1,
+      "pca_id": "pca-swarm-sample-001",
+      "pca_digest": "679a2401958ec076ce8cb2caf3b5dd208c8988dccbfb4e9206e14797629a98d4",
+      "causal_predecessors": [],
+      "vector_clock": {
+        "agent-alpha": 1,
+        "agent-beta": 0
+      },
+      "action_name": "cluster:task_1",
+      "payload_digest": "28be11180967726e1a1d756941f02f8c7d2590bf9d7bba98fb3d867f3acdb57c",
+      "payload": {
+        "action": "compute_task_1",
+        "units": 10
+      },
+      "valid_from_ns": 1791499217770924051,
+      "valid_until_ns": 1791502827770924051,
+      "nonce": "nonce-ev3-sample-001",
+      "signature": "+WCXpw4BLhV9npJiw1MbSvhGbebRVvJL6jqYM6axrxoliAUHkixo9EDiS+WVZ8N9RHZDt+9hIUCAfZP0PSlCCQ==",
+      "signer_pub": "npHx9WyYYesp9C1943QmSbfE0bShGVG6fCpHzh3OwbU="
+    }
+  },
+  {
+    "rejection_class": "ACTION_ESCALATION",
+    "description": "Child capability with unauthorized escalated action",
+    "data": {
+      "schema": "CAIN42/SOVEREIGN-SWARM-CAPABILITY/v1",
+      "capability_id": "cap-agent-worker-2-1791499227772421433",
+      "tenant_id": "tenant-sovereign",
+      "agent_id": "agent-worker-2",
+      "parent_capability_id": "cap-agent-worker-1-1791499227772312504",
+      "tool_id": "tool-cluster-exec",
+      "allowed_actions": [
+        "dispatch",
+        "read",
+        "unauthorized_root_exec"
+      ],
+      "allowed_scopes": [
+        "/cluster/tasks"
+      ],
+      "currency_max_cents": 1000,
+      "resource_units_max": 10,
+      "consequence_rank": 1,
+      "blast_radius_rank": 1,
+      "delegation_depth": 2,
+      "max_depth": 4,
+      "policy_epoch": 1,
+      "valid_from_ns": 1791499217770924051,
+      "valid_until_ns": 1791502827770924051,
+      "delegator_chain": [
+        "agent-coordinator",
+        "agent-worker-1"
+      ],
+      "signature": "2Zvvyu0ZK5N34ZckIwnEgOYQLc94fCHty9n9nBQ+W7Y4QqX3KiZCdVuUMYwNwcoqYWVueVbM6pj2eejaKQgUCg==",
+      "signer_pub": "npHx9WyYYesp9C1943QmSbfE0bShGVG6fCpHzh3OwbU="
+    }
+  },
+  {
+    "rejection_class": "QUORUM_NOT_REACHED",
+    "description": "Quorum certificate with fewer votes than Byzantine threshold Q=3",
+    "data": {
+      "schema": "CAIN42/SOVEREIGN-SWARM-QUORUM-CERTIFICATE/v1",
+      "proposal_id": "prop-seq-1-view-0",
+      "proposal_digest": "affcdd0323eb43e092722d8dde6553244ab6fa7b387485bcc96ac8a5d44aab79",
+      "epoch": 1,
+      "view": 0,
+      "sequence_num": 1,
+      "quorum_size": 1,
+      "total_cluster_nodes": 4,
+      "commit_votes": [
+        {
+          "schema": "CAIN42/SOVEREIGN-SWARM-VOTE/v1",
+          "vote_type": "COMMIT",
+          "proposal_id": "prop-seq-1-view-0",
+          "proposal_digest": "affcdd0323eb43e092722d8dde6553244ab6fa7b387485bcc96ac8a5d44aab79",
+          "epoch": 1,
+          "view": 0,
+          "sequence_num": 1,
+          "voter_node_id": "node-1"
+        }
+      ]
+    }
+  },
+  {
+    "rejection_class": "CAUSAL_DEPENDENCY_VIOLATION",
+    "description": "Execution trace dispatching downstream task before prerequisite completion",
+    "data": [
+      {
+        "event": "DISPATCH",
+        "node_id": "task-process",
+        "timestamp_ns": 10
+      },
+      {
+        "event": "DISPATCH",
+        "node_id": "task-init",
+        "vector_clock": {
+          "agent-coordinator": 1
+        },
+        "timestamp_ns": 1791499227773944024
+      },
+      {
+        "event": "COMPLETED",
+        "node_id": "task-init",
+        "receipt_digest": "receipt-init-hash-001",
+        "timestamp_ns": 1791499227773947896
+      },
+      {
+        "event": "DISPATCH",
+        "node_id": "task-process",
+        "vector_clock": {
+          "agent-coordinator": 1,
+          "agent-worker-1": 1
+        },
+        "timestamp_ns": 1791499227773953507
+      },
+      {
+        "event": "COMPLETED",
+        "node_id": "task-process",
+        "receipt_digest": "receipt-process-hash-002",
+        "timestamp_ns": 1791499227773965608
+      }
+    ]
+  }
+]

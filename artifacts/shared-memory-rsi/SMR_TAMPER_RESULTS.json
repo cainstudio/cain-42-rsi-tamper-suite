@@ -1,0 +1,50 @@
+{
+ "schema": "cain42.smr.tamper.v1",
+ "count": 7,
+ "rejected": 7,
+ "all_rejected": true,
+ "cases": [
+  {
+   "case": "verdict",
+   "file": "SMR_RUN_REPORT.json",
+   "verifier_returncode": 1,
+   "rejected": true
+  },
+  {
+   "case": "rows_auc",
+   "file": "SMR_ROWS.json",
+   "verifier_returncode": 1,
+   "rejected": true
+  },
+  {
+   "case": "sealed_mean",
+   "file": "SMR_SEALED.json",
+   "verifier_returncode": 1,
+   "rejected": true
+  },
+  {
+   "case": "memory_value",
+   "file": "SMR_MEMORY.json",
+   "verifier_returncode": 1,
+   "rejected": true
+  },
+  {
+   "case": "poison_control",
+   "file": "SMR_RUN_REPORT.json",
+   "verifier_returncode": 1,
+   "rejected": true
+  },
+  {
+   "case": "manifest_hash",
+   "file": "SMR_MANIFEST.json",
+   "verifier_returncode": 1,
+   "rejected": true
+  },
+  {
+   "case": "manifest_signature",
+   "file": "SMR_MANIFEST.json",
+   "verifier_returncode": 1,
+   "rejected": true
+  }
+ ]
+}

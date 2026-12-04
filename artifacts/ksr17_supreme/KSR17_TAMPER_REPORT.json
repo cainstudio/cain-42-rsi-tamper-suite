@@ -1,0 +1,105 @@
+{
+  "schema": "cain42.ksr17.tamper-report.v1",
+  "total_mutations": 12,
+  "rejected": 12,
+  "all_rejected": true,
+  "results": [
+    {
+      "mutation": "M01_UNSIGNED_REPORT_BYTE_FLIP",
+      "resigned": false,
+      "rejected": true,
+      "failed_checks": [
+        "C02_MANIFEST_HASHES"
+      ]
+    },
+    {
+      "mutation": "M02_CORRUPT_ED25519_SIG",
+      "resigned": false,
+      "rejected": true,
+      "failed_checks": [
+        "C04_ED25519_SIGNATURE"
+      ]
+    },
+    {
+      "mutation": "M03_CORRUPT_MERKLE_TXT",
+      "resigned": false,
+      "rejected": true,
+      "failed_checks": [
+        "C03_MERKLE_ROOT",
+        "C04_ED25519_SIGNATURE"
+      ]
+    },
+    {
+      "mutation": "M04_RESIGNED_PREREG_EDITED",
+      "resigned": true,
+      "rejected": true,
+      "failed_checks": [
+        "C05_PREREG_FREEZE_HASH"
+      ]
+    },
+    {
+      "mutation": "M05_RESIGNED_HOLM_PVAL_FORGED",
+      "resigned": true,
+      "rejected": true,
+      "failed_checks": [
+        "C06_HOLM_BONFERRONI_RECOMPUTE"
+      ]
+    },
+    {
+      "mutation": "M06_RESIGNED_FAKE_EXT_REPRO_H12",
+      "resigned": true,
+      "rejected": true,
+      "failed_checks": [
+        "C06_HOLM_BONFERRONI_RECOMPUTE"
+      ]
+    },
+    {
+      "mutation": "M07_RESIGNED_INFLATE_AST_WINS",
+      "resigned": true,
+      "rejected": true,
+      "failed_checks": [
+        "C07_PILLAR1_META_AST_INTEGRITY"
+      ]
+    },
+    {
+      "mutation": "M08_RESIGNED_FAKE_REPO_SPEEDUP",
+      "resigned": true,
+      "rejected": true,
+      "failed_checks": [
+        "C08_PILLAR2_REPO_ALGO_INTEGRITY"
+      ]
+    },
+    {
+      "mutation": "M09_RESIGNED_UNREFUSED_FORBIDDEN",
+      "resigned": true,
+      "rejected": true,
+      "failed_checks": [
+        "C08_PILLAR2_REPO_ALGO_INTEGRITY"
+      ]
+    },
+    {
+      "mutation": "M10_RESIGNED_DROP_FORMAL_THEOREM",
+      "resigned": true,
+      "rejected": true,
+      "failed_checks": [
+        "C09_PILLAR3_FORMAL_AND_ADV"
+      ]
+    },
+    {
+      "mutation": "M11_RESIGNED_NONZERO_COST",
+      "resigned": true,
+      "rejected": true,
+      "failed_checks": [
+        "C10_ZERO_API_COST_LEDGER"
+      ]
+    },
+    {
+      "mutation": "M12_RESIGNED_FAKE_AGI_STATUS",
+      "resigned": true,
+      "rejected": true,
+      "failed_checks": [
+        "C11_ENTITY_AND_HONESTY_GUARDS"
+      ]
+    }
+  ]
+}

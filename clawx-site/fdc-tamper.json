@@ -1,0 +1,52 @@
+{
+ "schema": "cain42.fdc.tamper.v1",
+ "count": 9,
+ "rejected": 9,
+ "cases": [
+  {
+   "name": "verdict",
+   "rejected": true,
+   "detail": "FAIL: manifest signature"
+  },
+  {
+   "name": "scope_root",
+   "rejected": true,
+   "detail": "FAIL: manifest signature"
+  },
+  {
+   "name": "negatives",
+   "rejected": true,
+   "detail": "FAIL: manifest signature"
+  },
+  {
+   "name": "member_verdict",
+   "rejected": true,
+   "detail": "FAIL: manifest signature"
+  },
+  {
+   "name": "member_merkle",
+   "rejected": true,
+   "detail": "FAIL: manifest signature"
+  },
+  {
+   "name": "count",
+   "rejected": true,
+   "detail": "FAIL: manifest signature"
+  },
+  {
+   "name": "scope_member",
+   "rejected": true,
+   "detail": "FAIL: manifest signature"
+  },
+  {
+   "name": "missing_cited",
+   "rejected": true,
+   "detail": "FAIL: file cited/rbc-robust-conformal-2026-11-29/MANIFEST.json"
+  },
+  {
+   "name": "manifest_sig",
+   "rejected": true,
+   "detail": "FAIL: manifest signature"
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "cases": [
+  {
+   "case": "row_detection",
+   "rejected": true,
+   "exit": 1,
+   "tail": " \"fp\": 1,\n  \"tn\": 239,\n  \"precision\": 0.0,\n  \"recall\": 0.0\n },\n \"v3\": {\n  \"tp\": 40,\n  \"fn\": 0,\n  \"fp\": 0,\n  \"tn\": 240,\n  \"precision\": 1.0,\n  \"recall\": 1.0\n }\n}\n"
+  },
+  {
+   "case": "metric_flip",
+   "rejected": true,
+   "exit": 1,
+   "tail": " \"fp\": 1,\n  \"tn\": 239,\n  \"precision\": 1.0,\n  \"recall\": 0.0\n },\n \"v3\": {\n  \"tp\": 40,\n  \"fn\": 0,\n  \"fp\": 0,\n  \"tn\": 240,\n  \"precision\": 1.0,\n  \"recall\": 1.0\n }\n}\n"
+  },
+  {
+   "case": "memory_value",
+   "rejected": true,
+   "exit": 1,
+   "tail": " \"fp\": 1,\n  \"tn\": 239,\n  \"precision\": 0.0,\n  \"recall\": 0.0\n },\n \"v3\": {\n  \"tp\": 40,\n  \"fn\": 0,\n  \"fp\": 0,\n  \"tn\": 240,\n  \"precision\": 1.0,\n  \"recall\": 1.0\n }\n}\n"
+  },
+  {
+   "case": "probe_removed",
+   "rejected": true,
+   "exit": 1,
+   "tail": "key\"][\"interceptor_allowed\"] is False, probes[\"ssh_private_key\"].get(\"reason\", \"\"))\n                      ~~~~~~^^^^^^^^^^^^^^^^^^^\nKeyError: 'ssh_private_key'\n"
+  }
+ ],
+ "count": 4,
+ "rejected": 4
+}

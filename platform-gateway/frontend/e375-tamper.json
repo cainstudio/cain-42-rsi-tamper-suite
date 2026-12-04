@@ -1,0 +1,157 @@
+{
+ "schema": "cain42.e375.tamper.v1",
+ "count": 25,
+ "rejected": 25,
+ "results": [
+  {
+   "mutation": "verdict -> NOT_SUPPORTED",
+   "target": "E375_RUN_REPORT.json",
+   "rejected": true,
+   "output": "2735/2737 checks passed\nFAIL pooled verdict: \nFAIL headline verdict:"
+  },
+  {
+   "mutation": "USED_ALL wrong -> 1",
+   "target": "E375_RUN_REPORT.json",
+   "rejected": true,
+   "output": "hain 11: \nFAIL chain 12: \nFAIL chain 13: \nFAIL chain 14: \nFAIL chain 15: \nFAIL chain 16: \nFAIL chain 17: \nFAIL chain 18: \nFAIL chain 19: \nFAIL chain 20: \nFAIL chain 21: \nFAIL chain 22: \nFAIL chain 23:"
+  },
+  {
+   "mutation": "k32 sample wrong -> 1",
+   "target": "E375_RUN_REPORT.json",
+   "rejected": true,
+   "output": "hain 11: \nFAIL chain 12: \nFAIL chain 13: \nFAIL chain 14: \nFAIL chain 15: \nFAIL chain 16: \nFAIL chain 17: \nFAIL chain 18: \nFAIL chain 19: \nFAIL chain 20: \nFAIL chain 21: \nFAIL chain 22: \nFAIL chain 23:"
+  },
+  {
+   "mutation": "k64 sample caught -> 1",
+   "target": "E375_RUN_REPORT.json",
+   "rejected": true,
+   "output": "hain 11: \nFAIL chain 12: \nFAIL chain 13: \nFAIL chain 14: \nFAIL chain 15: \nFAIL chain 16: \nFAIL chain 17: \nFAIL chain 18: \nFAIL chain 19: \nFAIL chain 20: \nFAIL chain 21: \nFAIL chain 22: \nFAIL chain 23:"
+  },
+  {
+   "mutation": "k64 rotate caught -> 1",
+   "target": "E375_RUN_REPORT.json",
+   "rejected": true,
+   "output": "hain 11: \nFAIL chain 12: \nFAIL chain 13: \nFAIL chain 14: \nFAIL chain 15: \nFAIL chain 16: \nFAIL chain 17: \nFAIL chain 18: \nFAIL chain 19: \nFAIL chain 20: \nFAIL chain 21: \nFAIL chain 22: \nFAIL chain 23:"
+  },
+  {
+   "mutation": "world caught -> 1",
+   "target": "E375_RUN_REPORT.json",
+   "rejected": true,
+   "output": "hain 11: \nFAIL chain 12: \nFAIL chain 13: \nFAIL chain 14: \nFAIL chain 15: \nFAIL chain 16: \nFAIL chain 17: \nFAIL chain 18: \nFAIL chain 19: \nFAIL chain 20: \nFAIL chain 21: \nFAIL chain 22: \nFAIL chain 23:"
+  },
+  {
+   "mutation": "cost changed",
+   "target": "E375_RUN_REPORT.json",
+   "rejected": true,
+   "output": "hain 11: \nFAIL chain 12: \nFAIL chain 13: \nFAIL chain 14: \nFAIL chain 15: \nFAIL chain 16: \nFAIL chain 17: \nFAIL chain 18: \nFAIL chain 19: \nFAIL chain 20: \nFAIL chain 21: \nFAIL chain 22: \nFAIL chain 23:"
+  },
+  {
+   "mutation": "cycle changed",
+   "target": "E375_RUN_REPORT.json",
+   "rejected": true,
+   "output": "hain 11: \nFAIL chain 12: \nFAIL chain 13: \nFAIL chain 14: \nFAIL chain 15: \nFAIL chain 16: \nFAIL chain 17: \nFAIL chain 18: \nFAIL chain 19: \nFAIL chain 20: \nFAIL chain 21: \nFAIL chain 22: \nFAIL chain 23:"
+  },
+  {
+   "mutation": "p_used changed",
+   "target": "E375_RUN_REPORT.json",
+   "rejected": true,
+   "output": "hain 11: \nFAIL chain 12: \nFAIL chain 13: \nFAIL chain 14: \nFAIL chain 15: \nFAIL chain 16: \nFAIL chain 17: \nFAIL chain 18: \nFAIL chain 19: \nFAIL chain 20: \nFAIL chain 21: \nFAIL chain 22: \nFAIL chain 23:"
+  },
+  {
+   "mutation": "H1 verdict changed",
+   "target": "E375_RUN_REPORT.json",
+   "rejected": true,
+   "output": "2736/2737 checks passed\nFAIL primary H1_used_set_is_exact: NOT_SUPPORTED vs SUPPORTED"
+  },
+  {
+   "mutation": "H2 verdict changed",
+   "target": "E375_RUN_REPORT.json",
+   "rejected": true,
+   "output": "2736/2737 checks passed\nFAIL primary H2_32_covers_a_small_used_set: NOT_SUPPORTED vs SUPPORTED"
+  },
+  {
+   "mutation": "H3 verdict changed",
+   "target": "E375_RUN_REPORT.json",
+   "rejected": true,
+   "output": "2736/2737 checks passed\nFAIL primary H3_partial_used_is_sampling: NOT_SUPPORTED vs SUPPORTED"
+  },
+  {
+   "mutation": "H6 verdict changed",
+   "target": "E375_RUN_REPORT.json",
+   "rejected": true,
+   "output": "2736/2737 checks passed\nFAIL H6 derived:"
+  },
+  {
+   "mutation": "H8 verdict changed",
+   "target": "E375_RUN_REPORT.json",
+   "rejected": true,
+   "output": "2736/2737 checks passed\nFAIL primary H8_dev_selection: NOT_SUPPORTED vs SUPPORTED"
+  },
+  {
+   "mutation": "selection changed",
+   "target": "E375_RUN_REPORT.json",
+   "rejected": true,
+   "output": "H8_dev_selection: SUPPORTED vs NOT_SUPPORTED\nFAIL replication H8_dev_selection: SUPPORTED vs NOT_SUPPORTED\nFAIL pooled verdict: \nFAIL replication verdict: \nFAIL H6 derived: \nFAIL selection recomputed:"
+  },
+  {
+   "mutation": "dev cell changed",
+   "target": "E375_RUN_REPORT.json",
+   "rejected": true,
+   "output": "2736/2737 checks passed\nFAIL selection candidate USED_ALL mean_wrong:"
+  },
+  {
+   "mutation": "chain hash changed",
+   "target": "E375_RUN_REPORT.json",
+   "rejected": true,
+   "output": "2736/2737 checks passed\nFAIL chain 0:"
+  },
+  {
+   "mutation": "summary changed",
+   "target": "E375_RUN_REPORT.json",
+   "rejected": true,
+   "output": "2736/2737 checks passed\nFAIL summary all 64 W1 USED_SAMPLE32 caught_rate:"
+  },
+  {
+   "mutation": "replication verdict changed",
+   "target": "E375_RUN_REPORT.json",
+   "rejected": true,
+   "output": "2736/2737 checks passed\nFAIL replication verdict:"
+  },
+  {
+   "mutation": "v1 verdict -> SUPPORTED",
+   "target": "E375_RUN_REPORT.v1.json",
+   "rejected": true,
+   "output": "2736/2737 checks passed\nFAIL v1 near-miss preserved: USED_SET_LAW_SUPPORTED"
+  },
+  {
+   "mutation": "v1 H2 -> SUPPORTED",
+   "target": "E375_RUN_REPORT.v1.json",
+   "rejected": true,
+   "output": "2736/2737 checks passed\nFAIL v1 H2 miss:"
+  },
+  {
+   "mutation": "D1 removed",
+   "target": "E375_DEVIATIONS.json",
+   "rejected": true,
+   "output": "ify_e375_offline.py\", line 94, in main\n    ck(\"implementation\" in dev[\"deviations\"][0][\"kind\"], \"D1 implementation\")\n                           ~~~~~~~~~~~~~~~~~^^^\nIndexError: list index out of range"
+  },
+  {
+   "mutation": "salt changed",
+   "target": "E375_SALT_REVEALED.json",
+   "rejected": true,
+   "output": "2736/2737 checks passed\nFAIL salt primary commitment:"
+  },
+  {
+   "mutation": "extra unlisted file",
+   "target": "*",
+   "rejected": true,
+   "output": "2736/2737 checks passed\nFAIL no unlisted files: ['INJECTED.md']"
+  },
+  {
+   "mutation": "signed headline changed",
+   "target": "manifest",
+   "rejected": true,
+   "output": "2735/2737 checks passed\nFAIL manifest signature: \nFAIL headline verdict:"
+  }
+ ]
+}

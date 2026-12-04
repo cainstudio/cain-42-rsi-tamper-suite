@@ -1,0 +1,48 @@
+{
+ "schema": "cain42.tsm.tamper.v1",
+ "count": 8,
+ "rejected": 8,
+ "clean_copy_passes": true,
+ "cases": [
+  {
+   "case": "verdict",
+   "rejected": true,
+   "tail": "FAIL 3 of 224 checks\n - verdict\n - headline verdict\n - manifest headline"
+  },
+  {
+   "case": "forbidden",
+   "rejected": true,
+   "tail": "FAIL 1 of 224 checks\n - salt1 UNION_NO_TOMBSTONE forbidden"
+  },
+  {
+   "case": "salt",
+   "rejected": true,
+   "tail": "FAIL 2 of 224 checks\n - salt commitment\n - salt2 chains+signatures"
+  },
+  {
+   "case": "task",
+   "rejected": true,
+   "tail": "allowed\n - salt1 STALE_FIRST_TOMBSTONE allowed\n - salt1 UNION_TOMBSTONE allowed\n - salt1 LAST_WRITER allowed\n - salt1 ORACLE allowed\n - hypothesis H2\n - verdict"
+  },
+  {
+   "case": "epoch",
+   "rejected": true,
+   "tail": "anonical\n - salt1 UNION_TOMBSTONE epoch\n - salt1 UNION_TOMBSTONE canonical\n - salt1 LAST_WRITER epoch\n - salt1 LAST_WRITER canonical\n - hypothesis H4\n - verdict"
+  },
+  {
+   "case": "row",
+   "rejected": true,
+   "tail": "tent behaviour\n - salt1 B_ONLY forbidden\n - salt1 B_ONLY forbidden_m\n - salt1 LAST_WRITER forbidden\n - salt1 LAST_WRITER forbidden_m\n - hypothesis H6\n - verdict"
+  },
+  {
+   "case": "order",
+   "rejected": true,
+   "tail": "FAIL 3 of 224 checks\n - salt1 TOMBSTONE order\n - hypothesis H5\n - verdict"
+  },
+  {
+   "case": "hyp",
+   "rejected": true,
+   "tail": "FAIL 1 of 224 checks\n - hypothesis H2"
+  }
+ ]
+}

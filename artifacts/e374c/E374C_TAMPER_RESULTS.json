@@ -1,0 +1,47 @@
+{
+ "schema": "cain42.e374c.tamper.v1",
+ "count": 10,
+ "rejected": 10,
+ "results": [
+  {
+   "mutation": "verdict",
+   "rejected": true
+  },
+  {
+   "mutation": "H1",
+   "rejected": true
+  },
+  {
+   "mutation": "dual final",
+   "rejected": true
+  },
+  {
+   "mutation": "shared final",
+   "rejected": true
+  },
+  {
+   "mutation": "chain",
+   "rejected": true
+  },
+  {
+   "mutation": "summary dual",
+   "rejected": true
+  },
+  {
+   "mutation": "E change",
+   "rejected": true
+  },
+  {
+   "mutation": "replication",
+   "rejected": true
+  },
+  {
+   "mutation": "salt",
+   "rejected": true
+  },
+  {
+   "mutation": "signed headline",
+   "rejected": true
+  }
+ ]
+}

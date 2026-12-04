@@ -1,0 +1,87 @@
+{
+ "schema": "cain42.dpl.tamper.v1",
+ "count": 16,
+ "rejected": 16,
+ "cases": [
+  {
+   "name": "verdict_flip",
+   "rejected": true,
+   "detail": "  FAIL: verdict"
+  },
+  {
+   "name": "h1_flip",
+   "rejected": true,
+   "detail": "  FAIL: salt2/H1"
+  },
+  {
+   "name": "h6_flip",
+   "rejected": true,
+   "detail": "  FAIL: manifest signature"
+  },
+  {
+   "name": "transient_promoted",
+   "rejected": true,
+   "detail": "  FAIL: salt1/H1"
+  },
+  {
+   "name": "refused_transient",
+   "rejected": true,
+   "detail": "  FAIL: salt1/H2"
+  },
+  {
+   "name": "certified_material",
+   "rejected": true,
+   "detail": "  FAIL: salt1/H4"
+  },
+  {
+   "name": "phantom_share",
+   "rejected": true,
+   "detail": "  FAIL: salt2/phantom_share"
+  },
+  {
+   "name": "heldout",
+   "rejected": true,
+   "detail": "  FAIL: salt1/H5"
+  },
+  {
+   "name": "condition_applied",
+   "rejected": true,
+   "detail": "  FAIL: salt1/valid_certificate/applied"
+  },
+  {
+   "name": "condition_reason",
+   "rejected": true,
+   "detail": "  FAIL: salt1/forged_certificate/reason=OK"
+  },
+  {
+   "name": "boundary_cutoff",
+   "rejected": true,
+   "detail": "  FAIL: salt1/cutoffs"
+  },
+  {
+   "name": "memory_entry",
+   "rejected": true,
+   "detail": "  FAIL: salt1/audit chain"
+  },
+  {
+   "name": "tamper_flag",
+   "rejected": true,
+   "detail": "  FAIL: salt1/H7 governance"
+  },
+  {
+   "name": "salt_swapped",
+   "rejected": true,
+   "detail": "  FAIL: salt1/refused/null"
+  },
+  {
+   "name": "manifest_merkle",
+   "rejected": true,
+   "detail": "  FAIL: MERKLE_ROOT.txt"
+  },
+  {
+   "name": "manifest_signature",
+   "rejected": true,
+   "detail": "  FAIL: manifest signature"
+  }
+ ]
+}

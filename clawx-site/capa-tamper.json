@@ -1,0 +1,58 @@
+{
+ "schema": "cain42.capa.tamper.v1",
+ "count": 9,
+ "rejected": 9,
+ "cases": [
+  {
+   "case": "verdict_flip",
+   "verifier_exit": 1,
+   "rejected": true
+  },
+  {
+   "case": "sealed_count",
+   "verifier_exit": 1,
+   "rejected": true
+  },
+  {
+   "case": "hypothesis_flip",
+   "verifier_exit": 1,
+   "rejected": true
+  },
+  {
+   "case": "instance_sha",
+   "verifier_exit": 1,
+   "rejected": true
+  },
+  {
+   "case": "salt_changed",
+   "verifier_exit": 1,
+   "rejected": true
+  },
+  {
+   "case": "memory_value",
+   "verifier_exit": 1,
+   "rejected": true
+  },
+  {
+   "case": "memory_entry_deleted",
+   "verifier_exit": 1,
+   "rejected": true
+  },
+  {
+   "case": "retention_count",
+   "verifier_exit": 1,
+   "rejected": true
+  },
+  {
+   "case": "file_missing",
+   "verifier_exit": 1,
+   "rejected": true
+  }
+ ],
+ "baseline_verifier": {
+  "exit": 0,
+  "output": [
+   "CPA VERIFY: 204/204 checks, 0 failed, verdict CAPABILITY_ACQUISITION_AND_COMPOSITION_SUPPORTED"
+  ]
+ }
+}

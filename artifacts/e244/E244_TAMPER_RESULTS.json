@@ -1,0 +1,61 @@
+{
+ "schema": "cain42.e244.tamper.v1",
+ "count": 8,
+ "all_rejected": true,
+ "control": {
+  "fixture": "control_untouched",
+  "verifier_rc": 0,
+  "passed": true,
+  "tail": "{\"schema\": \"cain42.e244.verify.v1\", \"checks\": 39, \"passed\": 39, \"failed\": [], \"witnesses_reapplied\": 82, \"verdict\": \"NOT_SUPPORTED\", \"spend_usd\": 0.009541}"
+ },
+ "fixtures": [
+  {
+   "fixture": "sealed_witness_changed",
+   "verifier_rc": 1,
+   "rejected": true,
+   "tail": " 38, \"failed\": [{\"check\": \"model_top witnesses\", \"ok\": false, \"detail\": \"10/10\"}], \"witnesses_reapplied\": 72, \"verdict\": \"NOT_SUPPORTED\", \"spend_usd\": 0.009541}"
+  },
+  {
+   "fixture": "sealed_count_changed",
+   "verifier_rc": 1,
+   "rejected": true,
+   "tail": " 38, \"failed\": [{\"check\": \"model_top witnesses\", \"ok\": false, \"detail\": \"10/99\"}], \"witnesses_reapplied\": 82, \"verdict\": \"NOT_SUPPORTED\", \"spend_usd\": 0.009541}"
+  },
+  {
+   "fixture": "verdict_flipped",
+   "verifier_rc": 1,
+   "rejected": true,
+   "tail": ": \"verdict\", \"ok\": false, \"detail\": \"NOT_SUPPORTED vs MODEL_PROPOSER_SUPPORTED\"}], \"witnesses_reapplied\": 82, \"verdict\": \"NOT_SUPPORTED\", \"spend_usd\": 0.009541}"
+  },
+  {
+   "fixture": "ledger_spend_changed",
+   "verifier_rc": 1,
+   "rejected": true,
+   "tail": "cks\": 39, \"passed\": 38, \"failed\": [{\"check\": \"spend\", \"ok\": false, \"detail\": \"\"}], \"witnesses_reapplied\": 82, \"verdict\": \"NOT_SUPPORTED\", \"spend_usd\": 0.009541}"
+  },
+  {
+   "fixture": "model_commitment_changed",
+   "verifier_rc": 1,
+   "rejected": true,
+   "tail": "assed\": 38, \"failed\": [{\"check\": \"policy commitment\", \"ok\": false, \"detail\": \"\"}], \"witnesses_reapplied\": 82, \"verdict\": \"NOT_SUPPORTED\", \"spend_usd\": 0.009541}"
+  },
+  {
+   "fixture": "validity_changed",
+   "verifier_rc": 1,
+   "rejected": true,
+   "tail": "heck\": \"H4 validity consistent\", \"ok\": false, \"detail\": \"8/20 -> NOT_SUPPORTED\"}], \"witnesses_reapplied\": 82, \"verdict\": \"NOT_SUPPORTED\", \"spend_usd\": 0.009541}"
+  },
+  {
+   "fixture": "unlisted_file",
+   "verifier_rc": 1,
+   "rejected": true,
+   "tail": " 38, \"failed\": [{\"check\": \"no unlisted\", \"ok\": false, \"detail\": \"['EXTRA.txt']\"}], \"witnesses_reapplied\": 82, \"verdict\": \"NOT_SUPPORTED\", \"spend_usd\": 0.009541}"
+  },
+  {
+   "fixture": "engine_source",
+   "verifier_rc": 1,
+   "rejected": true,
+   "tail": ", \"passed\": 38, \"failed\": [{\"check\": \"code withheld\", \"ok\": false, \"detail\": \"\"}], \"witnesses_reapplied\": 82, \"verdict\": \"NOT_SUPPORTED\", \"spend_usd\": 0.009541}"
+  }
+ ]
+}

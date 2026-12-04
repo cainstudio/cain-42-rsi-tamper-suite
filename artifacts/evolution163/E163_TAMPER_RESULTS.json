@@ -1,0 +1,55 @@
+{
+ "schema": "cain42.e163.tamper.v1",
+ "fixtures": [
+  {
+   "fixture": "status overclaim",
+   "rejected": true,
+   "returncode": 1,
+   "last": "FAIL no AGI/RSI establishment claim status line in summary"
+  },
+  {
+   "fixture": "sealed score changed",
+   "rejected": true,
+   "returncode": 1,
+   "last": "FAIL Merkle root matches 02664d274691fb019dc428e454909ade14a7667810e69cf3bde8ee876fb682fb"
+  },
+  {
+   "fixture": "preregistration changed",
+   "rejected": true,
+   "returncode": 1,
+   "last": "FAIL preregistration commitment matches bb4e7d7d9fd5111e741885891d616f862c9fd42e59d4d4e04030b3f6f9efdff5"
+  },
+  {
+   "fixture": "manifest signature altered",
+   "rejected": true,
+   "returncode": 1,
+   "last": "FAIL Ed25519 signature over canonical manifest"
+  },
+  {
+   "fixture": "manifest file hash altered",
+   "rejected": true,
+   "returncode": 1,
+   "last": "FAIL every listed file hash matches ['E163_CAUSAL_DISCOVERY_REPORT.json']"
+  },
+  {
+   "fixture": "manifested file deleted",
+   "rejected": true,
+   "returncode": 1,
+   "last": "FAIL Merkle root matches 02664d274691fb019dc428e454909ade14a7667810e69cf3bde8ee876fb682fb"
+  },
+  {
+   "fixture": "unlisted file injected",
+   "rejected": true,
+   "returncode": 1,
+   "last": "FAIL no unlisted file in the bundle ['injected.txt']"
+  },
+  {
+   "fixture": "H3 verdict flipped",
+   "rejected": true,
+   "returncode": 1,
+   "last": "FAIL Merkle root matches 02664d274691fb019dc428e454909ade14a7667810e69cf3bde8ee876fb682fb"
+  }
+ ],
+ "all_rejected": true,
+ "count": 8
+}

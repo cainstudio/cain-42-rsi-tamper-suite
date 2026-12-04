@@ -1,0 +1,67 @@
+{
+ "schema": "cain42.e460m.tamper.v1",
+ "count": 12,
+ "rejected": 12,
+ "cases": [
+  {
+   "case": "row rc altered",
+   "rejected": true,
+   "rc": 1
+  },
+  {
+   "case": "summary verified altered",
+   "rejected": true,
+   "rc": 1
+  },
+  {
+   "case": "verdict flipped",
+   "rejected": true,
+   "rc": 1
+  },
+  {
+   "case": "H1 verdict flipped",
+   "rejected": true,
+   "rc": 1
+  },
+  {
+   "case": "scope altered",
+   "rejected": true,
+   "rc": 1
+  },
+  {
+   "case": "prereg altered",
+   "rejected": true,
+   "rc": 1
+  },
+  {
+   "case": "certificate sha altered",
+   "rejected": true,
+   "rc": 1
+  },
+  {
+   "case": "authority count altered",
+   "rejected": true,
+   "rc": 1
+  },
+  {
+   "case": "unlisted file added",
+   "rejected": true,
+   "rc": 1
+  },
+  {
+   "case": "re-signed row rc",
+   "rejected": true,
+   "rc": 1
+  },
+  {
+   "case": "re-signed summary verified",
+   "rejected": true,
+   "rc": 1
+  },
+  {
+   "case": "re-signed authority count",
+   "rejected": true,
+   "rc": 1
+  }
+ ]
+}

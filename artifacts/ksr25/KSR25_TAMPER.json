@@ -1,0 +1,65 @@
+{
+  "schema": "cain42.ksr25.tamper.v1",
+  "vectors": [
+    {
+      "vector": "row_primary",
+      "rejected": true,
+      "rc": 1
+    },
+    {
+      "vector": "row_charged",
+      "rejected": true,
+      "rc": 1
+    },
+    {
+      "vector": "arm_depth3",
+      "rejected": true,
+      "rc": 1
+    },
+    {
+      "vector": "hyp_mean",
+      "rejected": true,
+      "rc": 1
+    },
+    {
+      "vector": "hyp_status",
+      "rejected": true,
+      "rc": 1
+    },
+    {
+      "vector": "salt_name",
+      "rejected": true,
+      "rc": 1
+    },
+    {
+      "vector": "worlds",
+      "rejected": true,
+      "rc": 1
+    },
+    {
+      "vector": "freeze_hash",
+      "rejected": true,
+      "rc": 1
+    },
+    {
+      "vector": "note_label",
+      "rejected": true,
+      "rc": 1
+    },
+    {
+      "vector": "contrast_swap",
+      "rejected": true,
+      "rc": 1
+    },
+    {
+      "vector": "drop_row",
+      "rejected": true,
+      "rc": 1
+    },
+    {
+      "vector": "schema",
+      "rejected": true,
+      "rc": 1
+    }
+  ]
+}

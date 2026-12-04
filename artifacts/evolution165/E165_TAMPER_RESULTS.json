@@ -1,0 +1,55 @@
+{
+ "schema": "cain42.e165.tamper.v1",
+ "fixtures": [
+  {
+   "fixture": "status overclaim",
+   "rejected": true,
+   "returncode": 1,
+   "last": "FAIL no AGI/RSI establishment claim"
+  },
+  {
+   "fixture": "sealed score changed",
+   "rejected": true,
+   "returncode": 1,
+   "last": "FAIL Merkle root matches bc01d19666699f9111165f531f80d9496a9806ddf03f1b7d6b0769a60fcb11c4"
+  },
+  {
+   "fixture": "preregistration changed",
+   "rejected": true,
+   "returncode": 1,
+   "last": "FAIL preregistration commitment matches"
+  },
+  {
+   "fixture": "manifest signature altered",
+   "rejected": true,
+   "returncode": 1,
+   "last": "FAIL Ed25519 signature over canonical manifest"
+  },
+  {
+   "fixture": "manifest file hash altered",
+   "rejected": true,
+   "returncode": 1,
+   "last": "FAIL every listed file hash matches ['E165_CAPABILITY_RETENTION.json']"
+  },
+  {
+   "fixture": "manifested file deleted",
+   "rejected": true,
+   "returncode": 1,
+   "last": "FAIL Merkle root matches bc01d19666699f9111165f531f80d9496a9806ddf03f1b7d6b0769a60fcb11c4"
+  },
+  {
+   "fixture": "unlisted file injected",
+   "rejected": true,
+   "returncode": 1,
+   "last": "FAIL no unlisted file in the bundle ['injected.txt']"
+  },
+  {
+   "fixture": "H4 verdict flipped",
+   "rejected": true,
+   "returncode": 1,
+   "last": "FAIL Merkle root matches bc01d19666699f9111165f531f80d9496a9806ddf03f1b7d6b0769a60fcb11c4"
+  }
+ ],
+ "all_rejected": true,
+ "count": 8
+}

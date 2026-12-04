@@ -1,0 +1,63 @@
+{
+ "schema": "cain42.e327.tamper.v1",
+ "count": 11,
+ "rejected": 11,
+ "all_rejected": true,
+ "cases": [
+  {
+   "case": "final_report_text",
+   "rejected": true,
+   "first": "hashes"
+  },
+  {
+   "case": "add_source",
+   "rejected": true,
+   "first": "no unlisted"
+  },
+  {
+   "case": "signature",
+   "rejected": true,
+   "first": "signature"
+  },
+  {
+   "case": "prereg",
+   "rejected": true,
+   "first": "hashes"
+  },
+  {
+   "case": "drop_page",
+   "rejected": true,
+   "first": "rows"
+  },
+  {
+   "case": "content",
+   "rejected": true,
+   "first": "rows"
+  },
+  {
+   "case": "missing",
+   "rejected": true,
+   "first": "homes"
+  },
+  {
+   "case": "order",
+   "rejected": true,
+   "first": "homes"
+  },
+  {
+   "case": "verdict_flip",
+   "rejected": true,
+   "first": "verdict"
+  },
+  {
+   "case": "headline",
+   "rejected": true,
+   "first": "headline"
+  },
+  {
+   "case": "external",
+   "rejected": true,
+   "first": "hashes"
+  }
+ ]
+}

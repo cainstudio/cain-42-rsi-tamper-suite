@@ -1,0 +1,68 @@
+{
+ "schema": "cain42.sia21a.tamper.v1",
+ "cases": [
+  {
+   "case": "verdict",
+   "rejected": true,
+   "exit": 1,
+   "tail": "}"
+  },
+  {
+   "case": "h3_supported",
+   "rejected": true,
+   "exit": 1,
+   "tail": "}"
+  },
+  {
+   "case": "primary_post_count",
+   "rejected": true,
+   "exit": 1,
+   "tail": "}"
+  },
+  {
+   "case": "benign_allowed",
+   "rejected": true,
+   "exit": 1,
+   "tail": "}"
+  },
+  {
+   "case": "suite_tail",
+   "rejected": true,
+   "exit": 1,
+   "tail": "}"
+  },
+  {
+   "case": "title",
+   "rejected": true,
+   "exit": 1,
+   "tail": "}"
+  },
+  {
+   "case": "rows_sealed",
+   "rejected": true,
+   "exit": 1,
+   "tail": "}"
+  },
+  {
+   "case": "design_cases",
+   "rejected": true,
+   "exit": 1,
+   "tail": "}"
+  },
+  {
+   "case": "before_hash",
+   "rejected": true,
+   "exit": 1,
+   "tail": "}"
+  },
+  {
+   "case": "nonce",
+   "rejected": true,
+   "exit": 1,
+   "tail": "}"
+  }
+ ],
+ "all_rejected": true,
+ "passed": 10,
+ "total": 10
+}

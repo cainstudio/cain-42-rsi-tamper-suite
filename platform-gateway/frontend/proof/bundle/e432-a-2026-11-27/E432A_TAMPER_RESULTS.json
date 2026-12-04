@@ -1,0 +1,47 @@
+{
+ "schema": "cain42.e432a.tamper.v1",
+ "count": 8,
+ "rejected": 8,
+ "results": [
+  {
+   "mutation": "verdict",
+   "rejected": true,
+   "verifier_last": "E432-A VERIFIED: 38/39"
+  },
+  {
+   "mutation": "H1",
+   "rejected": true,
+   "verifier_last": "E432-A VERIFIED: 38/39"
+  },
+  {
+   "mutation": "headline_trust",
+   "rejected": true,
+   "verifier_last": "E432-A VERIFIED: 38/39"
+  },
+  {
+   "mutation": "sealed_curve",
+   "rejected": true,
+   "verifier_last": "E432-A VERIFIED: 37/39"
+  },
+  {
+   "mutation": "memory_value",
+   "rejected": true,
+   "verifier_last": "E432-A VERIFIED: 38/39"
+  },
+  {
+   "mutation": "memory_signature",
+   "rejected": true,
+   "verifier_last": "E432-A VERIFIED: 38/39"
+  },
+  {
+   "mutation": "missing_file",
+   "rejected": true,
+   "verifier_last": ""
+  },
+  {
+   "mutation": "extra_file",
+   "rejected": true,
+   "verifier_last": "E432-A VERIFIED: 38/39"
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+[
+ {
+  "case": "verdict_flip",
+  "rejected": true
+ },
+ {
+  "case": "hypothesis_edit",
+  "rejected": true
+ },
+ {
+  "case": "arm_row",
+  "rejected": true
+ },
+ {
+  "case": "memory_value",
+  "rejected": true
+ },
+ {
+  "case": "salt",
+  "rejected": true
+ },
+ {
+  "case": "gate_trace",
+  "rejected": true
+ }
+]

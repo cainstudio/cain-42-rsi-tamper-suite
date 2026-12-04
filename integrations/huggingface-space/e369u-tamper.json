@@ -1,0 +1,59 @@
+{
+ "schema": "cain42.e369u.tamper.v1",
+ "count": 13,
+ "rejected": 13,
+ "results": [
+  {
+   "mutation": "verdict",
+   "rejected": true
+  },
+  {
+   "mutation": "permanent",
+   "rejected": true
+  },
+  {
+   "mutation": "comp inside",
+   "rejected": true
+  },
+  {
+   "mutation": "e outside",
+   "rejected": true
+  },
+  {
+   "mutation": "union det",
+   "rejected": true
+  },
+  {
+   "mutation": "H3",
+   "rejected": true
+  },
+  {
+   "mutation": "H6",
+   "rejected": true
+  },
+  {
+   "mutation": "chain",
+   "rejected": true
+  },
+  {
+   "mutation": "summary inside",
+   "rejected": true
+  },
+  {
+   "mutation": "E change",
+   "rejected": true
+  },
+  {
+   "mutation": "replication",
+   "rejected": true
+  },
+  {
+   "mutation": "salt",
+   "rejected": true
+  },
+  {
+   "mutation": "signed headline",
+   "rejected": true
+  }
+ ]
+}

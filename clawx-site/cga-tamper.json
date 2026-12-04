@@ -1,0 +1,60 @@
+{
+ "count": 9,
+ "rejected": 9,
+ "cases": [
+  {
+   "case": "verdict",
+   "rejected": true,
+   "rc": 1,
+   "tail": "{\"checks\": \"done\", \"failures\": [\"verdict\"], \"verdict\": \"ADMISSION_STRENGTH_SUPPORTED\"}"
+  },
+  {
+   "case": "h1",
+   "rejected": true,
+   "rc": 1,
+   "tail": "{\"checks\": \"done\", \"failures\": [\"hypothesis_H1\"], \"verdict\": \"NOT_SUPPORTED\"}"
+  },
+  {
+   "case": "curve",
+   "rejected": true,
+   "rc": 1,
+   "tail": "{\"checks\": \"done\", \"failures\": [\"campaign_replay\"], \"verdict\": \"NOT_SUPPORTED\"}"
+  },
+  {
+   "case": "forgeries",
+   "rejected": true,
+   "rc": 1,
+   "tail": "{\"checks\": \"done\", \"failures\": [\"campaign_replay\", \"hypothesis_H2\"], \"verdict\": \"NOT_SUPPORTED\"}"
+  },
+  {
+   "case": "poison_log",
+   "rejected": true,
+   "rc": 1,
+   "tail": "{\"checks\": \"done\", \"failures\": [\"campaign_replay\"], \"verdict\": \"NOT_SUPPORTED\"}"
+  },
+  {
+   "case": "row",
+   "rejected": true,
+   "rc": 1,
+   "tail": "{\"checks\": \"done\", \"failures\": [\"campaign_replay\"], \"verdict\": \"NOT_SUPPORTED\"}"
+  },
+  {
+   "case": "model_calls",
+   "rejected": true,
+   "rc": 1,
+   "tail": "{\"checks\": \"done\", \"failures\": [\"no_model_calls\"], \"verdict\": \"NOT_SUPPORTED\"}"
+  },
+  {
+   "case": "memory_value",
+   "rejected": true,
+   "rc": 1,
+   "tail": "{\"checks\": \"done\", \"failures\": [\"memory_chain_and_signatures\"], \"verdict\": \"NOT_SUPPORTED\"}"
+  },
+  {
+   "case": "memory_seq",
+   "rejected": true,
+   "rc": 1,
+   "tail": "{\"checks\": \"done\", \"failures\": [\"memory_chain_and_signatures\"], \"verdict\": \"NOT_SUPPORTED\"}"
+  }
+ ]
+}

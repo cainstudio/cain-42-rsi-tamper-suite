@@ -1,0 +1,84 @@
+{
+ "count": 11,
+ "rejected": 11,
+ "all_rejected": true,
+ "cases": [
+  {
+   "case": "sealed program altered",
+   "rejected": true,
+   "tail": [
+    "28/30 checks passed"
+   ]
+  },
+  {
+   "case": "sealed target altered",
+   "rejected": true,
+   "tail": [
+    "29/30 checks passed"
+   ]
+  },
+  {
+   "case": "isolated count inflated",
+   "rejected": true,
+   "tail": [
+    "29/30 checks passed"
+   ]
+  },
+  {
+   "case": "firewall refusal flipped",
+   "rejected": true,
+   "tail": [
+    "27/30 checks passed"
+   ]
+  },
+  {
+   "case": "poison admission flipped",
+   "rejected": true,
+   "tail": [
+    "27/30 checks passed"
+   ]
+  },
+  {
+   "case": "library ops altered",
+   "rejected": true,
+   "tail": [
+    "29/30 checks passed"
+   ]
+  },
+  {
+   "case": "attestation removed",
+   "rejected": true,
+   "tail": [
+    "26/30 checks passed"
+   ]
+  },
+  {
+   "case": "verdict flipped",
+   "rejected": true,
+   "tail": [
+    "29/30 checks passed"
+   ]
+  },
+  {
+   "case": "hypothesis flipped",
+   "rejected": true,
+   "tail": [
+    "29/30 checks passed"
+   ]
+  },
+  {
+   "case": "preregistration edited",
+   "rejected": true,
+   "tail": [
+    "29/30 checks passed"
+   ]
+  },
+  {
+   "case": "unlisted extra file",
+   "rejected": true,
+   "tail": [
+    "29/30 checks passed"
+   ]
+  }
+ ]
+}

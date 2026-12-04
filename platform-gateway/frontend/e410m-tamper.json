@@ -1,0 +1,163 @@
+{
+ "schema": "cain42.e410m.tamper.v1",
+ "evolution": "E410-M",
+ "tested_at": "2026-11-27T12:55:10Z",
+ "count": 18,
+ "rejected": 18,
+ "all_rejected": true,
+ "results": [
+  {
+   "mutation": "manifest_signature",
+   "rejected": true,
+   "returncode": 1,
+   "failed_checks": [
+    "FAIL manifest_signature"
+   ]
+  },
+  {
+   "mutation": "salt_commitment",
+   "rejected": true,
+   "returncode": 1,
+   "failed_checks": [
+    "FAIL salt_commitments",
+    "FAIL primary_ISOLATED_AGENTS_curve",
+    "FAIL primary_ISOLATED_AGENTS_tiers_and_mask",
+    "FAIL primary_UNGOVERNED_BYZANTINE_curve",
+    "FAIL primary_GOVERNED_CLEAN_curve"
+   ]
+  },
+  {
+   "mutation": "preregistration",
+   "rejected": true,
+   "returncode": 1,
+   "failed_checks": [
+    "FAIL prereg_freeze"
+   ]
+  },
+  {
+   "mutation": "engine_source_leak",
+   "rejected": true,
+   "returncode": 1,
+   "failed_checks": [
+    "FAIL source_withheld"
+   ]
+  },
+  {
+   "mutation": "governed_memory_sig",
+   "rejected": true,
+   "returncode": 1,
+   "failed_checks": [
+    "FAIL primary_byz_memory_sigs_and_chain",
+    "FAIL primary_byz_lib_matches_memory",
+    "FAIL primary_rogue_poison_logged_and_filtered"
+   ]
+  },
+  {
+   "mutation": "governed_memory_chain",
+   "rejected": true,
+   "returncode": 1,
+   "failed_checks": [
+    "FAIL primary_clean_memory_sigs_and_chain",
+    "FAIL primary_clean_lib_matches_memory"
+   ]
+  },
+  {
+   "mutation": "governed_memory_payload",
+   "rejected": true,
+   "returncode": 1,
+   "failed_checks": [
+    "FAIL replication_byz_memory_sigs_and_chain",
+    "FAIL replication_byz_lib_matches_memory",
+    "FAIL replication_rogue_poison_logged_and_filtered"
+   ]
+  },
+  {
+   "mutation": "curve_inflation",
+   "rejected": true,
+   "returncode": 1,
+   "failed_checks": [
+    "FAIL primary_ISOLATED_AGENTS_curve"
+   ]
+  },
+  {
+   "mutation": "tier_inflation",
+   "rejected": true,
+   "returncode": 1,
+   "failed_checks": [
+    "FAIL replication_UNGOVERNED_BYZANTINE_tiers_and_mask"
+   ]
+  },
+  {
+   "mutation": "mcnemar_tamper",
+   "rejected": true,
+   "returncode": 1,
+   "failed_checks": [
+    "FAIL primary_mcnemar_GOVERNED_CLEAN_vs_ISOLATED_AGENTS"
+   ]
+  },
+  {
+   "mutation": "hypothesis_flip",
+   "rejected": true,
+   "returncode": 1,
+   "failed_checks": [
+    "FAIL hypotheses_and_verdict"
+   ]
+  },
+  {
+   "mutation": "verdict_flip",
+   "rejected": true,
+   "returncode": 1,
+   "failed_checks": [
+    "FAIL hypotheses_and_verdict"
+   ]
+  },
+  {
+   "mutation": "checkpoint_head",
+   "rejected": true,
+   "returncode": 1,
+   "failed_checks": [
+    "FAIL checkpoint_chain"
+   ]
+  },
+  {
+   "mutation": "checkpoint_link",
+   "rejected": true,
+   "returncode": 1,
+   "failed_checks": [
+    "FAIL checkpoint_chain"
+   ]
+  },
+  {
+   "mutation": "final_report_verdict",
+   "rejected": true,
+   "returncode": 1,
+   "failed_checks": [
+    "FAIL final_report_verdict"
+   ]
+  },
+  {
+   "mutation": "public_summary_verdict",
+   "rejected": true,
+   "returncode": 1,
+   "failed_checks": [
+    "FAIL public_summary_verdict"
+   ]
+  },
+  {
+   "mutation": "acceptance_verdict",
+   "rejected": true,
+   "returncode": 1,
+   "failed_checks": [
+    "FAIL acceptance_registry"
+   ]
+  },
+  {
+   "mutation": "resources_model_calls",
+   "rejected": true,
+   "returncode": 1,
+   "failed_checks": [
+    "FAIL resources_zero_model"
+   ]
+  }
+ ]
+}

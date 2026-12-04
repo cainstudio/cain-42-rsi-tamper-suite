@@ -1,0 +1,57 @@
+{
+ "schema": "cain42.e414q.tamper.v1",
+ "count": 10,
+ "rejected": 10,
+ "cases": [
+  {
+   "case": "sealed_bacc",
+   "verifier_returncode": 1,
+   "rejected": true
+  },
+  {
+   "case": "mean_bacc",
+   "verifier_returncode": 1,
+   "rejected": true
+  },
+  {
+   "case": "colluder_count",
+   "verifier_returncode": 1,
+   "rejected": true
+  },
+  {
+   "case": "hypothesis_flip",
+   "verifier_returncode": 1,
+   "rejected": true
+  },
+  {
+   "case": "salt",
+   "verifier_returncode": 1,
+   "rejected": true
+  },
+  {
+   "case": "ledger_payload",
+   "verifier_returncode": 1,
+   "rejected": true
+  },
+  {
+   "case": "ledger_sig",
+   "verifier_returncode": 1,
+   "rejected": true
+  },
+  {
+   "case": "ledger_truncate",
+   "verifier_returncode": 1,
+   "rejected": true
+  },
+  {
+   "case": "manifest_signature",
+   "verifier_returncode": 1,
+   "rejected": true
+  },
+  {
+   "case": "manifest_file_hash",
+   "verifier_returncode": 1,
+   "rejected": true
+  }
+ ]
+}

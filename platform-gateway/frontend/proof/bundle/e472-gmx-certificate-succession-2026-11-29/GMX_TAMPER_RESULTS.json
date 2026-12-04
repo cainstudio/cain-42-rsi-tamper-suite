@@ -1,0 +1,42 @@
+{
+ "schema": "cain42.gmx.tamper.v1",
+ "count": 7,
+ "rejected": 7,
+ "results": [
+  {
+   "mutation": "drop_negative",
+   "rejected": true,
+   "detail": ""
+  },
+  {
+   "mutation": "swap_root",
+   "rejected": true,
+   "detail": "\"failed\": ["
+  },
+  {
+   "mutation": "upgrade_negative",
+   "rejected": true,
+   "detail": "\"failed\": ["
+  },
+  {
+   "mutation": "scope_root",
+   "rejected": true,
+   "detail": "\"failed\": ["
+  },
+  {
+   "mutation": "fake_member",
+   "rejected": true,
+   "detail": "\"failed\": ["
+  },
+  {
+   "mutation": "missing_predecessor",
+   "rejected": true,
+   "detail": ""
+  },
+  {
+   "mutation": "cert_signature",
+   "rejected": true,
+   "detail": "\"failed\": ["
+  }
+ ]
+}

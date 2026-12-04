@@ -1,0 +1,106 @@
+{
+ "schema": "cain42.e331.tamper.v1",
+ "count": 14,
+ "rejected": 14,
+ "all_rejected": true,
+ "fixtures": [
+  {
+   "fixture": "unsigned_row_flip",
+   "resigned": false,
+   "exit": 1,
+   "rejected": true,
+   "detail": "in mid\", \"ok\": false, \"detail\": \"\"}], \"verdict\": \"DRIFT_FAIL_CLOSED_RECOVERY_SUPPORTED\", \"monitor_detected\": 0.9766, \"monitor_transient_wrong\": 59, \"suffix_recovered\": 0.9844, \"suffix_cheaper\": 0.712}"
+  },
+  {
+   "fixture": "unsigned_hypothesis_verdict",
+   "resigned": false,
+   "exit": 1,
+   "rejected": true,
+   "detail": " false, \"detail\": \"NOT_SUPPORTED\"}], \"verdict\": \"DRIFT_FAIL_CLOSED_RECOVERY_SUPPORTED\", \"monitor_detected\": 0.9766, \"monitor_transient_wrong\": 59, \"suffix_recovered\": 0.9922, \"suffix_cheaper\": 0.7143}"
+  },
+  {
+   "fixture": "unsigned_salt",
+   "resigned": false,
+   "exit": 1,
+   "rejected": true,
+   "detail": "ments\", \"ok\": false, \"detail\": \"\"}], \"verdict\": \"DRIFT_FAIL_CLOSED_RECOVERY_SUPPORTED\", \"monitor_detected\": 0.9766, \"monitor_transient_wrong\": 59, \"suffix_recovered\": 0.9922, \"suffix_cheaper\": 0.7143}"
+  },
+  {
+   "fixture": "unsigned_chain_head",
+   "resigned": false,
+   "exit": 1,
+   "rejected": true,
+   "detail": " head\", \"ok\": false, \"detail\": \"\"}], \"verdict\": \"DRIFT_FAIL_CLOSED_RECOVERY_SUPPORTED\", \"monitor_detected\": 0.9766, \"monitor_transient_wrong\": 59, \"suffix_recovered\": 0.9922, \"suffix_cheaper\": 0.7143}"
+  },
+  {
+   "fixture": "unsigned_signature",
+   "resigned": false,
+   "exit": 1,
+   "rejected": true,
+   "detail": "ature\", \"ok\": false, \"detail\": \"\"}], \"verdict\": \"DRIFT_FAIL_CLOSED_RECOVERY_SUPPORTED\", \"monitor_detected\": 0.9766, \"monitor_transient_wrong\": 59, \"suffix_recovered\": 0.9922, \"suffix_cheaper\": 0.7143}"
+  },
+  {
+   "fixture": "unsigned_extra_file",
+   "resigned": false,
+   "exit": 1,
+   "rejected": true,
+   "detail": "detail\": \"['EXTRA_EVIDENCE.txt']\"}], \"verdict\": \"DRIFT_FAIL_CLOSED_RECOVERY_SUPPORTED\", \"monitor_detected\": 0.9766, \"monitor_transient_wrong\": 59, \"suffix_recovered\": 0.9922, \"suffix_cheaper\": 0.7143}"
+  },
+  {
+   "fixture": "unsigned_deleted_file",
+   "resigned": false,
+   "exit": 1,
+   "rejected": true,
+   "detail": "erkle\", \"ok\": false, \"detail\": \"\"}], \"verdict\": \"DRIFT_FAIL_CLOSED_RECOVERY_SUPPORTED\", \"monitor_detected\": 0.9766, \"monitor_transient_wrong\": 59, \"suffix_recovered\": 0.9922, \"suffix_cheaper\": 0.7143}"
+  },
+  {
+   "fixture": "unsigned_admission_rule",
+   "resigned": false,
+   "exit": 1,
+   "rejected": true,
+   "detail": "n mid\", \"ok\": false, \"detail\": \"\"}], \"verdict\": \"DRIFT_FAIL_CLOSED_RECOVERY_SUPPORTED\", \"monitor_detected\": 0.9766, \"monitor_transient_wrong\": 59, \"suffix_recovered\": 0.9922, \"suffix_cheaper\": 0.7143}"
+  },
+  {
+   "fixture": "unsigned_report_status",
+   "resigned": false,
+   "exit": 1,
+   "rejected": true,
+   "detail": " line\", \"ok\": false, \"detail\": \"\"}], \"verdict\": \"DRIFT_FAIL_CLOSED_RECOVERY_SUPPORTED\", \"monitor_detected\": 0.9766, \"monitor_transient_wrong\": 59, \"suffix_recovered\": 0.9922, \"suffix_cheaper\": 0.7143}"
+  },
+  {
+   "fixture": "resigned_row_semantics",
+   "resigned": true,
+   "exit": 1,
+   "rejected": true,
+   "detail": "n mid\", \"ok\": false, \"detail\": \"\"}], \"verdict\": \"DRIFT_FAIL_CLOSED_RECOVERY_SUPPORTED\", \"monitor_detected\": 0.9766, \"monitor_transient_wrong\": 59, \"suffix_recovered\": 0.9766, \"suffix_cheaper\": 0.7097}"
+  },
+  {
+   "fixture": "resigned_verdict",
+   "resigned": true,
+   "exit": 1,
+   "rejected": true,
+   "detail": "dline\", \"ok\": false, \"detail\": \"\"}], \"verdict\": \"DRIFT_FAIL_CLOSED_RECOVERY_SUPPORTED\", \"monitor_detected\": 0.9766, \"monitor_transient_wrong\": 59, \"suffix_recovered\": 0.9922, \"suffix_cheaper\": 0.7143}"
+  },
+  {
+   "fixture": "resigned_finding_count",
+   "resigned": true,
+   "exit": 1,
+   "rejected": true,
+   "detail": "dline\", \"ok\": false, \"detail\": \"\"}], \"verdict\": \"DRIFT_FAIL_CLOSED_RECOVERY_SUPPORTED\", \"monitor_detected\": 0.9766, \"monitor_transient_wrong\": 59, \"suffix_recovered\": 0.9922, \"suffix_cheaper\": 0.7143}"
+  },
+  {
+   "fixture": "resigned_negative_conflict",
+   "resigned": true,
+   "exit": 1,
+   "rejected": true,
+   "detail": "n mid\", \"ok\": false, \"detail\": \"\"}], \"verdict\": \"DRIFT_FAIL_CLOSED_RECOVERY_SUPPORTED\", \"monitor_detected\": 0.9766, \"monitor_transient_wrong\": 59, \"suffix_recovered\": 0.9922, \"suffix_cheaper\": 0.7143}"
+  },
+  {
+   "fixture": "resigned_h4_semantics",
+   "resigned": true,
+   "exit": 1,
+   "rejected": true,
+   "detail": "\": \"\"}, {\"check\": \"chain mid\", \"ok\": false, \"detail\": \"\"}], \"verdict\": \"NOT_SUPPORTED\", \"monitor_detected\": 0.9766, \"monitor_transient_wrong\": 59, \"suffix_recovered\": 0.9922, \"suffix_cheaper\": 0.3968}"
+  }
+ ]
+}

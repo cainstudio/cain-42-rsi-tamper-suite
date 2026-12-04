@@ -1,0 +1,92 @@
+{
+ "schema": "cain42.smf.tamper.v1",
+ "count": 12,
+ "rejected": 12,
+ "all_rejected": true,
+ "cases": [
+  {
+   "case": "verdict changed",
+   "rejected": true,
+   "tail": [
+    "32/33 checks passed"
+   ]
+  },
+  {
+   "case": "hypothesis flipped",
+   "rejected": true,
+   "tail": [
+    "32/34 checks passed"
+   ]
+  },
+  {
+   "case": "sealed result flipped",
+   "rejected": true,
+   "tail": [
+    "29/34 checks passed"
+   ]
+  },
+  {
+   "case": "count inflated",
+   "rejected": true,
+   "tail": [
+    "32/33 checks passed"
+   ]
+  },
+  {
+   "case": "churn loss hidden",
+   "rejected": true,
+   "tail": [
+    "32/33 checks passed"
+   ]
+  },
+  {
+   "case": "poison admission flipped",
+   "rejected": true,
+   "tail": [
+    "30/34 checks passed"
+   ]
+  },
+  {
+   "case": "memory entry ops altered",
+   "rejected": true,
+   "tail": [
+    "29/34 checks passed"
+   ]
+  },
+  {
+   "case": "memory entry deleted",
+   "rejected": true,
+   "tail": [
+    "27/34 checks passed"
+   ]
+  },
+  {
+   "case": "admission decision flipped",
+   "rejected": true,
+   "tail": [
+    "28/34 checks passed"
+   ]
+  },
+  {
+   "case": "frontier length changed",
+   "rejected": true,
+   "tail": [
+    "32/33 checks passed"
+   ]
+  },
+  {
+   "case": "salt commitment changed",
+   "rejected": true,
+   "tail": [
+    "31/33 checks passed"
+   ]
+  },
+  {
+   "case": "sealed task target altered",
+   "rejected": true,
+   "tail": [
+    "31/33 checks passed"
+   ]
+  }
+ ]
+}

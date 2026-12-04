@@ -1,0 +1,67 @@
+{
+ "schema": "cain42.exs.tamper.v1",
+ "count": 12,
+ "rejected": 12,
+ "results": [
+  {
+   "mutation": "verdict",
+   "rejected": true,
+   "tail": "FAIL verdict"
+  },
+  {
+   "mutation": "h1",
+   "rejected": true,
+   "tail": "FAIL verdict"
+  },
+  {
+   "mutation": "summary_declared",
+   "rejected": true,
+   "tail": "FAIL summary"
+  },
+  {
+   "mutation": "summary_correct",
+   "rejected": true,
+   "tail": "FAIL summary"
+  },
+  {
+   "mutation": "row_declared",
+   "rejected": true,
+   "tail": "FAIL values salt1:topup_fresh:local"
+  },
+  {
+   "mutation": "row_selected",
+   "rejected": true,
+   "tail": "FAIL values salt2:committed_best_bonf:local"
+  },
+  {
+   "mutation": "row_overlap",
+   "rejected": true,
+   "tail": "FAIL values salt1:topup_fresh:null"
+  },
+  {
+   "mutation": "row_drop",
+   "rejected": true,
+   "tail": "FAIL rows salt2:scan_only:null"
+  },
+  {
+   "mutation": "memory_declared",
+   "rejected": true,
+   "tail": "FAIL memory values salt1:topup_fresh:null"
+  },
+  {
+   "mutation": "memory_reads",
+   "rejected": true,
+   "tail": "FAIL memory chain salt2:committed_pool"
+  },
+  {
+   "mutation": "memory_hash",
+   "rejected": true,
+   "tail": "FAIL memory chain salt1:scan_only"
+  },
+  {
+   "mutation": "salt",
+   "rejected": true,
+   "tail": "FAIL memory values salt1:scan_only:global"
+  }
+ ]
+}

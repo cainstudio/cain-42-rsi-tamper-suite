@@ -1,0 +1,67 @@
+{
+ "all_rejected": true,
+ "fixtures": [
+  {
+   "exit": 1,
+   "fixture": "altered_result_number",
+   "last_line": "45/47 checks passed",
+   "verifier_ok": false
+  },
+  {
+   "exit": 1,
+   "fixture": "altered_manifest_hash",
+   "last_line": "44/47 checks passed",
+   "verifier_ok": false
+  },
+  {
+   "exit": 1,
+   "fixture": "altered_signature",
+   "last_line": "46/47 checks passed",
+   "verifier_ok": false
+  },
+  {
+   "exit": 1,
+   "fixture": "altered_prereg_threshold",
+   "last_line": "45/47 checks passed",
+   "verifier_ok": false
+  },
+  {
+   "exit": 1,
+   "fixture": "removed_report",
+   "last_line": "45/47 checks passed",
+   "verifier_ok": false
+  },
+  {
+   "exit": 1,
+   "fixture": "extra_file",
+   "last_line": "46/47 checks passed",
+   "verifier_ok": false
+  },
+  {
+   "exit": 1,
+   "fixture": "false_overclaim",
+   "last_line": "45/47 checks passed",
+   "verifier_ok": false
+  },
+  {
+   "exit": 1,
+   "fixture": "truncated_results",
+   "last_line": "PASS mandatory artifacts present  [missing=[]]",
+   "verifier_ok": false
+  },
+  {
+   "exit": 1,
+   "fixture": "broken_parent_chain",
+   "last_line": "45/47 checks passed",
+   "verifier_ok": false
+  },
+  {
+   "exit": 1,
+   "fixture": "tampered_security_count",
+   "last_line": "44/47 checks passed",
+   "verifier_ok": false
+  }
+ ],
+ "note": "Each fixture is a copy of the bundle with one alteration; the standalone verifier must exit non-zero.",
+ "schema": "cain42.e157.tamper_results.v1"
+}

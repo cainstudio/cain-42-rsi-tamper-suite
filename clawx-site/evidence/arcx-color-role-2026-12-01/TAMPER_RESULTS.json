@@ -1,0 +1,47 @@
+{
+ "cases": [
+  {
+   "case": "h1",
+   "ok": true,
+   "failed": [
+    "H1 mean"
+   ]
+  },
+  {
+   "case": "verdict",
+   "ok": true,
+   "failed": [
+    "verdict"
+   ]
+  },
+  {
+   "case": "row",
+   "ok": true,
+   "failed": [
+    "H1 mean",
+    "H1 ci",
+    "means"
+   ]
+  },
+  {
+   "case": "sesoi",
+   "ok": true,
+   "failed": [
+    "prereg hash",
+    "SESOI declared"
+   ]
+  },
+  {
+   "case": "manifest",
+   "ok": true,
+   "failed": [
+    "manifest file hashes",
+    "merkle root",
+    "MERKLE_ROOT.txt",
+    "manifest signature"
+   ]
+  }
+ ],
+ "rejected": 5,
+ "total": 5
+}

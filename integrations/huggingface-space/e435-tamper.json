@@ -1,0 +1,63 @@
+{
+ "count": 8,
+ "rejected": 8,
+ "all_rejected": true,
+ "cases": [
+  {
+   "case": "kill partial rows altered",
+   "rejected": true,
+   "tail": [
+    "VERIFY FAILED: reported H2_kill_mid_write"
+   ]
+  },
+  {
+   "case": "rows altered",
+   "rejected": true,
+   "tail": [
+    "VERIFY FAILED: reported H1_concurrent_writers"
+   ]
+  },
+  {
+   "case": "truncation detection flipped",
+   "rejected": true,
+   "tail": [
+    "VERIFY FAILED: reported H4_truncation_blind"
+   ]
+  },
+  {
+   "case": "H1 verdict flipped",
+   "rejected": true,
+   "tail": [
+    "VERIFY FAILED: reported H1_concurrent_writers"
+   ]
+  },
+  {
+   "case": "memory value altered",
+   "rejected": true,
+   "tail": [
+    "VERIFY FAILED: chain 1"
+   ]
+  },
+  {
+   "case": "verdict flipped",
+   "rejected": true,
+   "tail": [
+    "VERIFY FAILED: verdict"
+   ]
+  },
+  {
+   "case": "preregistration edited",
+   "rejected": true,
+   "tail": [
+    "VERIFY FAILED: preregistration hash"
+   ]
+  },
+  {
+   "case": "unlisted extra file",
+   "rejected": true,
+   "tail": [
+    "VERIFY FAILED: file hashes"
+   ]
+  }
+ ]
+}

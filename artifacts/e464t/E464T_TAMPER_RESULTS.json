@@ -1,0 +1,97 @@
+{
+ "schema": "cain42.e464t.tamper.v1",
+ "count": 18,
+ "rejected": 18,
+ "cases": [
+  {
+   "name": "verdict_flip",
+   "rejected": true,
+   "detail": "FAIL: verdict rule"
+  },
+  {
+   "name": "h1_flip",
+   "rejected": true,
+   "detail": "FAIL: verdict rule"
+  },
+  {
+   "name": "h3_flip",
+   "rejected": true,
+   "detail": "FAIL: verdict rule"
+  },
+  {
+   "name": "h4_flip",
+   "rejected": true,
+   "detail": "FAIL: verdict rule"
+  },
+  {
+   "name": "stale_policy",
+   "rejected": true,
+   "detail": "FAIL: H1 verdict"
+  },
+  {
+   "name": "deps_correct",
+   "rejected": true,
+   "detail": "FAIL: salt2 honest deps correct"
+  },
+  {
+   "name": "deps_verified_cost",
+   "rejected": true,
+   "detail": "FAIL: salt1 honest deps_verified cost"
+  },
+  {
+   "name": "forged_deps",
+   "rejected": true,
+   "detail": "FAIL: H3 verdict"
+  },
+  {
+   "name": "sample4_worlds",
+   "rejected": true,
+   "detail": "FAIL: H4 verdict"
+  },
+  {
+   "name": "world_row",
+   "rejected": true,
+   "detail": "FAIL: salt1 w0 forged deps row"
+  },
+  {
+   "name": "memory_policy",
+   "rejected": true,
+   "detail": "FAIL: salt1 signed policy rows match the re-derived campaign"
+  },
+  {
+   "name": "chain_flag",
+   "rejected": true,
+   "detail": "FAIL: H5 verdict"
+  },
+  {
+   "name": "tenant_flag",
+   "rejected": true,
+   "detail": "FAIL: H5 verdict"
+  },
+  {
+   "name": "duplicate_flag",
+   "rejected": true,
+   "detail": "FAIL: H5 verdict"
+  },
+  {
+   "name": "drill_pids",
+   "rejected": true,
+   "detail": "FAIL: H5 verdict"
+  },
+  {
+   "name": "salt_swapped",
+   "rejected": true,
+   "detail": "FAIL: salt1 signed policy rows match the re-derived campaign"
+  },
+  {
+   "name": "manifest_merkle",
+   "rejected": true,
+   "detail": "FAIL: MERKLE_ROOT.txt"
+  },
+  {
+   "name": "manifest_signature",
+   "rejected": true,
+   "detail": "FAIL: manifest signature"
+  }
+ ]
+}

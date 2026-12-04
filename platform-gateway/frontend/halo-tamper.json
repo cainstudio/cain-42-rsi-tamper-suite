@@ -1,0 +1,86 @@
+{
+ "schema": "cain42.halo.tamper.v1",
+ "count": 13,
+ "rejected": 13,
+ "results": [
+  {
+   "mutation": "verdict",
+   "rejected": true,
+   "rc": 1,
+   "tail": "FAILED: verdict"
+  },
+  {
+   "mutation": "h1_delta",
+   "rejected": true,
+   "rc": 1,
+   "tail": "FAILED: H1:salt1:detail"
+  },
+  {
+   "mutation": "h2_count",
+   "rejected": true,
+   "rc": 1,
+   "tail": "FAILED: H2:count"
+  },
+  {
+   "mutation": "total",
+   "rejected": true,
+   "rc": 1,
+   "tail": "FAILED: salt2:HEDGE_GREEDY:total"
+  },
+  {
+   "mutation": "per_mission",
+   "rejected": true,
+   "rc": 1,
+   "tail": "FAILED: salt1:HEDGE_GREEDY:per_mission"
+  },
+  {
+   "mutation": "misalloc",
+   "rejected": true,
+   "rc": 1,
+   "tail": "FAILED: salt1:COMMIT1:misalloc"
+  },
+  {
+   "mutation": "memory_entries",
+   "rejected": true,
+   "rc": 1,
+   "tail": "FAILED: salt1:HEDGE_GREEDY:memory_entries, salt1:HEDGE_GREEDY:memory_head"
+  },
+  {
+   "mutation": "probe_label",
+   "rejected": true,
+   "rc": 1,
+   "tail": "FAILED: salt1:probe_labels, H2:count, H2:delta, H2:sums, H3:mean"
+  },
+  {
+   "mutation": "row",
+   "rejected": true,
+   "rc": 1,
+   "tail": "FAILED: rows:sha256"
+  },
+  {
+   "mutation": "drop_row",
+   "rejected": true,
+   "rc": 1,
+   "tail": "FAILED: rows:sha256"
+  },
+  {
+   "mutation": "salt",
+   "rejected": true,
+   "rc": 1,
+   "tail": "FAILED: salts:commitment, salt1:phase1:memory, salt1:phase1:solved, salt1:ORACLE:total, salt1:ORACLE:per_mission, salt1:COLD:total, salt1:COLD:per_mission, salt1:COLD:misalloc, salt1:IDENTITY:total, salt1:IDENTITY:per_mission, salt1:IDENTITY:misalloc, salt1:COMMIT1:total, salt1:COMMIT1:per_mission, salt1:COMMIT1:misalloc, salt1:COMMIT3:total, salt1:COMMIT3:per_mission, salt1:COMMIT3:misalloc, salt1:ABSTAIN1:total, salt1:ABSTAIN1:per_mission, salt1:ABSTAIN1:misalloc, salt1:HEDGE:per_mission, salt1:HEDGE:misalloc, salt1:HEDGE_GREEDY:total, salt1:HEDGE_GREEDY:per_mission, salt1:HEDGE_GREEDY:misalloc, salt1:HEDGE_C2:total, salt1:HEDGE_C2:per_mission, salt1:HEDGE_C2:misalloc, salt1:HEDGE_C3:total, salt1:HEDGE_C3:per_mission, salt1:HEDGE_C3:misalloc, salt1:HEDGE_C10:total, salt1:HEDGE_C10:per_mission, salt1:HEDGE_C10:misalloc, salt1:probe_labels, H1:salt1:detail, H4:salt1:detail, H5:salt1:detail, H6:salt1:HEDGE_C2:detail, H6:salt1:HEDGE_C3:detail, H6:salt1:HEDGE_C10:detail, H2:delta, H2:sums, H3:mean, H8:reported:salt1"
+  },
+  {
+   "mutation": "h6_count",
+   "rejected": true,
+   "rc": 1,
+   "tail": "FAILED: H6:count"
+  },
+  {
+   "mutation": "reported_fraction",
+   "rejected": true,
+   "rc": 1,
+   "tail": "FAILED: H8:reported:salt1"
+  }
+ ],
+ "note": "every mutation was re-signed with the study key; only the auditor's recomputation can reject it"
+}

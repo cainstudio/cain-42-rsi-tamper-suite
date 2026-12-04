@@ -1,0 +1,49 @@
+{
+ "schema": "cain42.e249.tamper.v1",
+ "count": 6,
+ "all_rejected": true,
+ "control": {
+  "fixture": "control",
+  "verifier_rc": 0,
+  "passed": true,
+  "tail": "{\"schema\": \"cain42.e249.verify.v1\", \"checks\": 26, \"passed\": 26, \"failed\": [], \"verdict\": \"NOT_SUPPORTED\"}"
+ },
+ "fixtures": [
+  {
+   "fixture": "per_world",
+   "verifier_rc": 1,
+   "rejected": true,
+   "tail": "k\": false, \"detail\": \"{'mean_diff': -0.007031250000000006, 'ci95': [-0.06822916666666665, 0.030729166666666655], 'p_one_sided': 0.43728135932033985}\"}], \"verdict\": \"NOT_SUPPORTED\"}"
+  },
+  {
+   "fixture": "h1_flipped",
+   "verifier_rc": 1,
+   "rejected": true,
+   "tail": "\"ok\": false, \"detail\": \"{'mean_diff': -0.00494791666666667, 'ci95': [-0.02369791666666667, 0.013020833333333332], 'p_one_sided': 0.3243378310844578}\"}], \"verdict\": \"NOT_SUPPORTED\"}"
+  },
+  {
+   "fixture": "verdict_flipped",
+   "verifier_rc": 1,
+   "rejected": true,
+   "tail": "a\": \"cain42.e249.verify.v1\", \"checks\": 26, \"passed\": 25, \"failed\": [{\"check\": \"verdict\", \"ok\": false, \"detail\": \"NOT_SUPPORTED vs CODE_RSI_SUPPORTED\"}], \"verdict\": \"NOT_SUPPORTED\"}"
+  },
+  {
+   "fixture": "external_review_faked",
+   "verifier_rc": 1,
+   "rejected": true,
+   "tail": "{\"schema\": \"cain42.e249.verify.v1\", \"checks\": 26, \"passed\": 25, \"failed\": [{\"check\": \"external not faked\", \"ok\": false, \"detail\": \"\"}], \"verdict\": \"NOT_SUPPORTED\"}"
+  },
+  {
+   "fixture": "unlisted",
+   "verifier_rc": 1,
+   "rejected": true,
+   "tail": "{\"schema\": \"cain42.e249.verify.v1\", \"checks\": 26, \"passed\": 25, \"failed\": [{\"check\": \"no unlisted\", \"ok\": false, \"detail\": \"['EXTRA.txt']\"}], \"verdict\": \"NOT_SUPPORTED\"}"
+  },
+  {
+   "fixture": "engine_source",
+   "verifier_rc": 1,
+   "rejected": true,
+   "tail": "{\"schema\": \"cain42.e249.verify.v1\", \"checks\": 26, \"passed\": 25, \"failed\": [{\"check\": \"code withheld\", \"ok\": false, \"detail\": \"\"}], \"verdict\": \"NOT_SUPPORTED\"}"
+  }
+ ]
+}

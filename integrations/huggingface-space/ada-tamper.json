@@ -1,0 +1,67 @@
+{
+ "schema": "cain42.ada.tamper.v1",
+ "count": 12,
+ "rejected": 12,
+ "cases": [
+  {
+   "name": "verdict_flip",
+   "rejected": true,
+   "detail": "FAIL: signature"
+  },
+  {
+   "name": "h1_flip",
+   "rejected": true,
+   "detail": "FAIL: signature"
+  },
+  {
+   "name": "coverage",
+   "rejected": true,
+   "detail": "FAIL: signature"
+  },
+  {
+   "name": "width",
+   "rejected": true,
+   "detail": "FAIL: signature"
+  },
+  {
+   "name": "promoted_p",
+   "rejected": true,
+   "detail": "FAIL: signature"
+  },
+  {
+   "name": "q90",
+   "rejected": true,
+   "detail": "FAIL: signature"
+  },
+  {
+   "name": "row_promoted",
+   "rejected": true,
+   "detail": "FAIL: signature"
+  },
+  {
+   "name": "memory_entry",
+   "rejected": true,
+   "detail": "FAIL: signature"
+  },
+  {
+   "name": "replay",
+   "rejected": true,
+   "detail": "FAIL: signature"
+  },
+  {
+   "name": "tenant",
+   "rejected": true,
+   "detail": "FAIL: signature"
+  },
+  {
+   "name": "salt_swap",
+   "rejected": true,
+   "detail": "FAIL: signature"
+  },
+  {
+   "name": "manifest_merkle",
+   "rejected": true,
+   "detail": "FAIL: signature"
+  }
+ ]
+}

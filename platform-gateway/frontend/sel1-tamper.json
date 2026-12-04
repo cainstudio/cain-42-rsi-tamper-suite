@@ -1,0 +1,68 @@
+{
+ "schema": "cain42.sel1.tamper.v1",
+ "count": 8,
+ "rejected": 8,
+ "rows": [
+  {
+   "mutation": "replication_rc",
+   "rejected": true,
+   "failed": [
+    "cited_manifests",
+    "row_chain"
+   ]
+  },
+  {
+   "mutation": "gap",
+   "rejected": true,
+   "failed": [
+    "gaps_recomputed",
+    "row_chain"
+   ]
+  },
+  {
+   "mutation": "law_violations",
+   "rejected": true,
+   "failed": [
+    "law_recomputed",
+    "headline_matches_record"
+   ]
+  },
+  {
+   "mutation": "law_statement",
+   "rejected": true,
+   "failed": [
+    "law_statement_bound"
+   ]
+  },
+  {
+   "mutation": "cited_merkle",
+   "rejected": true,
+   "failed": [
+    "cited_manifests",
+    "row_chain"
+   ]
+  },
+  {
+   "mutation": "row_hash",
+   "rejected": true,
+   "failed": [
+    "row_chain"
+   ]
+  },
+  {
+   "mutation": "headline",
+   "rejected": true,
+   "failed": [
+    "headline_matches_record"
+   ]
+  },
+  {
+   "mutation": "model_calls",
+   "rejected": true,
+   "failed": [
+    "no_models_no_spend"
+   ]
+  }
+ ],
+ "all_rejected": true
+}

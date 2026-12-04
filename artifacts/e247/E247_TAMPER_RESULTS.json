@@ -1,0 +1,49 @@
+{
+ "schema": "cain42.e247.tamper.v1",
+ "count": 6,
+ "all_rejected": true,
+ "control": {
+  "fixture": "control",
+  "verifier_rc": 0,
+  "passed": true,
+  "tail": "{\"schema\": \"cain42.e247.verify.v1\", \"checks\": 32, \"passed\": 32, \"failed\": [], \"verdict\": \"NOT_SUPPORTED\"}"
+ },
+ "fixtures": [
+  {
+   "fixture": "per_world",
+   "verifier_rc": 1,
+   "rejected": true,
+   "tail": "k\": false, \"detail\": \"{'mean_diff': -0.0014930555555555693, 'ci95': [-0.09964409722222224, 0.059453124999999975], 'p_one_sided': 0.5082458770614693}\"}], \"verdict\": \"NOT_SUPPORTED\"}"
+  },
+  {
+   "fixture": "h1_flipped",
+   "verifier_rc": 1,
+   "rejected": true,
+   "tail": "2, \"passed\": 31, \"failed\": [{\"check\": \"H1_gt_best_prior verdict\", \"ok\": false, \"detail\": \"{'mean_diff': 0.0, 'ci95': [0.0, 0.0], 'p_one_sided': 1.0}\"}], \"verdict\": \"NOT_SUPPORTED\"}"
+  },
+  {
+   "fixture": "verdict_flipped",
+   "verifier_rc": 1,
+   "rejected": true,
+   "tail": "a\": \"cain42.e247.verify.v1\", \"checks\": 32, \"passed\": 31, \"failed\": [{\"check\": \"verdict\", \"ok\": false, \"detail\": \"NOT_SUPPORTED vs CODE_RSI_SUPPORTED\"}], \"verdict\": \"NOT_SUPPORTED\"}"
+  },
+  {
+   "fixture": "external_review_faked",
+   "verifier_rc": 1,
+   "rejected": true,
+   "tail": "{\"schema\": \"cain42.e247.verify.v1\", \"checks\": 32, \"passed\": 31, \"failed\": [{\"check\": \"external review not faked\", \"ok\": false, \"detail\": \"\"}], \"verdict\": \"NOT_SUPPORTED\"}"
+  },
+  {
+   "fixture": "unlisted",
+   "verifier_rc": 1,
+   "rejected": true,
+   "tail": "{\"schema\": \"cain42.e247.verify.v1\", \"checks\": 32, \"passed\": 31, \"failed\": [{\"check\": \"no unlisted\", \"ok\": false, \"detail\": \"['EXTRA.txt']\"}], \"verdict\": \"NOT_SUPPORTED\"}"
+  },
+  {
+   "fixture": "engine_source",
+   "verifier_rc": 1,
+   "rejected": true,
+   "tail": "{\"schema\": \"cain42.e247.verify.v1\", \"checks\": 32, \"passed\": 31, \"failed\": [{\"check\": \"code withheld\", \"ok\": false, \"detail\": \"\"}], \"verdict\": \"NOT_SUPPORTED\"}"
+  }
+ ]
+}

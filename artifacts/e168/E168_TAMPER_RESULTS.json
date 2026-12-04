@@ -1,0 +1,55 @@
+{
+ "schema": "cain42.e168.tamper.v1",
+ "fixtures": [
+  {
+   "fixture": "status overclaim",
+   "rejected": true,
+   "returncode": 1,
+   "last": "FAIL no AGI/RSI establishment claim"
+  },
+  {
+   "fixture": "sealed score changed",
+   "rejected": true,
+   "returncode": 1,
+   "last": "FAIL Merkle root b9739dbff22b8efee2e2feb24d67151626f0252412c1ce253e879d3ea286c917"
+  },
+  {
+   "fixture": "preregistration changed",
+   "rejected": true,
+   "returncode": 1,
+   "last": "FAIL preregistration commitment"
+  },
+  {
+   "fixture": "signature altered",
+   "rejected": true,
+   "returncode": 1,
+   "last": "FAIL Ed25519 signature"
+  },
+  {
+   "fixture": "file hash altered",
+   "rejected": true,
+   "returncode": 1,
+   "last": "FAIL listed file hashes ['E168_ATTACK_REPORT.json']"
+  },
+  {
+   "fixture": "file deleted",
+   "rejected": true,
+   "returncode": 1,
+   "last": "FAIL Merkle root b9739dbff22b8efee2e2feb24d67151626f0252412c1ce253e879d3ea286c917"
+  },
+  {
+   "fixture": "unlisted file",
+   "rejected": true,
+   "returncode": 1,
+   "last": "FAIL no unlisted file ['injected.txt']"
+  },
+  {
+   "fixture": "H1 verdict flipped",
+   "rejected": true,
+   "returncode": 1,
+   "last": "FAIL H1 declared NOT_ESTABLISHED SUPPORTED"
+  }
+ ],
+ "all_rejected": true,
+ "count": 8
+}

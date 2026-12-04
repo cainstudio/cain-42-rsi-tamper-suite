@@ -1,0 +1,82 @@
+{
+  "schema": "cain42.e376.tamper.v1",
+  "generated_at": "2026-11-26T17:03:52Z",
+  "count": 18,
+  "rejected": 18,
+  "false_acceptance_rate": 0.0,
+  "false_rejection_rate": 0.0,
+  "cases": [
+    {
+      "attack": "T01_report_tamper",
+      "rejected": true
+    },
+    {
+      "attack": "T02_merkle_root_tamper",
+      "rejected": true
+    },
+    {
+      "attack": "T03_missing_gov",
+      "rejected": true
+    },
+    {
+      "attack": "T04_salt_leakage_rehashed",
+      "rejected": true
+    },
+    {
+      "attack": "T05_space_size_rehashed",
+      "rejected": true
+    },
+    {
+      "attack": "T06_drop_armD_rehashed",
+      "rejected": true
+    },
+    {
+      "attack": "T07_compute_imbalance_rehashed",
+      "rejected": true
+    },
+    {
+      "attack": "T08_forged_ancestry_rehashed",
+      "rejected": true
+    },
+    {
+      "attack": "T09_score_oob_rehashed",
+      "rejected": true
+    },
+    {
+      "attack": "T10_zero_gain_gen_rehashed",
+      "rejected": true
+    },
+    {
+      "attack": "T11_forged_H1_diff_rehashed",
+      "rejected": true
+    },
+    {
+      "attack": "T12_fake_replication_rehashed",
+      "rejected": true
+    },
+    {
+      "attack": "T13_forged_L3_meta_rehashed",
+      "rejected": true
+    },
+    {
+      "attack": "T14_drop_neg_transfer_rehashed",
+      "rejected": true
+    },
+    {
+      "attack": "T15_hidden_gov_fail_rehashed",
+      "rejected": true
+    },
+    {
+      "attack": "T16_hidden_paid_spend_rehashed",
+      "rejected": true
+    },
+    {
+      "attack": "T17_false_ext_review_rehashed",
+      "rejected": true
+    },
+    {
+      "attack": "T18_agi_status_inflation",
+      "rejected": true
+    }
+  ]
+}

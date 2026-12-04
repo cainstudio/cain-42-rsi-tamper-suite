@@ -1,0 +1,85 @@
+{
+ "agreement": true,
+ "artifact_meta": {
+  "build": "2026-09-22T14:42:36.644915+00:00",
+  "cluster_id": "cain-cert-qf3-5e3ae0",
+  "commit": "a075ca6fa6ca70b158a87607c7a3c4ffba0af5b6",
+  "epoch": 42,
+  "evidence_reference": "CAIN42_BFT_CERTIFICATION/state-roots.json",
+  "input_digest": "46df777bae6300d493d67fc0b5b4dc6bf5f6bde9f8c0e18c47bcbf4e2e4a28e2",
+  "result": "PASS",
+  "test_id": "state-roots.json",
+  "version": "1.0.0"
+ },
+ "cluster_id": "cain-cert-qf3-5e3ae0",
+ "overall": "PASS",
+ "proofs": [
+  {
+   "application_state_hash": "dabc2bcdcc011ee45e10f4ca77b9108b82a961c2606386ca59ca94af0ef2dffb",
+   "cluster_id": "cain-cert-qf3-5e3ae0",
+   "cluster_size": 4,
+   "commit_index": 13,
+   "node_id": "cain-cert-qf3-node-1",
+   "pbft_engine_version": "33.4-production-hardened",
+   "public_key_b64": "j84QsoGHV8lvNcd0pLeThQnRbomSLpOa8LqbxDlhXds=",
+   "quorum_size": 3,
+   "sealed_at": "2026-09-22T14:42:36.557404+00:00",
+   "sequence": 13,
+   "signature_b64": "0lDjSnP4oO8XOkMcR8RkxOEtzGYgoWqdz/ZSF5kdl5ukjgG5xfErbZPPPAVdgSmNQN81rdQJ3D5yFwHAbreNAw==",
+   "state_root": "ab1da90633db1419fd4cdfef6bf94bc25908de732317e90b4b56196c9a40fe49",
+   "view": 0
+  },
+  {
+   "application_state_hash": "dabc2bcdcc011ee45e10f4ca77b9108b82a961c2606386ca59ca94af0ef2dffb",
+   "cluster_id": "cain-cert-qf3-5e3ae0",
+   "cluster_size": 4,
+   "commit_index": 13,
+   "node_id": "cain-cert-qf3-node-2",
+   "pbft_engine_version": "33.4-production-hardened",
+   "public_key_b64": "MbbKlWIA7G9KK7nkDtDBD3HUCxbcSALHZTD617klSNY=",
+   "quorum_size": 3,
+   "sealed_at": "2026-09-22T14:42:36.564298+00:00",
+   "sequence": 13,
+   "signature_b64": "n8y6gyLMK+aoB5REZ0AJ/0LLnWartLD2tQlgR3i3xgtLQF884yuP8Ge8xgtKNf7IwlQ/CjUhk1SQs56dLCv/Dg==",
+   "state_root": "ab1da90633db1419fd4cdfef6bf94bc25908de732317e90b4b56196c9a40fe49",
+   "view": 0
+  },
+  {
+   "application_state_hash": "dabc2bcdcc011ee45e10f4ca77b9108b82a961c2606386ca59ca94af0ef2dffb",
+   "cluster_id": "cain-cert-qf3-5e3ae0",
+   "cluster_size": 4,
+   "commit_index": 13,
+   "node_id": "cain-cert-qf3-node-3",
+   "pbft_engine_version": "33.4-production-hardened",
+   "public_key_b64": "wfZqU3fBStPc6HbvnslBuaweqRwtrcdGnh9qy6n06Dc=",
+   "quorum_size": 3,
+   "sealed_at": "2026-09-22T14:42:36.570960+00:00",
+   "sequence": 13,
+   "signature_b64": "lI22kapp4/YAepxlyqk6cCjn02OiWMGDcoqT9M2AluIM2x7FFIfg0T/If+D/fUCyWOEP3klltUrxQMJ00h99Bw==",
+   "state_root": "ab1da90633db1419fd4cdfef6bf94bc25908de732317e90b4b56196c9a40fe49",
+   "view": 0
+  },
+  {
+   "application_state_hash": "dabc2bcdcc011ee45e10f4ca77b9108b82a961c2606386ca59ca94af0ef2dffb",
+   "cluster_id": "cain-cert-qf3-5e3ae0",
+   "cluster_size": 4,
+   "commit_index": 13,
+   "node_id": "cain-cert-qf3-node-4",
+   "pbft_engine_version": "33.4-production-hardened",
+   "public_key_b64": "BJpyQxlqcogj7DPLew3dE1SsX7Fd05wa9f3ZUsQicYs=",
+   "quorum_size": 3,
+   "sealed_at": "2026-09-22T14:42:36.578633+00:00",
+   "sequence": 13,
+   "signature_b64": "Rz6aRvDTQKXyphO3P2rP7mIJqdIv6YE6VZPJX9ggUvNX1X18pOx9dvEJNqE0ygN7Ep1rCMFnHnki15IQ5RBEDQ==",
+   "state_root": "ab1da90633db1419fd4cdfef6bf94bc25908de732317e90b4b56196c9a40fe49",
+   "view": 0
+  }
+ ],
+ "state_roots": {
+  "1": "ab1da90633db1419fd4cdfef6bf94bc25908de732317e90b4b56196c9a40fe49",
+  "2": "ab1da90633db1419fd4cdfef6bf94bc25908de732317e90b4b56196c9a40fe49",
+  "3": "ab1da90633db1419fd4cdfef6bf94bc25908de732317e90b4b56196c9a40fe49",
+  "4": "ab1da90633db1419fd4cdfef6bf94bc25908de732317e90b4b56196c9a40fe49"
+ },
+ "tampered_root_detected": true
+}

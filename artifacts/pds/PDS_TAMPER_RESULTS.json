@@ -1,0 +1,17 @@
+{
+ "rejected": 11,
+ "total": 11,
+ "cases": {
+  "verdict flipped": true,
+  "H2 flipped": true,
+  "H4 flipped": true,
+  "final mean inflated": true,
+  "decision flipped": true,
+  "roster admission gain lowered": true,
+  "winner changed": true,
+  "self promotion accepted": true,
+  "store entry edited": true,
+  "prereg hash changed": true,
+  "salt swapped": true
+ }
+}

@@ -1,0 +1,59 @@
+{
+ "schema": "cain42.e368x.tamper.v1",
+ "count": 13,
+ "rejected": 13,
+ "results": [
+  {
+   "mutation": "verdict",
+   "rejected": true
+  },
+  {
+   "mutation": "permanent wrong",
+   "rejected": true
+  },
+  {
+   "mutation": "cert blind",
+   "rejected": true
+  },
+  {
+   "mutation": "lease detection",
+   "rejected": true
+  },
+  {
+   "mutation": "full cost",
+   "rejected": true
+  },
+  {
+   "mutation": "H5 verdict",
+   "rejected": true
+  },
+  {
+   "mutation": "H6 verdict",
+   "rejected": true
+  },
+  {
+   "mutation": "chain",
+   "rejected": true
+  },
+  {
+   "mutation": "summary cost",
+   "rejected": true
+  },
+  {
+   "mutation": "r2 in cert",
+   "rejected": true
+  },
+  {
+   "mutation": "replication",
+   "rejected": true
+  },
+  {
+   "mutation": "salt",
+   "rejected": true
+  },
+  {
+   "mutation": "signed headline",
+   "rejected": true
+  }
+ ]
+}

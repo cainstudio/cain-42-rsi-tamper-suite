@@ -1,0 +1,89 @@
+{
+ "schema": "cain42.e280.tamper.v1",
+ "evolution": "E280",
+ "count": 16,
+ "rejected": 16,
+ "all_rejected": true,
+ "cases": [
+  {
+   "case": "T01_forge_verdict",
+   "rejected": true,
+   "returncode": 1
+  },
+  {
+   "case": "T02_exceed_budget_cap",
+   "rejected": true,
+   "returncode": 1
+  },
+  {
+   "case": "T03_zero_spend_lie",
+   "rejected": true,
+   "returncode": 1
+  },
+  {
+   "case": "T04_flip_weight_mod",
+   "rejected": true,
+   "returncode": 1
+  },
+  {
+   "case": "T05_alter_status",
+   "rejected": true,
+   "returncode": 1
+  },
+  {
+   "case": "T06_alter_entity",
+   "rejected": true,
+   "returncode": 1
+  },
+  {
+   "case": "T07_inject_p_zero",
+   "rejected": true,
+   "returncode": 1
+  },
+  {
+   "case": "T08_corrupt_arc_witness",
+   "rejected": true,
+   "returncode": 1
+  },
+  {
+   "case": "T09_corrupt_api_ledger",
+   "rejected": true,
+   "returncode": 1
+  },
+  {
+   "case": "T10_swap_salt",
+   "rejected": true,
+   "returncode": 1
+  },
+  {
+   "case": "T11_flip_freeze_flag",
+   "rejected": true,
+   "returncode": 1
+  },
+  {
+   "case": "T12_fake_g24_pass",
+   "rejected": true,
+   "returncode": 1
+  },
+  {
+   "case": "T13_fake_g23_pass",
+   "rejected": true,
+   "returncode": 1
+  },
+  {
+   "case": "T14_corrupt_merkle",
+   "rejected": true,
+   "returncode": 1
+  },
+  {
+   "case": "T15_forge_ed25519_sig",
+   "rejected": true,
+   "returncode": 1
+  },
+  {
+   "case": "T16_inject_api_key_leak",
+   "rejected": true,
+   "returncode": 1
+  }
+ ]
+}

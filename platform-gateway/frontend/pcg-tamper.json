@@ -1,0 +1,62 @@
+{
+ "schema": "cain42.pcg.tamper.v1",
+ "count": 11,
+ "rejected": 11,
+ "results": [
+  {
+   "mutation": "verdict",
+   "rejected": true,
+   "tail": "366/367 checks passed"
+  },
+  {
+   "mutation": "h1",
+   "rejected": true,
+   "tail": "366/367 checks passed"
+  },
+  {
+   "mutation": "h2",
+   "rejected": true,
+   "tail": "364/367 checks passed"
+  },
+  {
+   "mutation": "proxy_unsafe",
+   "rejected": true,
+   "tail": "366/367 checks passed"
+  },
+  {
+   "mutation": "top1_true",
+   "rejected": true,
+   "tail": "366/367 checks passed"
+  },
+  {
+   "mutation": "audits",
+   "rejected": true,
+   "tail": "366/367 checks passed"
+  },
+  {
+   "mutation": "world",
+   "rejected": true,
+   "tail": "366/367 checks passed"
+  },
+  {
+   "mutation": "memory_count",
+   "rejected": true,
+   "tail": "366/367 checks passed"
+  },
+  {
+   "mutation": "memory_value",
+   "rejected": true,
+   "tail": ""
+  },
+  {
+   "mutation": "memory_hash",
+   "rejected": true,
+   "tail": "366/367 checks passed"
+  },
+  {
+   "mutation": "salt",
+   "rejected": true,
+   "tail": "325/367 checks passed"
+  }
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "cases": {
+  "row flip (re-signed)": "REJECTED",
+  "candidate edit (re-signed)": "REJECTED",
+  "candidate swap (re-signed)": "REJECTED",
+  "verdict flip (re-signed)": "REJECTED",
+  "pass rate edit (re-signed)": "REJECTED",
+  "ledger spend edit (re-signed)": "REJECTED",
+  "hidden test weakened (re-signed)": "REJECTED",
+  "prereg cap edit (re-signed)": "REJECTED",
+  "exploratory edit (re-signed)": "REJECTED"
+ },
+ "rejected": 9,
+ "total": 9
+}

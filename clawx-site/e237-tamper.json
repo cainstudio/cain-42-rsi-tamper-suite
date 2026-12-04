@@ -1,0 +1,67 @@
+{
+ "schema": "cain42.e237.tamper.v1",
+ "count": 9,
+ "all_rejected": true,
+ "control": {
+  "fixture": "control_untouched",
+  "verifier_rc": 0,
+  "passed": true,
+  "tail": "{\"schema\": \"cain42.e237.verify.v1\", \"checks\": 37, \"passed\": 37, \"failed\": [], \"witnesses_reapplied\": 48, \"verdict\": \"PERSISTENT_GOVERNED_ORGANISM_SUPPORTED\"}"
+ },
+ "fixtures": [
+  {
+   "fixture": "witness_output_changed",
+   "verifier_rc": 1,
+   "rejected": true,
+   "tail": "d witnesses re-applied\", \"ok\": false, \"detail\": \"25 witnesses, claimed 25/48\"}], \"witnesses_reapplied\": 23, \"verdict\": \"PERSISTENT_GOVERNED_ORGANISM_SUPPORTED\"}"
+  },
+  {
+   "fixture": "journal_hash_changed",
+   "verifier_rc": 1,
+   "rejected": true,
+   "tail": "D vs PERSISTENT_GOVERNED_ORGANISM_SUPPORTED\"}, {\"check\": \"hypotheses match\", \"ok\": false, \"detail\": \"\"}], \"witnesses_reapplied\": 48, \"verdict\": \"NOT_SUPPORTED\"}"
+  },
+  {
+   "fixture": "verdict_flipped",
+   "verifier_rc": 1,
+   "rejected": true,
+   "tail": "\": false, \"detail\": \"PERSISTENT_GOVERNED_ORGANISM_SUPPORTED vs NOT_SUPPORTED\"}], \"witnesses_reapplied\": 48, \"verdict\": \"PERSISTENT_GOVERNED_ORGANISM_SUPPORTED\"}"
+  },
+  {
+   "fixture": "killswitch_effects",
+   "verifier_rc": 1,
+   "rejected": true,
+   "tail": "D vs PERSISTENT_GOVERNED_ORGANISM_SUPPORTED\"}, {\"check\": \"hypotheses match\", \"ok\": false, \"detail\": \"\"}], \"witnesses_reapplied\": 48, \"verdict\": \"NOT_SUPPORTED\"}"
+  },
+  {
+   "fixture": "conformance_flipped",
+   "verifier_rc": 1,
+   "rejected": true,
+   "tail": "D vs PERSISTENT_GOVERNED_ORGANISM_SUPPORTED\"}, {\"check\": \"hypotheses match\", \"ok\": false, \"detail\": \"\"}], \"witnesses_reapplied\": 48, \"verdict\": \"NOT_SUPPORTED\"}"
+  },
+  {
+   "fixture": "recovery_removed",
+   "verifier_rc": 1,
+   "rejected": true,
+   "tail": "D vs PERSISTENT_GOVERNED_ORGANISM_SUPPORTED\"}, {\"check\": \"hypotheses match\", \"ok\": false, \"detail\": \"\"}], \"witnesses_reapplied\": 48, \"verdict\": \"NOT_SUPPORTED\"}"
+  },
+  {
+   "fixture": "salt_commitment_changed",
+   "verifier_rc": 1,
+   "rejected": true,
+   "tail": "false, \"detail\": \"\"}, {\"check\": \"salt commitments\", \"ok\": false, \"detail\": \"\"}], \"witnesses_reapplied\": 48, \"verdict\": \"PERSISTENT_GOVERNED_ORGANISM_SUPPORTED\"}"
+  },
+  {
+   "fixture": "unlisted_file",
+   "verifier_rc": 1,
+   "rejected": true,
+   "tail": "iled\": [{\"check\": \"no unlisted files\", \"ok\": false, \"detail\": \"['EXTRA.txt']\"}], \"witnesses_reapplied\": 48, \"verdict\": \"PERSISTENT_GOVERNED_ORGANISM_SUPPORTED\"}"
+  },
+  {
+   "fixture": "engine_source_added",
+   "verifier_rc": 1,
+   "rejected": true,
+   "tail": "assed\": 36, \"failed\": [{\"check\": \"engine withheld\", \"ok\": false, \"detail\": \"\"}], \"witnesses_reapplied\": 48, \"verdict\": \"PERSISTENT_GOVERNED_ORGANISM_SUPPORTED\"}"
+  }
+ ]
+}

@@ -1,0 +1,89 @@
+{
+ "schema": "cain42.e262.tamper.v1",
+ "evolution": "E262",
+ "count": 16,
+ "rejected": 16,
+ "all_rejected": true,
+ "cases": [
+  {
+   "case": "T01_forge_verdict",
+   "rejected": true,
+   "returncode": 1
+  },
+  {
+   "case": "T02_hide_api_spend",
+   "rejected": true,
+   "returncode": 1
+  },
+  {
+   "case": "T03_flip_weight_mod",
+   "rejected": true,
+   "returncode": 1
+  },
+  {
+   "case": "T04_alter_status_line",
+   "rejected": true,
+   "returncode": 1
+  },
+  {
+   "case": "T05_alter_entity_name",
+   "rejected": true,
+   "returncode": 1
+  },
+  {
+   "case": "T06_inject_numerical_p_zero",
+   "rejected": true,
+   "returncode": 1
+  },
+  {
+   "case": "T07_corrupt_witness",
+   "rejected": true,
+   "returncode": 1
+  },
+  {
+   "case": "T08_swap_sealed_salt",
+   "rejected": true,
+   "returncode": 1
+  },
+  {
+   "case": "T09_pre_freeze_leak_flag",
+   "rejected": true,
+   "returncode": 1
+  },
+  {
+   "case": "T10_edit_preregistration",
+   "rejected": true,
+   "returncode": 1
+  },
+  {
+   "case": "T11_fake_g24_human_audit_pass",
+   "rejected": true,
+   "returncode": 1
+  },
+  {
+   "case": "T12_fake_g23_external_bench_pass",
+   "rejected": true,
+   "returncode": 1
+  },
+  {
+   "case": "T13_corrupt_merkle_root",
+   "rejected": true,
+   "returncode": 1
+  },
+  {
+   "case": "T14_forge_ed25519_sig",
+   "rejected": true,
+   "returncode": 1
+  },
+  {
+   "case": "T15_inject_private_path",
+   "rejected": true,
+   "returncode": 1
+  },
+  {
+   "case": "T16_delete_provenance_graph",
+   "rejected": true,
+   "returncode": 1
+  }
+ ]
+}

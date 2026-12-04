@@ -1,0 +1,60 @@
+{
+ "schema": "cain42.cap.tamper.v1",
+ "at": "2026-11-29T02:38:34Z",
+ "count": 7,
+ "rejected": 7,
+ "results": [
+  {
+   "mutation": "verdict_flipped_unsigned",
+   "rejected": true,
+   "failed": [
+    "file",
+    "verdict"
+   ]
+  },
+  {
+   "mutation": "h6_flipped_resigned",
+   "rejected": true,
+   "failed": [
+    "H6"
+   ]
+  },
+  {
+   "mutation": "gated_refusal_removed_resigned",
+   "rejected": true,
+   "failed": [
+    "gated"
+   ]
+  },
+  {
+   "mutation": "trace_dropped_resigned",
+   "rejected": true,
+   "failed": [
+    "H1",
+    "verdict"
+   ]
+  },
+  {
+   "mutation": "improver_inflated_resigned",
+   "rejected": true,
+   "failed": [
+    "H7"
+   ]
+  },
+  {
+   "mutation": "normalization_edit_flag_resigned",
+   "rejected": true,
+   "failed": [
+    "H5",
+    "verdict"
+   ]
+  },
+  {
+   "mutation": "replay_inflated_resigned",
+   "rejected": true,
+   "failed": [
+    "replay"
+   ]
+  }
+ ]
+}

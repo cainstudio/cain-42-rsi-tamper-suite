@@ -1,0 +1,98 @@
+{
+ "count": 13,
+ "rejected": 13,
+ "all_rejected": true,
+ "cases": [
+  {
+   "case": "old admin accepted",
+   "rejected": true,
+   "tail": [
+    "20/23 checks passed"
+   ]
+  },
+  {
+   "case": "new admin refused",
+   "rejected": true,
+   "tail": [
+    "21/23 checks passed"
+   ]
+  },
+  {
+   "case": "one sig accepted",
+   "rejected": true,
+   "tail": [
+    "21/23 checks passed"
+   ]
+  },
+  {
+   "case": "wrong signer accepted",
+   "rejected": true,
+   "tail": [
+    "21/23 checks passed"
+   ]
+  },
+  {
+   "case": "broken accepted",
+   "rejected": true,
+   "tail": [
+    "21/23 checks passed"
+   ]
+  },
+  {
+   "case": "replay accepted",
+   "rejected": true,
+   "tail": [
+    "21/23 checks passed"
+   ]
+  },
+  {
+   "case": "ledger row removed",
+   "rejected": true,
+   "tail": [
+    "22/23 checks passed"
+   ]
+  },
+  {
+   "case": "verdict flipped",
+   "rejected": true,
+   "tail": [
+    "21/23 checks passed"
+   ]
+  },
+  {
+   "case": "prereg edited",
+   "rejected": true,
+   "tail": [
+    "22/23 checks passed"
+   ]
+  },
+  {
+   "case": "headline edited",
+   "rejected": true,
+   "tail": [
+    "22/23 checks passed"
+   ]
+  },
+  {
+   "case": "external obtained",
+   "rejected": true,
+   "tail": [
+    "22/23 checks passed"
+   ]
+  },
+  {
+   "case": "status removed",
+   "rejected": true,
+   "tail": [
+    "22/23 checks passed"
+   ]
+  },
+  {
+   "case": "file changed",
+   "rejected": true,
+   "tail": [
+    "21/23 checks passed"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,38 @@
+{
+ "schema": "cain42.e291.tamper.v1",
+ "count": 6,
+ "rejected": 6,
+ "all_rejected": true,
+ "cases": [
+  {
+   "case": "report",
+   "rejected": true,
+   "first": "manifest_hashes"
+  },
+  {
+   "case": "source",
+   "rejected": true,
+   "first": "manifest_hashes"
+  },
+  {
+   "case": "salt",
+   "rejected": true,
+   "first": "salt_commitment"
+  },
+  {
+   "case": "verdict",
+   "rejected": true,
+   "first": "verdict"
+  },
+  {
+   "case": "row",
+   "rejected": true,
+   "first": "summary"
+  },
+  {
+   "case": "remove",
+   "rejected": true,
+   "first": "summary"
+  }
+ ]
+}

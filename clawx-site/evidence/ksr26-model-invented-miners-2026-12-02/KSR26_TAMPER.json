@@ -1,0 +1,55 @@
+{
+ "schema": "cain42.ksr26.tamper.v1",
+ "vectors": {
+  "row_depth3_inflated": {
+   "rejected": true,
+   "tail": "KSR-26 offline verifier: 82/86 checks pass"
+  },
+  "row_dropped": {
+   "rejected": true,
+   "tail": "FAIL mean_CL_G3_transfer"
+  },
+  "parity_broken": {
+   "rejected": true,
+   "tail": "KSR-26 offline verifier: 85/86 checks pass"
+  },
+  "sandbox_claim_removed": {
+   "rejected": true,
+   "tail": "KSR-26 offline verifier: 85/86 checks pass"
+  },
+  "arm_mean_edited": {
+   "rejected": true,
+   "tail": "KSR-26 offline verifier: 85/86 checks pass"
+  },
+  "hypothesis_status_flipped": {
+   "rejected": true,
+   "tail": "KSR-26 offline verifier: 85/86 checks pass"
+  },
+  "salt_swapped": {
+   "rejected": true,
+   "tail": "KSR-26 offline verifier: 85/86 checks pass"
+  },
+  "selection_rule_violated": {
+   "rejected": true,
+   "tail": "KSR-26 offline verifier: 85/86 checks pass"
+  },
+  "prereg_edited": {
+   "rejected": true,
+   "tail": "KSR-26 offline verifier: 84/86 checks pass"
+  },
+  "api_truncation_hidden": {
+   "rejected": true,
+   "tail": "KSR-26 offline verifier: 85/86 checks pass"
+  },
+  "api_cost_edited": {
+   "rejected": true,
+   "tail": "KSR-26 offline verifier: 85/86 checks pass"
+  },
+  "miner_code_swapped": {
+   "rejected": true,
+   "tail": "KSR-26 offline verifier: 85/86 checks pass"
+  }
+ },
+ "rejected": 12,
+ "total": 12
+}

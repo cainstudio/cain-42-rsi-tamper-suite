@@ -1,0 +1,82 @@
+{
+ "cases": [
+  {
+   "case": "h1-mean",
+   "expected": "H1_E_gt_C_compute_matched mean",
+   "failed": [
+    "H1_E_gt_C_compute_matched mean"
+   ],
+   "ok": true
+  },
+  {
+   "case": "verdict",
+   "expected": "verdict recomputed",
+   "failed": [
+    "verdict recomputed"
+   ],
+   "ok": true
+  },
+  {
+   "case": "row",
+   "expected": "H1_E_gt_C_compute_matched mean",
+   "failed": [
+    "H1_E_gt_C_compute_matched mean",
+    "H1_E_gt_C_compute_matched ci",
+    "H1_E_gt_C_compute_matched mde/n",
+    "H2_E_gt_B_random mean",
+    "H2_E_gt_B_random ci",
+    "H2_E_gt_B_random mde/n",
+    "H6_E_gt_F_depth_random mean",
+    "H6_E_gt_F_depth_random ci",
+    "H6_E_gt_F_depth_random mde/n"
+   ],
+   "ok": true
+  },
+  {
+   "case": "salt",
+   "expected": "salt commitment",
+   "failed": [
+    "salt commitment"
+   ],
+   "ok": true
+  },
+  {
+   "case": "prereg-n",
+   "expected": "prereg hash",
+   "failed": [
+    "prereg hash",
+    "175 families per lineage"
+   ],
+   "ok": true
+  },
+  {
+   "case": "truncate-rows",
+   "expected": "row count",
+   "failed": [
+    "row count"
+   ],
+   "ok": true
+  },
+  {
+   "case": "manifest-hash",
+   "expected": "manifest file hashes",
+   "failed": [
+    "manifest file hashes",
+    "merkle root recomputed",
+    "MERKLE_ROOT.txt matches",
+    "manifest signature"
+   ],
+   "ok": true
+  },
+  {
+   "case": "signature",
+   "expected": "manifest signature",
+   "failed": [
+    "manifest signature"
+   ],
+   "ok": true
+  }
+ ],
+ "rejected": 8,
+ "total": 8
+}

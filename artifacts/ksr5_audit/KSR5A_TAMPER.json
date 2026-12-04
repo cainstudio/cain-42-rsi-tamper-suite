@@ -1,0 +1,15 @@
+{
+ "cases": {
+  "row flip (re-signed)": "REJECTED",
+  "H1 rate edit (re-signed)": "REJECTED",
+  "verdict flip (re-signed)": "REJECTED",
+  "model calls edit (re-signed)": "REJECTED",
+  "dropped row (re-signed)": "REJECTED",
+  "salt substitution (re-signed)": "REJECTED",
+  "prereg threshold edit (re-signed)": "REJECTED",
+  "row flip (unsigned)": "REJECTED",
+  "deleted limitations (unsigned)": "REJECTED"
+ },
+ "rejected": 9,
+ "total": 9
+}

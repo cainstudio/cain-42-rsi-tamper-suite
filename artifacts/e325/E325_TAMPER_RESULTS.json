@@ -1,0 +1,68 @@
+{
+ "schema": "cain42.e325.tamper.v1",
+ "count": 12,
+ "rejected": 12,
+ "all_rejected": true,
+ "cases": [
+  {
+   "case": "final_report_text",
+   "rejected": true,
+   "first": "hashes"
+  },
+  {
+   "case": "add_source",
+   "rejected": true,
+   "first": "no unlisted"
+  },
+  {
+   "case": "signature",
+   "rejected": true,
+   "first": "signature"
+  },
+  {
+   "case": "prereg",
+   "rejected": true,
+   "first": "hashes"
+  },
+  {
+   "case": "run_inv",
+   "rejected": true,
+   "first": "run inversions zero"
+  },
+  {
+   "case": "pair",
+   "rejected": true,
+   "first": "pair fixed"
+  },
+  {
+   "case": "idem",
+   "rejected": true,
+   "first": "idempotent"
+  },
+  {
+   "case": "inject",
+   "rejected": true,
+   "first": "injection repaired"
+  },
+  {
+   "case": "surface",
+   "rejected": true,
+   "first": "surface intact"
+  },
+  {
+   "case": "verdict_flip",
+   "rejected": true,
+   "first": "verdict"
+  },
+  {
+   "case": "headline",
+   "rejected": true,
+   "first": "headline"
+  },
+  {
+   "case": "external",
+   "rejected": true,
+   "first": "hashes"
+  }
+ ]
+}

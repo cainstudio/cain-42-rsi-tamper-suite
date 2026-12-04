@@ -1,0 +1,43 @@
+{
+ "schema": "cain42.ksr13.tamper.v1",
+ "total": 7,
+ "rejected": 7,
+ "all_rejected": true,
+ "rows": [
+  {
+   "mutation": "flip_verdict",
+   "rejected": true,
+   "reason": "verdict"
+  },
+  {
+   "mutation": "flip_hypothesis",
+   "rejected": true,
+   "reason": "H_MINED_gt_RESTART"
+  },
+  {
+   "mutation": "flip_a_vector",
+   "rejected": true,
+   "reason": "L3:MINED_vs_HUMAN[0].mean_diff"
+  },
+  {
+   "mutation": "flip_a_rate",
+   "rejected": true,
+   "reason": "pooled L3 MINED"
+  },
+  {
+   "mutation": "flip_a_contrast",
+   "rejected": true,
+   "reason": "L3:MINED_vs_RESTART[0].mean_diff"
+  },
+  {
+   "mutation": "drop_a_run",
+   "rejected": true,
+   "reason": "expected 6 regime-salt runs"
+  },
+  {
+   "mutation": "rewrite_finding",
+   "rejected": true,
+   "reason": "finding"
+  }
+ ]
+}

@@ -1,0 +1,62 @@
+{
+ "schema": "cain42.qmr.tamper.v1",
+ "count": 9,
+ "rejected": 9,
+ "all_rejected": true,
+ "cases": [
+  {
+   "case": "verdict",
+   "file": "QMR_RUN_REPORT.json",
+   "verifier_returncode": 1,
+   "rejected": true
+  },
+  {
+   "case": "rows_worlds",
+   "file": "QMR_ROWS.json",
+   "verifier_returncode": 1,
+   "rejected": true
+  },
+  {
+   "case": "sealed",
+   "file": "QMR_SEALED.json",
+   "verifier_returncode": 1,
+   "rejected": true
+  },
+  {
+   "case": "memory_value",
+   "file": "QMR_MEMORY.json",
+   "verifier_returncode": 1,
+   "rejected": true
+  },
+  {
+   "case": "poison_key",
+   "file": "QMR_MEMORY.json",
+   "verifier_returncode": 1,
+   "rejected": true
+  },
+  {
+   "case": "manifest_hash",
+   "file": "QMR_MANIFEST.json",
+   "verifier_returncode": 1,
+   "rejected": true
+  },
+  {
+   "case": "adoption_decision",
+   "file": "QMR_ADOPTION.json",
+   "verifier_returncode": 1,
+   "rejected": true
+  },
+  {
+   "case": "confirmation_count",
+   "file": "QMR_ADOPTION.json",
+   "verifier_returncode": 1,
+   "rejected": true
+  },
+  {
+   "case": "manifest_signature",
+   "file": "QMR_MANIFEST.json",
+   "verifier_returncode": 1,
+   "rejected": true
+  }
+ ]
+}

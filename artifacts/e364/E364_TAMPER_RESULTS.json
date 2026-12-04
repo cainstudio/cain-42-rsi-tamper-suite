@@ -1,0 +1,163 @@
+{
+ "schema": "cain42.e364.tamper.v1",
+ "count": 26,
+ "rejected": 26,
+ "results": [
+  {
+   "mutation": "verdict -> NOT_SUPPORTED",
+   "target": "E364_RUN_REPORT.json",
+   "rejected": true,
+   "output": "1255/1257 checks passed\nFAIL pooled verdict: NOT_SUPPORTED vs SCHEDULE_TIMING_LAW_SUPPORTED\nFAIL headline verdict:"
+  },
+  {
+   "mutation": "one arm bound changed",
+   "target": "E364_RUN_REPORT.json",
+   "rejected": true,
+   "output": "hain 11: \nFAIL chain 12: \nFAIL chain 13: \nFAIL chain 14: \nFAIL chain 15: \nFAIL chain 16: \nFAIL chain 17: \nFAIL chain 18: \nFAIL chain 19: \nFAIL chain 20: \nFAIL chain 21: \nFAIL chain 22: \nFAIL chain 23:"
+  },
+  {
+   "mutation": "one arm worst changed",
+   "target": "E364_RUN_REPORT.json",
+   "rejected": true,
+   "output": "hain 11: \nFAIL chain 12: \nFAIL chain 13: \nFAIL chain 14: \nFAIL chain 15: \nFAIL chain 16: \nFAIL chain 17: \nFAIL chain 18: \nFAIL chain 19: \nFAIL chain 20: \nFAIL chain 21: \nFAIL chain 22: \nFAIL chain 23:"
+  },
+  {
+   "mutation": "one pre_mean changed",
+   "target": "E364_RUN_REPORT.json",
+   "rejected": true,
+   "output": "hain 11: \nFAIL chain 12: \nFAIL chain 13: \nFAIL chain 14: \nFAIL chain 15: \nFAIL chain 16: \nFAIL chain 17: \nFAIL chain 18: \nFAIL chain 19: \nFAIL chain 20: \nFAIL chain 21: \nFAIL chain 22: \nFAIL chain 23:"
+  },
+  {
+   "mutation": "one cost ratio changed",
+   "target": "E364_RUN_REPORT.json",
+   "rejected": true,
+   "output": "hain 11: \nFAIL chain 12: \nFAIL chain 13: \nFAIL chain 14: \nFAIL chain 15: \nFAIL chain 16: \nFAIL chain 17: \nFAIL chain 18: \nFAIL chain 19: \nFAIL chain 20: \nFAIL chain 21: \nFAIL chain 22: \nFAIL chain 23:"
+  },
+  {
+   "mutation": "certificate size changed",
+   "target": "E364_RUN_REPORT.json",
+   "rejected": true,
+   "output": "hain 11: \nFAIL chain 12: \nFAIL chain 13: \nFAIL chain 14: \nFAIL chain 15: \nFAIL chain 16: \nFAIL chain 17: \nFAIL chain 18: \nFAIL chain 19: \nFAIL chain 20: \nFAIL chain 21: \nFAIL chain 22: \nFAIL chain 23:"
+  },
+  {
+   "mutation": "cycle L changed",
+   "target": "E364_RUN_REPORT.json",
+   "rejected": true,
+   "output": "chain 9: \nFAIL chain 10: \nFAIL chain 11: \nFAIL chain 12: \nFAIL chain 13: \nFAIL chain 14: \nFAIL chain 15: \nFAIL chain 16: \nFAIL chain 17: \nFAIL chain 18: \nFAIL chain 19: \nFAIL chain 20: \nFAIL chain 21:"
+  },
+  {
+   "mutation": "R changed",
+   "target": "E364_RUN_REPORT.json",
+   "rejected": true,
+   "output": "hain 11: \nFAIL chain 12: \nFAIL chain 13: \nFAIL chain 14: \nFAIL chain 15: \nFAIL chain 16: \nFAIL chain 17: \nFAIL chain 18: \nFAIL chain 19: \nFAIL chain 20: \nFAIL chain 21: \nFAIL chain 22: \nFAIL chain 23:"
+  },
+  {
+   "mutation": "iid tail changed",
+   "target": "E364_RUN_REPORT.json",
+   "rejected": true,
+   "output": "hain 11: \nFAIL chain 12: \nFAIL chain 13: \nFAIL chain 14: \nFAIL chain 15: \nFAIL chain 16: \nFAIL chain 17: \nFAIL chain 18: \nFAIL chain 19: \nFAIL chain 20: \nFAIL chain 21: \nFAIL chain 22: \nFAIL chain 23:"
+  },
+  {
+   "mutation": "max_by_t changed",
+   "target": "E364_RUN_REPORT.json",
+   "rejected": true,
+   "output": "hain 11: \nFAIL chain 12: \nFAIL chain 13: \nFAIL chain 14: \nFAIL chain 15: \nFAIL chain 16: \nFAIL chain 17: \nFAIL chain 18: \nFAIL chain 19: \nFAIL chain 20: \nFAIL chain 21: \nFAIL chain 22: \nFAIL chain 23:"
+  },
+  {
+   "mutation": "H2 verdict changed",
+   "target": "E364_RUN_REPORT.json",
+   "rejected": true,
+   "output": "1256/1257 checks passed\nFAIL primary H2_randomised_per_cycle_doubles: NOT_SUPPORTED vs SUPPORTED"
+  },
+  {
+   "mutation": "H6 verdict changed",
+   "target": "E364_RUN_REPORT.json",
+   "rejected": true,
+   "output": "1256/1257 checks passed\nFAIL H6 derived:"
+  },
+  {
+   "mutation": "H8 verdict changed",
+   "target": "E364_RUN_REPORT.json",
+   "rejected": true,
+   "output": "1256/1257 checks passed\nFAIL primary H8_dev_selection: NOT_SUPPORTED vs SUPPORTED"
+  },
+  {
+   "mutation": "selection changed",
+   "target": "E364_RUN_REPORT.json",
+   "rejected": true,
+   "output": "ion: SUPPORTED vs NOT_SUPPORTED\nFAIL pooled verdict: SCHEDULE_TIMING_LAW_SUPPORTED vs NOT_SUPPORTED\nFAIL replication verdict: \nFAIL H6 derived: \nFAIL selection recomputed: SECRET_FIXED vs PUBLIC_FIXED"
+  },
+  {
+   "mutation": "selection candidate changed",
+   "target": "E364_RUN_REPORT.json",
+   "rejected": true,
+   "output": "1256/1257 checks passed\nFAIL selection candidates match:"
+  },
+  {
+   "mutation": "dev instance changed",
+   "target": "E364_RUN_REPORT.json",
+   "rejected": true,
+   "output": "1256/1257 checks passed\nFAIL selection candidates match:"
+  },
+  {
+   "mutation": "chain hash changed",
+   "target": "E364_RUN_REPORT.json",
+   "rejected": true,
+   "output": "1256/1257 checks passed\nFAIL chain 0:"
+  },
+  {
+   "mutation": "summary fixed count changed",
+   "target": "E364_RUN_REPORT.json",
+   "rejected": true,
+   "output": "1256/1257 checks passed\nFAIL summary all fixed_bound_exact: 23 vs 24"
+  },
+  {
+   "mutation": "summary secrecy gain changed",
+   "target": "E364_RUN_REPORT.json",
+   "rejected": true,
+   "output": "1256/1257 checks passed\nFAIL summary all secrecy_gain: 23 vs 24"
+  },
+  {
+   "mutation": "replication verdict changed",
+   "target": "E364_RUN_REPORT.json",
+   "rejected": true,
+   "output": "1256/1257 checks passed\nFAIL replication verdict:"
+  },
+  {
+   "mutation": "v1 verdict -> SUPPORTED",
+   "target": "E364_RUN_REPORT.v1.json",
+   "rejected": true,
+   "output": "1256/1257 checks passed\nFAIL v1 verdict preserved NOT_SUPPORTED: SCHEDULE_TIMING_LAW_SUPPORTED"
+  },
+  {
+   "mutation": "v1 replication H2 -> SUPPORTED",
+   "target": "E364_RUN_REPORT.v1.json",
+   "rejected": true,
+   "output": "1256/1257 checks passed\nFAIL v1 replication H2 miss preserved:"
+  },
+  {
+   "mutation": "D1 removed",
+   "target": "E364_DEVIATIONS.json",
+   "rejected": true,
+   "output": "verify_e364_offline.py\", line 74, in main\n    ck(\"fresh salts\" in dev[\"deviations\"][0][\"correction\"], \"D1 fresh salts\")\n                        ~~~~~~~~~~~~~~~~~^^^\nIndexError: list index out of range"
+  },
+  {
+   "mutation": "salt revealed changed",
+   "target": "E364_SALT_REVEALED.json",
+   "rejected": true,
+   "output": "1256/1257 checks passed\nFAIL salt primary commitment:"
+  },
+  {
+   "mutation": "extra unlisted file",
+   "target": "*",
+   "rejected": true,
+   "output": "1256/1257 checks passed\nFAIL no unlisted files: ['INJECTED.md']"
+  },
+  {
+   "mutation": "signed headline changed",
+   "target": "manifest",
+   "rejected": true,
+   "output": "1255/1257 checks passed\nFAIL manifest signature: \nFAIL headline verdict:"
+  }
+ ]
+}

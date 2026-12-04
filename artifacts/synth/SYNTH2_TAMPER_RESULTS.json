@@ -1,0 +1,31 @@
+{
+ "schema": "cain42.synth2.tamper.v1",
+ "count": 6,
+ "rejected": 6,
+ "cases": [
+  {
+   "case": "row_sealed",
+   "rejected": true
+  },
+  {
+   "case": "hypothesis_flipped",
+   "rejected": true
+  },
+  {
+   "case": "guard_program",
+   "rejected": true
+  },
+  {
+   "case": "merkle_root",
+   "rejected": true
+  },
+  {
+   "case": "verdict_changed",
+   "rejected": true
+  },
+  {
+   "case": "preregistration",
+   "rejected": true
+  }
+ ]
+}
